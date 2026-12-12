@@ -1,0 +1,13 @@
+{
+  "primers_checked": 100000,
+  "consistent": 39,
+  "placements": 46128,
+  "reflected_and_original": 92256,
+  "minimum": {
+    "cipher": 10,
+    "plain": 10,
+    "both_max": 15,
+    "sum": 26
+  },
+  "all_witnesses_checked": true
+}

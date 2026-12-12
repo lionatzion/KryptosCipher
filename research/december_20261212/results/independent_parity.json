@@ -1,0 +1,56 @@
+{
+  "order": [
+    "STD/0",
+    "STD/1",
+    "STD/-1",
+    "KA/0",
+    "KA/1",
+    "KA/-1"
+  ],
+  "independent_plant": {
+    "coefficient_vectors": 371293,
+    "solvable_systems": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "checks": {
+    "uniform5": {
+      "coefficient_vectors": 371293,
+      "solvable_systems": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "shuffle1": {
+      "coefficient_vectors": 371293,
+      "solvable_systems": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "K4": {
+      "coefficient_vectors": 371293,
+      "solvable_systems": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,715 @@
+{
+  "catalog_sha256": "7394cfd218f58e890a661c35341db0b5255c7693750c500649c2ead82e8c0175",
+  "alphabet_count": 617732,
+  "primers": 100000,
+  "signs": [
+    1,
+    -1
+  ],
+  "nominal_cells_per_case": 123546400000,
+  "pruning": "necessary circular span, then exact difference join",
+  "scored": false,
+  "complete": true,
+  "scalar_crosschecks": [
+    "plant0",
+    "tamper2",
+    "plant3",
+    "K4"
+  ],
+  "cases": {
+    "plant0": {
+      "span_alphabets": 617732,
+      "equalities": 1235464,
+      "survivors": 1235464,
+      "exact_set": "For primer 00000 both signs work with every catalog alphabet. M(P) = A(C)."
+    },
+    "tamper0": {
+      "hits": [],
+      "span_alphabets": 458298,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant1": {
+      "hits": [
+        {
+          "alphabet": "KRYPTOSUVWXZABCDEFGHIJLMNQ",
+          "sign": 1,
+          "primer": "00001",
+          "plaintext_positions": {
+            "N": 19,
+            "X": 23,
+            "H": 18,
+            "B": 12,
+            "Y": 3,
+            "J": 4,
+            "C": 7,
+            "P": 8,
+            "S": 22,
+            "W": 11,
+            "E": 24,
+            "T": 6,
+            "D": 10
+          }
+        }
+      ],
+      "span_alphabets": 31153,
+      "equalities": 1,
+      "survivors": 1
+    },
+    "tamper1": {
+      "hits": [],
+      "span_alphabets": 30321,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant2": {
+      "hits": [
+        {
+          "alphabet": "ABQDIYEFULCSNHWPKRJTMXGVZO",
+          "sign": -1,
+          "primer": "00475",
+          "plaintext_positions": {
+            "Y": 14,
+            "P": 15,
+            "X": 22,
+            "K": 7,
+            "F": 20,
+            "H": 18,
+            "N": 17,
+            "O": 3,
+            "Q": 25,
+            "J": 21,
+            "B": 13,
+            "D": 8,
+            "V": 9
+          }
+        }
+      ],
+      "span_alphabets": 17673,
+      "equalities": 1,
+      "survivors": 1
+    },
+    "tamper2": {
+      "hits": [],
+      "span_alphabets": 27882,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant3": {
+      "hits": [
+        {
+          "alphabet": "AUTOMLIEBCDFGHJKNPQRSVWXYZ",
+          "sign": 1,
+          "primer": "80802",
+          "plaintext_positions": {
+            "N": 4,
+            "C": 10,
+            "M": 3,
+            "F": 6,
+            "H": 2,
+            "X": 20,
+            "K": 12,
+            "A": 11,
+            "L": 22,
+            "O": 21,
+            "G": 5,
+            "U": 19,
+            "J": 0
+          }
+        },
+        {
+          "alphabet": "PALIMSETBCDFGHJKNOQRUVWXYZ",
+          "sign": 1,
+          "primer": "80802",
+          "plaintext_positions": {
+            "N": 4,
+            "C": 10,
+            "M": 3,
+            "F": 6,
+            "H": 2,
+            "X": 25,
+            "K": 12,
+            "A": 11,
+            "L": 23,
+            "O": 21,
+            "G": 5,
+            "U": 19,
+            "J": 0
+          }
+        },
+        {
+          "alphabet": "PSAMITEBCDFGHJKLNOQRUVWXYZ",
+          "sign": 1,
+          "primer": "80802",
+          "plaintext_positions": {
+            "N": 3,
+            "C": 9,
+            "M": 2,
+            "F": 5,
+            "H": 1,
+            "X": 23,
+            "K": 12,
+            "A": 10,
+            "L": 24,
+            "O": 21,
+            "G": 4,
+            "U": 19,
+            "J": 25
+          }
+        }
+      ],
+      "span_alphabets": 102007,
+      "equalities": 5,
+      "survivors": 3
+    },
+    "tamper3": {
+      "hits": [],
+      "span_alphabets": 94609,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant4": {
+      "hits": [
+        {
+          "alphabet": "ABSCIJKLMNOPQRTUVWXYZDEFGH",
+          "sign": -1,
+          "primer": "56201",
+          "plaintext_positions": {
+            "T": 5,
+            "Q": 20,
+            "R": 8,
+            "X": 3,
+            "H": 16,
+            "V": 9,
+            "L": 15,
+            "W": 19,
+            "K": 21,
+            "U": 6,
+            "P": 10,
+            "F": 13,
+            "Z": 0
+          }
+        }
+      ],
+      "span_alphabets": 26348,
+      "equalities": 1,
+      "survivors": 1
+    },
+    "tamper4": {
+      "hits": [],
+      "span_alphabets": 22683,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant5": {
+      "hits": [
+        {
+          "alphabet": "KAHUOFNPDLXRBIVSGQTEMZYCJW",
+          "sign": 1,
+          "primer": "11380",
+          "plaintext_positions": {
+            "Z": 12,
+            "U": 23,
+            "X": 13,
+            "V": 2,
+            "N": 16,
+            "A": 17,
+            "H": 10,
+            "E": 22,
+            "G": 20,
+            "P": 21,
+            "B": 1,
+            "D": 18,
+            "L": 9
+          }
+        }
+      ],
+      "span_alphabets": 4653,
+      "equalities": 1,
+      "survivors": 1
+    },
+    "tamper5": {
+      "hits": [],
+      "span_alphabets": 5393,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant6": {
+      "hits": [
+        {
+          "alphabet": "ALEXNDRPTZBCFGHIJKMOQSUVWY",
+          "sign": -1,
+          "primer": "02531",
+          "plaintext_positions": {
+            "W": 18,
+            "G": 3,
+            "V": 25,
+            "U": 13,
+            "J": 14,
+            "T": 12,
+            "Y": 5,
+            "Q": 8,
+            "P": 7,
+            "B": 23,
+            "S": 6,
+            "C": 19,
+            "O": 15
+          }
+        },
+        {
+          "alphabet": "ALEXNDRPTZBCFGHIJKMOQSUVWY",
+          "sign": 1,
+          "primer": "08579",
+          "plaintext_positions": {
+            "W": 8,
+            "G": 19,
+            "V": 15,
+            "U": 3,
+            "J": 4,
+            "T": 2,
+            "Y": 21,
+            "Q": 24,
+            "P": 7,
+            "B": 13,
+            "S": 22,
+            "C": 9,
+            "O": 5
+          }
+        }
+      ],
+      "span_alphabets": 52879,
+      "equalities": 2,
+      "survivors": 2
+    },
+    "tamper6": {
+      "hits": [],
+      "span_alphabets": 50878,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant7": {
+      "hits": [
+        {
+          "alphabet": "PALIMSETUVWXYZBCDFGHJKNOQR",
+          "sign": -1,
+          "primer": "10498",
+          "plaintext_positions": {
+            "Y": 4,
+            "N": 7,
+            "E": 24,
+            "I": 5,
+            "J": 18,
+            "X": 9,
+            "D": 19,
+            "P": 0,
+            "F": 11,
+            "K": 6,
+            "R": 15,
+            "G": 10,
+            "H": 20
+          }
+        },
+        {
+          "alphabet": "PALIMSETUVWXYZBCDFGHJKNOQR",
+          "sign": 1,
+          "primer": "90612",
+          "plaintext_positions": {
+            "Y": 20,
+            "N": 23,
+            "E": 14,
+            "I": 21,
+            "J": 8,
+            "X": 25,
+            "D": 9,
+            "P": 16,
+            "F": 1,
+            "K": 22,
+            "R": 15,
+            "G": 0,
+            "H": 10
+          }
+        }
+      ],
+      "span_alphabets": 13686,
+      "equalities": 2,
+      "survivors": 2
+    },
+    "tamper7": {
+      "hits": [],
+      "span_alphabets": 18296,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant8": {
+      "hits": [
+        {
+          "alphabet": "ADJOUZBEKPVCGMRXIHNTYSFLQW",
+          "sign": -1,
+          "primer": "23832",
+          "plaintext_positions": {
+            "I": 11,
+            "T": 18,
+            "A": 0,
+            "F": 25,
+            "U": 12,
+            "D": 21,
+            "R": 7,
+            "H": 6,
+            "S": 13,
+            "M": 9,
+            "Q": 10,
+            "J": 4,
+            "N": 20
+          }
+        },
+        {
+          "alphabet": "ADJOUZBEKPVCGMRXIHNTYSFLQW",
+          "sign": 1,
+          "primer": "87278",
+          "plaintext_positions": {
+            "I": 1,
+            "T": 8,
+            "A": 16,
+            "F": 15,
+            "U": 2,
+            "D": 11,
+            "R": 23,
+            "H": 22,
+            "S": 3,
+            "M": 25,
+            "Q": 0,
+            "J": 20,
+            "N": 10
+          }
+        }
+      ],
+      "span_alphabets": 14521,
+      "equalities": 2,
+      "survivors": 2
+    },
+    "tamper8": {
+      "hits": [],
+      "span_alphabets": 8419,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant9": {
+      "hits": [
+        {
+          "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+          "sign": 1,
+          "primer": "51753",
+          "plaintext_positions": {
+            "X": 24,
+            "N": 18,
+            "C": 3,
+            "D": 23,
+            "G": 0,
+            "E": 12,
+            "U": 19,
+            "T": 6,
+            "Q": 11,
+            "M": 4,
+            "I": 22,
+            "W": 2,
+            "B": 8
+          }
+        }
+      ],
+      "span_alphabets": 19226,
+      "equalities": 1,
+      "survivors": 1
+    },
+    "tamper9": {
+      "hits": [],
+      "span_alphabets": 22680,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant10": {
+      "hits": [
+        {
+          "alphabet": "ALEXNDRPTZBCFGHIJKMOQSUVWY",
+          "sign": -1,
+          "primer": "87922",
+          "plaintext_positions": {
+            "Z": 20,
+            "U": 1,
+            "Y": 0,
+            "H": 13,
+            "M": 25,
+            "K": 22,
+            "P": 14,
+            "V": 17,
+            "X": 16,
+            "I": 15,
+            "D": 18,
+            "O": 8,
+            "L": 12
+          }
+        }
+      ],
+      "span_alphabets": 14347,
+      "equalities": 1,
+      "survivors": 1
+    },
+    "tamper10": {
+      "hits": [],
+      "span_alphabets": 10957,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "plant11": {
+      "hits": [
+        {
+          "alphabet": "ACOZEJWIFRLDQMGUPBNYSHVTKX",
+          "sign": -1,
+          "primer": "11111",
+          "plaintext_positions": {
+            "Y": 10,
+            "K": 3,
+            "C": 5,
+            "F": 13,
+            "B": 16,
+            "A": 18,
+            "E": 14,
+            "R": 1,
+            "H": 24,
+            "D": 22,
+            "S": 21,
+            "J": 7,
+            "G": 25
+          }
+        },
+        {
+          "alphabet": "ACOZEJWIFRLDQMGUPBNYSHVTKX",
+          "sign": 1,
+          "primer": "99999",
+          "plaintext_positions": {
+            "Y": 0,
+            "K": 19,
+            "C": 21,
+            "F": 3,
+            "B": 6,
+            "A": 8,
+            "E": 4,
+            "R": 17,
+            "H": 14,
+            "D": 12,
+            "S": 11,
+            "J": 23,
+            "G": 25
+          }
+        }
+      ],
+      "span_alphabets": 4201,
+      "equalities": 2,
+      "survivors": 2
+    },
+    "tamper11": {
+      "hits": [],
+      "span_alphabets": 5003,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle0": {
+      "hits": [],
+      "span_alphabets": 41488,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle1": {
+      "hits": [],
+      "span_alphabets": 7585,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle2": {
+      "hits": [],
+      "span_alphabets": 20970,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle3": {
+      "hits": [],
+      "span_alphabets": 6037,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle4": {
+      "hits": [],
+      "span_alphabets": 5597,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle5": {
+      "hits": [],
+      "span_alphabets": 18821,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle6": {
+      "hits": [],
+      "span_alphabets": 34481,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle7": {
+      "hits": [],
+      "span_alphabets": 9037,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle8": {
+      "hits": [],
+      "span_alphabets": 4449,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle9": {
+      "hits": [],
+      "span_alphabets": 7596,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle10": {
+      "hits": [],
+      "span_alphabets": 3542,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle11": {
+      "hits": [],
+      "span_alphabets": 22390,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle12": {
+      "hits": [],
+      "span_alphabets": 7153,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle13": {
+      "hits": [],
+      "span_alphabets": 4440,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle14": {
+      "hits": [],
+      "span_alphabets": 7884,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "shuffle15": {
+      "hits": [],
+      "span_alphabets": 14503,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform0": {
+      "hits": [],
+      "span_alphabets": 11747,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform1": {
+      "hits": [],
+      "span_alphabets": 4723,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform2": {
+      "hits": [],
+      "span_alphabets": 16084,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform3": {
+      "hits": [],
+      "span_alphabets": 4708,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform4": {
+      "hits": [],
+      "span_alphabets": 3948,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform5": {
+      "hits": [],
+      "span_alphabets": 12875,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform6": {
+      "hits": [],
+      "span_alphabets": 6111,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform7": {
+      "hits": [],
+      "span_alphabets": 9326,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform8": {
+      "hits": [],
+      "span_alphabets": 7371,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform9": {
+      "hits": [],
+      "span_alphabets": 23951,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform10": {
+      "hits": [],
+      "span_alphabets": 8025,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform11": {
+      "hits": [],
+      "span_alphabets": 25040,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform12": {
+      "hits": [],
+      "span_alphabets": 3217,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform13": {
+      "hits": [],
+      "span_alphabets": 5450,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform14": {
+      "hits": [],
+      "span_alphabets": 12200,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "uniform15": {
+      "hits": [],
+      "span_alphabets": 12115,
+      "equalities": 0,
+      "survivors": 0
+    },
+    "K4": {
+      "hits": [],
+      "span_alphabets": 30281,
+      "equalities": 0,
+      "survivors": 0
+    }
+  },
+  "raw_sha256": "b036d1af3919272d9d9105a3eb64914b091e9e7bbc1a5395afac09a98051ecd7"
+}

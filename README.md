@@ -3,14 +3,21 @@
 A reproducible Python workbench for investigating Kryptos K4, the final
 97-character passage on Jim Sanborn's sculpture.
 
-**Project status: November 23, 2026. No verified K4 solution or additional
-confirmed plaintext has been recovered by this project.**
+**December 12, 2026.** The project has 24 confirmed letters. The encryption
+method and the other 73 letters remain unverified.
 
-The verified workbench and review corrections were merged in
-[PR #1](https://github.com/lionatzion/KryptosCipher/pull/1). The project now has
-working K1–K3 baselines, explicit K4 constraints, reproducible bounded experiments,
-and a record of which conclusions the evidence supports. The next stage is to
-test the remaining specified hypotheses with registered inputs and controls.
+[Read the December findings](research/december_20261212/README.md) ·
+[Download the interactive clue checker](https://github.com/lionatzion/KryptosCipher/raw/refs/heads/main/research/december_20261212/Kryptos-K4-2026-12-12.html) ·
+[Browse the evidence](research/december_20261212/results/)
+
+The new study rules out the tested catalog of 617,732 ciphertext alphabets
+under a specific decimal Gromark rule, even with an arbitrary plaintext
+alphabet. Allowing two unrestricted alphabets leaves 39 possible five digit
+primers. If a new letter were confirmed at position 53, at most 19 of those
+primers could remain. These are conditional tests of the model.
+
+Open the downloaded HTML file in a browser to try all 1,898 possible new
+letter and position pairs offline. Each query tests one additional letter.
 
 ## Where the project stands
 
@@ -21,7 +28,7 @@ test the remaining specified hypotheses with registered inputs and controls.
 | Implementation | Anchor constraints, both substitution/transposition orders, explicit key completion budgets, diagnostics and separate scoring windows |
 | Validation | 56 tests passed locally; Python 3.11 and 3.13 checks passed for the merged review commit |
 | Language scoring | Scorer and matched controls implemented; production English calibration still requires an external quadgram count table |
-| Next research | Three bounded experiments specified in the active roadmap; those campaigns have not been executed |
+| December tests | Six registered experiments, including keyword bounds, line breaks, parity and a conditional check of a published proposal |
 
 The four confirmed anchors are fixed at these **one-based positions**. Code uses
 zero-based indices.
@@ -98,20 +105,15 @@ report `complete: false`; they must not be reported as exhaustive exclusions.
 
 ## Next experiments
 
-1. **Bounded base-10 keyword Gromark.** Register a wordlist and filter ciphertext
-   alphabets, then test five-digit recurrence primers with an arbitrary injective
-   plaintext alphabet. Separate overlap with the October experiments.
-2. **Specified parity generators.** Test a small set of independently motivated
-   key rules, with a comparison branch that does not assume alternating parity.
-3. **Physical or positional masking.** Define reversible rules involving measured
-   geometry, YAR, interrupted key advancement or rearrangement that cannot reduce
-   to the already excluded constant phase shift between intact cribs.
+The [research roadmap](docs/ACTIVE_ROADMAP.md) links the new results to
+the November proposals. Further work should focus on independently sourced
+alphabet construction, measured panel geometry or a new authenticated
+plaintext letter. Multiple interruptions within the known passages still
+need a rule that determines where they occur.
 
-These are proposals, not discoveries. The [active roadmap](docs/ACTIVE_ROADMAP.md)
-sets equations, prerequisites, controls, limits and stopping rules. The first
-action is to register the Gromark inputs and scope and pass planted recovery
-controls before running its K4 search. Any language-based evaluation also needs
-a documented corpus and calibration of the complete search procedure.
+The [December reproduction guide](research/december_20261212/README.md#reproduction)
+covers the separate Python and C++ checks, including planted examples.
+The main workbench commands above are unchanged.
 
 ## Evidence required from a new experiment
 
@@ -142,6 +144,7 @@ No command submits candidates to an external verifier or incurs verification fee
 | [docs/RESEARCH_DOSSIER.md](docs/RESEARCH_DOSSIER.md) | Source references, interpretation and methodological limits |
 | [docs/HYPOTHESIS_LEDGER.json](docs/HYPOTHESIS_LEDGER.json) | Scoped exclusions, open models and unverified reports |
 | [out/november_20261123/](out/november_20261123/) | Recorded audit outputs and provenance manifest |
+| [December study](research/december_20261212/README.md) | Clue checker, calculations, protocols, controls and replay instructions |
 | [research/](research/) | Reproduction scripts and earlier experiment implementations |
 | [docs/LEGACY_ARTIFACTS.md](docs/LEGACY_ARTIFACTS.md) | File-specific treatment of older scripts, notebooks and exports |
 

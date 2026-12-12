@@ -1,0 +1,16 @@
+{
+  "source": "https://solvekryptos.com/solution",
+  "verified_plaintext": false,
+  "sha256": "a701b065555773463b27fc46581d0a7f1be65ea2849d7f3a42f757cfca925f9c",
+  "alone_incompatible": [
+    [
+      47,
+      "S"
+    ],
+    [
+      51,
+      "O"
+    ]
+  ],
+  "possible_by_intersection": []
+}

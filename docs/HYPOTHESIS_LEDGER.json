@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-12",
   "hypotheses": [
     {
       "id": "direct-periodic-1-26",
@@ -142,9 +142,9 @@
     },
     {
       "id": "dictionary-gromark",
-      "status": "open",
-      "evidence_type": "future_experiment",
-      "scope": "Planned base-10, five-digit (5,4)-tap Gromark with deduplicated dictionary ciphertext alphabets and one arbitrary injective plaintext alphabet; not yet executed.",
+      "status": "eliminated",
+      "evidence_type": "exhaustive_bounded",
+      "scope": "Direct decimal Gromark, five digits, taps (5,4), both signs, 617732 registered ciphertext alphabets and any plaintext permutation. Zero of 30281 alphabets passing the span filter matched the repeated letters.",
       "assumptions": [
         "Check overlap with October experiments before adding runs",
         "No arbitrary-alphabet exhaustion claim from a dictionary",
@@ -155,16 +155,22 @@
       "evidence_files": [
         "docs/OPUS_K4_REVIEW.md",
         "docs/RESEARCH_DOSSIER.md",
-        "docs/ACTIVE_ROADMAP.md"
+        "docs/ACTIVE_ROADMAP.md",
+        "research/december_20261212/protocol1.md",
+        "research/december_20261212/gromark.py",
+        "research/december_20261212/join.cpp",
+        "research/december_20261212/results/catalog_summary.json"
       ],
-      "positive_controls": [],
-      "reproduce": "Register dictionary, model equations, controls and budget before execution"
+      "positive_controls": [
+        "12 planted configurations recovered and 12 corresponding tampered assignments rejected. Scalar comparison includes K4 and three synthetic cases."
+      ],
+      "reproduce": "cd research/december_20261212 && python3 audit.py --replay --catalog"
     },
     {
       "id": "independently-specified-parity-generators",
       "status": "open",
       "evidence_type": "future_experiment",
-      "scope": "Planned low-parameter key generators under a conditional alternating-parity hypothesis; no unrestricted per-position fitting.",
+      "scope": "Other motivated parity generators beyond the affine projections tested in December. No unrestricted per-position fitting.",
       "assumptions": [
         "Pairwise crib parity does not establish global alternation",
         "No unconditional exclusion of reversed layer order",
@@ -208,6 +214,67 @@
       ],
       "positive_controls": [],
       "reproduce": "Requires original runner, exact inputs, seeds, positive controls and logs"
+    },
+    {
+      "id": "decimal-gromark-independent-alphabets",
+      "status": "open",
+      "evidence_type": "exact_feasibility",
+      "scope": "39 starting values remain compatible. A single new letter at position 53 would leave at most 19. For ordinary keyword alphabets, each distinct prefix has length at least 10, the longer one at least 15 and the sum at least 26.",
+      "assumptions": [
+        "Direct alignment, five digit decimal (5,4) recurrence with independent permutations",
+        "Prefix limits require the unused A to Z letters in order",
+        "Compatibility is tested one new letter at a time"
+      ],
+      "evidence_files": [
+        "research/december_20261212/protocol2.md",
+        "research/december_20261212/protocol5.md",
+        "research/december_20261212/results/bounds.json",
+        "research/december_20261212/results/independent_bounds.json",
+        "research/december_20261212/results/next_letter.json",
+        "research/december_20261212/results/independent_next.json"
+      ],
+      "positive_controls": [
+        "192 exhaustive small cases and 12 plants. Independent check of all 98358 primer, position and letter cells."
+      ],
+      "reproduce": "cd research/december_20261212 && python3 audit.py --replay"
+    },
+    {
+      "id": "periodic-carved-line-and-single-split",
+      "status": "eliminated",
+      "evidence_type": "exhaustive_bounded",
+      "scope": "Periods 1 through 22 fail with independent line starts and directions. Allowing one internal break anywhere in either known passage excludes 1 through 20.",
+      "assumptions": [
+        "One unchanged repeating key with fixed direct alignment",
+        "Standard and KRYPTOS alphabet pairs, both plaintext signs. An unrestricted phase between the two blocks."
+      ],
+      "evidence_files": [
+        "research/december_20261212/protocol3.md",
+        "research/december_20261212/rows.py",
+        "research/december_20261212/results/rows.json"
+      ],
+      "positive_controls": [
+        "32 planted round trips with direct key slot cross checks."
+      ],
+      "reproduce": "cd research/december_20261212 && python3 audit.py --replay"
+    },
+    {
+      "id": "affine-shift-projections-mod13",
+      "status": "eliminated",
+      "evidence_type": "exact_conflict",
+      "scope": "Six affine projections of order at most five modulo 13 fail with any inner permutation. Other parity generators remain open.",
+      "assumptions": [
+        "Original indices and standard or KRYPTOS ciphertext alphabet",
+        "Test adjusted shifts with b in {0,1,-1} as specified in protocol 4"
+      ],
+      "evidence_files": [
+        "research/december_20261212/protocol4.md",
+        "research/december_20261212/results/parity.json",
+        "research/december_20261212/results/independent_parity.json"
+      ],
+      "positive_controls": [
+        "16 planted systems, 16 tamper tests and a separate affine plant in the independent implementation."
+      ],
+      "reproduce": "cd research/december_20261212 && python3 audit.py --replay"
     }
   ]
 }

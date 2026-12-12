@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kryptos K4 | What the 24 known letters rule out</title>
+<style>
+:root{--ink:#172f32;--teal:#076960;--muted:#476063;--rule:#ced8d3;--paper:#fffefa;--cream:#f3f2e9;--gold:#885011;--mono:ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.57 system-ui,-apple-system,sans-serif}
+main{width:min(100% - 44px,930px);margin:0 auto 56px}header,section,footer{border-top:1px solid var(--rule);padding:28px 0}header{border-top:6px solid var(--teal)}
+b,strong{font-weight:660}h1,h2,h3,p{margin:0 0 13px}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.09;letter-spacing:-.035em}h1{font-size:clamp(38px,5.6vw,60px);max-width:870px;margin:24px 0 17px}h2{font-size:clamp(28px,4vw,37px)}h3{font-size:18px;margin-top:18px}p{max-width:82ch}section>:last-child{margin-bottom:0}
+a{color:var(--teal);text-underline-offset:3px}code,.mono{font: .93em var(--mono);overflow-wrap:anywhere}
+.top,.controls,.legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.top{justify-content:space-between}.kicker,.top{font:650 12px var(--mono);color:var(--teal);letter-spacing:.075em;text-transform:uppercase}.kicker{margin:0 0 11px}.lead{font:21px/1.48 Georgia,serif;max-width:78ch}
+.small,small,footer{font-size:14px;color:var(--muted)}.point{border-left:4px solid var(--teal);padding:10px 18px;background:#eef5f1;margin:14px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin:20px 0;background:#44605c}.stat{padding:18px 22px 20px;background:#133c3a;color:white}.stat strong{color:#f1cf89;display:block;font:45px/1 Georgia;margin-bottom:7px}.stat span{font-size:15px;line-height:1.4;display:block}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 16px;text-align:left;font-variant-numeric:tabular-nums}th,td{padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}th{font-size:13px;color:var(--muted);font-weight:620}
+.wrap{overflow-x:auto}.pill{color:var(--teal);font-weight:640}button,select{font:inherit;color:inherit;cursor:pointer}select,button.quick{padding:6px 9px;border:1px solid #97aaa6;border-radius:4px;background:white}button.quick:hover,select:hover{background:#eef5f1}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #098abe;outline-offset:2px}button:disabled{opacity:1;cursor:default}
+.map{min-width:695px;display:grid;grid-template-columns:60px repeat(31,minmax(0,1fr));gap:3px;align-items:center;margin:12px 2px 9px;padding:3px} .cell{font:600 15px var(--mono);height:33px;color:#20423e;background:#e8efed;display:grid;place-items:center;border:0;border-radius:2px;padding:0}.here{background:#f6dda8;color:#734607}.fixed{background:var(--teal);color:white}
+.cell[aria-pressed=true]{background:#14393c;color:white;outline:2px solid #bc611a;outline-offset:1px}.cell:enabled:hover{box-shadow:inset 0 0 0 2px #123c3c}
+.range{font:12px var(--mono);color:var(--muted)}.legend{font-size:13px;color:var(--muted);gap:16px}.legend span:before{content:"";display:inline-block;width:11px;height:11px;margin:0 6px 0 0;background:#e3ebea}.legend span:nth-child(2):before{background:var(--teal)}.legend span:nth-child(3):before{background:#f1ca80}
+.panel{background:#f2f5ef;padding:18px 20px;margin-top:18px}label{font-size:14px;font-weight:640}.controls{gap:9px}.choices{display:grid;grid-template-columns:repeat(13,1fr);gap:5px;margin-top:14px}.choice{display:flex;justify-content:space-between;align-items:center;flex-direction:column;padding:7px 2px 8px;background:white;border:1px solid #d0dbd5;border-bottom:4px solid var(--teal);font:15px var(--mono)}.choice b{font-weight:650}.choice span{font-size:13px;color:var(--muted);margin:5px 0 2px}.choice[aria-pressed=true]{background:#163f3c;color:white}.choice[aria-pressed=true] span{color:#fff}.choice.none{border-bottom-color:#ab5226;color:#8b360f;background:#ffead7}.choice.none[aria-pressed=true]{color:white;background:#823b11}.choice:hover{outline:1px solid var(--ink)}
+#readout{margin:14px 0 0}#keys{margin-top:7px;font:14px/1.6 var(--mono);color:#274f4b}#posdesc{margin:12px 0 0}.cols{display:grid;grid-template-columns:1fr 1fr;gap:25px}.cols p{font-size:15px}
+summary{font-weight:630;cursor:pointer;color:var(--teal);padding:10px 0}details{border-top:1px solid var(--rule);margin-top:14px}details p,details li{font-size:15px}ul,ol{padding-left:21px}li{margin-bottom:7px}footer a{display:inline-block}
+@media(max-width:640px){main{width:calc(100% - 30px)}section,header,footer{padding:21px 0}.stats{grid-template-columns:1fr}.stat{padding:13px;display:flex;gap:14px;align-items:center}.stat strong{min-width:46px;margin:0;font-size:36px}.cols{grid-template-columns:1fr;gap:0}.choices{grid-template-columns:repeat(7,1fr)}.panel{padding:13px}.legend{gap:9px}.small{font-size:13px}.lead{font-size:19px}th,td{padding-right:8px;font-size:14px}}
+@media print{body{font-size:11pt}main{width:100%;margin:0}.panel,.stats,tr,details,footer{break-inside:avoid}header,section,footer{padding:14px 0}h1{font-size:32pt}h2{font-size:21pt}.map{min-width:0;grid-template-columns:50px repeat(31,minmax(0,1fr));gap:1px}.cell{height:24px;font-size:11px}.controls button{display:none}.stat,.cell,.choice,.point{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="top"><span>Kryptos &nbsp; / &nbsp; K4 research</span><span>December 12, 2026</span></div>
+<h1>What the 24 known letters rule out</h1>
+<p class="lead">A direct decimal Gromark cipher could still fit K4. But if its alphabets were built by writing a keyword and then the unused letters in alphabetical order, the familiar short clues cannot serve as those keywords.</p>
+<p class="small">The project still has 73 unknown letters. I found no authenticated addition to the public plaintext and made no submission to a verifier.</p>
+</header>
+<section>
+<p class="kicker">01 &nbsp; / &nbsp; Keyword limits</p>
+<h2>Count each letter only once</h2>
+<p>For example, <code>WELTZEITUHR</code> reduces to <code>WELTZIUHR</code>, nine distinct letters. Even if the alphabet on the opposite side is completely unrestricted, this keyword falls one letter short.</p>
+<div class="stats">
+<div class="stat"><strong>10</strong><span>Minimum distinct letters on either side, even if the other alphabet is arbitrary.</span></div>
+<div class="stat"><strong>15</strong><span>Minimum for the longer keyword when both alphabets use the ordinary rule.</span></div>
+<div class="stat"><strong>26</strong><span>Minimum sum of the two distinct letter counts. A shared letter counts once per side.</span></div>
+</div>
+<p class="small">These are separate minima. Different assignments can attain them. Two keywords of lengths 10 and 15 would still fall short of the combined minimum.</p>
+<div class="wrap"><table>
+<thead><tr><th>Proposed alphabet keyword</th><th>Distinct letters</th><th>Result under this rule</th></tr></thead><tbody>
+<tr><td><code>ABSCISSA</code> · <code>ECLIPSE</code> · <code>KRYPTOS</code></td><td>5 · 6 · 7</td><td>Too short on either side</td></tr>
+<tr><td><code>PALIMPSEST</code> · <code>EASTNORTHEAST</code></td><td>8 · 8</td><td>Too short on either side</td></tr>
+<tr><td><code>BERLINCLOCK</code> · <code>WELTZEITUHR</code></td><td>9 · 9</td><td>Too short on either side</td></tr>
+<tr><td><code>ALEXANDERPLATZ</code></td><td>10</td><td>Meets the length floor. Its tested ciphertext alphabets all fail the exact equations.</td></tr>
+</tbody></table></div>
+<p>The World Clock remains the referent of <code>BERLINCLOCK</code>. These results leave open a physical, navigational or other mathematical role for it. The keyword bounds apply to this recurrence and alphabet construction only.</p>
+<details><summary>How the bound was proved</summary>
+<p>Use the original 97 positions. Number each alphabet from 0 through 25. For a five digit starting value, called a primer, generate each next digit by adding the two oldest digits of the current five and retaining the units digit.</p>
+<p class="mono">k[i] = (k[i−5] + k[i−4]) mod 10<br>A(C[i]) = M(P[i]) ± k[i] mod 26</p>
+<p>Here A and M give positions in the ciphertext and plaintext alphabets. Each known pair fixes a difference between two positions. Links between letters form five connected groups. Once one position is chosen within a group, the rest are forced. Reject contradictions and positions shared by different letters on the same side.</p>
+<p>Of 100,000 primers, exactly 39 allow two freely mixed alphabets, matching Bean’s published count. There are 46,128 ways to place the observed letters for the positive sign after removing common rotation. Reflecting both alphabets handles the negative sign.</p>
+<p>For each partial alphabet, try all 26 starts of a consecutive increasing tail. Fill a gap with the smallest available letter greater than the last one, reserving all letters assigned elsewhere. No larger choice could allow a longer tail. Subtract its length from 26 to obtain the shortest possible keyword prefix. Independent origins are allowed. A separate program computed the same bounds by counting available letters between fixed positions. It also checked examples attaining the minima.</p></details>
+</section>
+<section>
+<p class="kicker">02 &nbsp; / &nbsp; Interactive clue check</p>
+<h2>Which new letter would help most?</h2>
+<p><strong>Position 53</strong> gives the best guarantee. Whatever letter is confirmed there, at most 19 of the 39 decimal primers survive. At <strong>position 86</strong>, any of I, N or O would eliminate the full model, even with two arbitrary alphabets.</p>
+<p class="small">Numbers count from 1. The letters below are the carved ciphertext. The four lines preserve the sculpture’s breaks. Select an unknown position, then a hypothetical plaintext letter. The number under each letter counts compatible primers.</p>
+<div class="wrap"><div class="map" id="map" aria-label="K4 ciphertext in carved rows">@@CELLS@@</div></div>
+<div class="legend"><span>Unknown</span><span>Confirmed</span><span>At least one impossible letter</span></div>
+<div class="panel">
+<div class="controls"><label for="position">Position</label><select id="position">@@OPTIONS@@</select><button class="quick" data-go="53">Best guarantee</button><button class="quick" data-go="86">Try 86</button><button class="quick" data-go="47">Try 47</button></div>
+<p id="posdesc">At position 53, the carved K permits 4 to 19 primers depending on the new letter.</p>
+<div class="choices" id="choices">@@CHOICES@@</div>
+<div aria-live="polite"><p id="readout">Choose a letter to see compatible starting values.</p><div id="keys"></div></div>
+<noscript><p>Enable scripting to change the selected position. The full list of exclusions is below.</p></noscript>
+</div>
+<p class="small">Counts show compatibility, not probabilities. Each test adds just one letter. Combining clues requires solving their constraints together. A surviving primer may permit many different alphabets and messages.</p>
+<details><summary>All 27 single letter exclusions across 19 positions</summary><div class="cols">@@ZEROS@@</div></details>
+<div class="point"><strong>A check on a public proposal.</strong> The <a href="https://solvekryptos.com/solution">SolveKryptos reconstruction</a> places S at 47 and O at 51. Either would rule out this Gromark model. The site describes its own method and labels the additional text unverified. The conflict establishes only that the two proposals cannot both be true.</div>
+</section>
+<section>
+<p class="kicker">03 &nbsp; / &nbsp; Other hypotheses</p>
+<h2>Resets and reversals do little to rescue short keys</h2>
+<p>On the sculpture, the last line break falls between <code>BER</code> and <code>LINCLOCK</code>. The November test kept the whole second passage intact. This test lets each fragment begin at any point on the same repeating key and travel in either direction.</p>
+<table>
+<thead><tr><th>Rule tested</th><th>Periods excluded across all eight conventions</th><th>First possible period</th></tr></thead>
+<tbody><tr><td>New start and direction on each carved line</td><td>1 through 22</td><td>23</td></tr>
+<tr><td>Move that internal break to any of 22 possible boundaries</td><td>1 through 20</td><td>21</td></tr></tbody>
+</table>
+<p>The physical test reaches period 23 with just one repeated key slot. Of the 32 randomized controls, 30 also fit some physical layout at period 23 or shorter. The apparent fit is easy to reproduce by chance. Period 27 in the original alignment has no repeated key checks at all.</p>
+<details><summary>Alphabet conventions and first compatible periods</summary>
+<p>Both sides use either the ordinary alphabet (STD) or the alphabet beginning KRYPTOS (KA). The sign applies to the plaintext index before adding an unrestricted periodic key. Negating the whole key gives the same search space.</p>
+<table><thead><tr><th>Plain / cipher</th><th>Sign</th><th>Distinct shifts</th><th>Carved</th><th>Any single split</th></tr></thead><tbody>@@ROWS@@</tbody></table>
+<p>This does not cover multiple interruptions inside the known passages, a changing alphabet, or moving a known letter to another position. Each compatible period has a partial key in the evidence files. Unknown slots stay empty.</p></details>
+<h3>Alternating odd and even shifts</h3>
+<p>The 13 pairs of repeated letters produce 11 independent parity comparisons. All agree in ordinary alphabetical order. I tested whether a fixed substitution followed by a shift generated from up to five preceding values could explain the rest of the known differences.</p>
+<p>All six tested branches failed. The result excludes those affine recurrences, including both tested phases of alternation. Other ways to alternate remain possible.</p>
+<details><summary>Scope of the arithmetic proof</summary>
+<p>With an unrestricted inner permutation M and an ordinary or KRYPTOS ciphertext alphabet, subtract b times the parity of the zero based index from the shift. For b equal to 0, 1 or −1, test whether the adjusted sequence modulo 13 satisfies an affine recurrence of order at most five. This includes ordinary affine shifts modulo 26, plus shifts of twice an affine sequence modulo 13 with an alternating bit added.</p>
+<p>Eliminating M by subtracting repeated letter equations gives 11 constraints. Evaluating 371,293 coefficient vectors in each branch and solving for all starting differences produced no consistent system. A second implementation worked directly with five seeds and a bias. Both accepted planted keys. The result does not apply to the separate decimal recurrence, which reduces its sums modulo 10.</p></details>
+</section>
+<section>
+<p class="kicker">04 &nbsp; / &nbsp; Research decision</p>
+<h2>What to pursue next</h2>
+<p><strong>Prioritize independently documented alphabet construction or a new authenticated letter.</strong> A photograph or worksheet that fixes the reading direction, column order or origin would specify a test without fitting it to the text. YAR, the extra L and the physical relationship between the two panels remain open. A second interruption inside the known passages needs a physical reason for its location.</p>
+<p>The December 10 KryptosBot update reports related exclusions for identical alphabets and selected fixed alphabets. The new catalog check allows <em>every</em> plaintext permutation against each of 617,732 ciphertext alphabets. A digit span of at most nine steps leaves 30,281 of them. None meets every repeated letter equation with either sign and any five digit primer.</p>
+<p class="small">The dictionary check extends the October experiment. Its overlapping cases should not be counted twice. The separate claim of 61.8 million earlier configurations remains unverified. I used no English scoring and assumed no additional plaintext.</p>
+<details><summary>Reproduction and validation</summary>
+<p>The December evidence package contains the six registered protocols, data, source, compressed results, and original ledger additions. The first experiment compares two algorithms. All 12 planted mappings returned and all 12 altered tuples were rejected. Both sets of 16 randomized controls had zero dictionary hits. This result eliminates a restricted class without establishing a preference for an alternative.</p>
+<p>For the unrestricted bounds, 192 smaller instances were checked by exhaustive completion. The single letter table was checked independently for 39 × 97 × 26 = 98,358 entries, including every known letter. The row study recovered all 32 planted configurations, and the recurrence study recovered 16 plus an additional independent example.</p></details>
+</section>
+<footer>
+<div class="kicker">Sources and provenance</div>
+<ol>
+<li><a href="https://github.com/lionatzion/KryptosCipher/blob/2f87cdb3258471e50b282b90b3dd5f49afbc5cd4/docs/ACTIVE_ROADMAP.md">November project roadmap</a> and <a href="https://github.com/lionatzion/KryptosCipher/blob/2f87cdb3258471e50b282b90b3dd5f49afbc5cd4/docs/OPUS_K4_EXPERIMENT_PREREG.md">October catalog definition</a>.</li>
+<li><a href="https://www.cia.gov/legacy/headquarters/kryptos-sculpture/">CIA panel transcription</a> for the 4, 31, 31, 31 line lengths. <a href="https://www.scientificamerican.com/article/cia-kryptos-puzzle-creator-releases-final-clues/">Scientific American</a> reports Sanborn’s World Clock clarification.</li>
+<li>Richard Bean, <a href="https://richardbean.id.au/papers/03_Bean_HistoCrypt2021.pdf">Cryptodiagnosis of “Kryptos K4”</a>, HistoCrypt 2021, section 3. The earlier 39 primer count is his result. This report extends it with keyword bounds and conditional letter checks.</li>
+<li>KryptosBot, <a href="https://www.kryptosbot.com/research-questions/">research questions</a>, updated December 10, 2026, <a href="https://www.kryptosbot.com/crib-parity/">parity observation</a>, and <a href="https://www.kryptosbot.com/archive/">archive notes</a>. Independent community research. The appearance of ECLIPSE in notes does not establish a K4 keyword.</li>
+<li><a href="https://alexisrondeau.me/k4/">December 7 research record</a> and <a href="https://solvekryptos.com/solution">SolveKryptos</a> for public status and the conditional comparison. No private answer was used.</li>
+</ol>
+<p>Prepared December 12, 2026. This report works offline. Only the source links require a connection.</p>
+</footer>
+</main>
+<script>
+'use strict';
+const data=@@DATA@@;
+const byId=id=>document.getElementById(id);
+const positions=new Map(data.positions.map(r=>[r.position,r]));
+const letters="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+let current=53;
+function choose(x){
+  const rec=positions.get(current);
+  const found=data.primers.filter(seed=>data.allowed[seed][current-1].includes(x));
+  if(rec.counts[letters.indexOf(x)]!==found.length)throw Error('Mismatched evidence');
+  document.querySelectorAll('.choice').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.letter===x)));
+  byId('readout').textContent=found.length?('If '+current+' is '+x+', '+found.length+' of 39 primers remain possible.') :
+  ('If '+current+' is confirmed as '+x+', this direct decimal Gromark family is ruled out.');
+  byId('keys').textContent=found.join('  ·  ');
+}
+function show(n){
+  if(!positions.has(n))return;
+  current=n;
+  const rec=positions.get(n);
+  byId('position').value=String(n);
+  byId('posdesc').textContent='Position '+n+' carries '+rec.cipher+'. '+(rec.forbidden?'Impossible letters under this model include '+[...rec.forbidden].join(', ')+'.':'Every letter remains possible here.')+' At most '+Math.max(...rec.counts)+' primers survive.';
+  document.querySelectorAll('.cell:enabled').forEach(el=>el.setAttribute('aria-pressed',String(Number(el.dataset.pos)===n)));
+  document.querySelectorAll('.choice').forEach((el,i)=>{
+    const num=rec.counts[i];
+    el.querySelector('span').textContent=String(num);
+    el.setAttribute('aria-pressed','false');
+    el.classList.toggle('none',num===0);
+    el.setAttribute('aria-label',letters[i]+', '+num+' compatible primers');
+  });
+  byId('readout').textContent='Choose a letter to see compatible starting values.';
+  byId('keys').textContent='';
+}
+byId('position').addEventListener('change',event=>show(Number(event.target.value)));
+document.querySelectorAll('[data-go]').forEach(el=>el.addEventListener('click',()=>show(Number(el.dataset.go))));
+document.querySelectorAll('.cell:enabled').forEach(el=>el.addEventListener('click',()=>show(Number(el.dataset.pos))));
+document.querySelectorAll('.choice').forEach(el=>el.addEventListener('click',()=>choose(el.dataset.letter)));
+show(53);
+</script>
+</body></html>

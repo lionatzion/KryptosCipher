@@ -1,8 +1,18 @@
 # Active research roadmap
 
-Refinement dated November 23, 2026. These are three proposed experiments, not
-executed campaigns or new exclusions. Freeze each experiment's equations,
-inputs, code hash, budget and controls before inspecting its K4 results.
+## December 12, 2026 update
+
+[The December study](../research/december_20261212/README.md) tested specific models from
+each proposal below. The [ledger](HYPOTHESIS_LEDGER.json) records the exact limits.
+
+| November question | Result | Still open |
+|---|---|---|
+| Decimal Gromark | No catalog alphabet works with the specified five digit recurrence and an arbitrary plaintext alphabet. | Two unrestricted alphabets allow 39 primers. Another confirmed letter could narrow them. |
+| Alternating parity | All six tested affine projections through order five fail. | Other independently specified generators and nonlinear schedules. |
+| Interrupted keys | Periods 1 through 22 fail for independent line starts and directions. One movable internal split still excludes 1 through 20. | Independently measured YAR and extra L geometry, or multiple interruptions justified by physical evidence. |
+
+The following specifications reproduce the November 23 plan for context.
+Freeze any additional tests and their controls before examining K4 results.
 
 ## 1. Bounded base-10 keyword Gromark
 

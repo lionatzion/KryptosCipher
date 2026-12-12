@@ -1,0 +1,2482 @@
+{
+  "primers": 100000,
+  "component_sizes": [
+    9,
+    7,
+    4,
+    4,
+    3
+  ],
+  "relative_pass": 39,
+  "packable": 39,
+  "positive_controls": 12,
+  "tampered_checks": 12,
+  "mini_instances": 192,
+  "minimum": {
+    "cipher": 10,
+    "plain": 10,
+    "both_max": 15,
+    "sum": 26
+  },
+  "plus_sign_orbits": 46128,
+  "complete": true,
+  "by_primer": {
+    "10319": {
+      "orbits": 1357,
+      "minima": {
+        "cipher": 13,
+        "plain": 13,
+        "both_max": 16,
+        "sum": 31
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "ODFGNPQUIJMVCWHXABYRZTKLSE",
+            "IJMVCWHXABYRZTKLSEO",
+            8
+          ],
+          "cipher": [
+            "ITABCDEHLMNOPUVRKZJYFSWQXG",
+            "RKZJYFSWQXGIT",
+            15
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "OGJANCDFIKMPRUVWXYTHLSBQZE",
+            "THLSBQZEOGJAN",
+            18
+          ],
+          "cipher": [
+            "ATMKOPUWXBCVRDZNEHSYFLIQJG",
+            "BCVRDZNEHSYFLIQJGATM",
+            9
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "OGYZNRDFIJMPQUVWXATHLSBKCE",
+            "ATHLSBKCEOGYZNR",
+            17
+          ],
+          "cipher": [
+            "JTABCDEHILOVRUZNWKSYFMXQPG",
+            "RUZNWKSYFMXQPGJT",
+            12
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "OGYZNRDFIJMPQUVWXATHLSBKCE",
+            "ATHLSBKCEOGYZNR",
+            17
+          ],
+          "cipher": [
+            "JTABCDEHILOVRUZNWKSYFMXQPG",
+            "RUZNWKSYFMXQPGJT",
+            12
+          ]
+        }
+      }
+    },
+    "12042": {
+      "orbits": 1224,
+      "minima": {
+        "cipher": 15,
+        "plain": 13,
+        "both_max": 16,
+        "sum": 31
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "OLQUVTHSWBDFGJMPAXYRINKZCE",
+            "AXYRINKZCEOLQUVTHSW",
+            16
+          ],
+          "cipher": [
+            "JOUSNRABCDEHIKLPTQFZMWGVXY",
+            "QFZMWGVXYJOUSNR",
+            17
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "OVHWABDFGJKLMPQTUSRXINYCZE",
+            "SRXINYCZEOVHW",
+            17
+          ],
+          "cipher": [
+            "NKLZABCVWXDEHSPRTQFMIJGOUY",
+            "DEHSPRTQFMIJGOUYNKLZ",
+            10
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "OLDFATHSGBKMPQUVWXYRINJZCE",
+            "RINJZCEOLDFATHSG",
+            19
+          ],
+          "cipher": [
+            "UKLSNRABCDEHIJOPTQFZMWGVXY",
+            "QFZMWGVXYUKLSNR",
+            17
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "OLDFATHSGBKMPQUVWXYRINJZCE",
+            "RINJZCEOLDFATHSG",
+            19
+          ],
+          "cipher": [
+            "UKLSNRABCDEHIJOPTQFZMWGVXY",
+            "QFZMWGVXYUKLSNR",
+            17
+          ]
+        }
+      }
+    },
+    "16795": {
+      "orbits": 661,
+      "minima": {
+        "cipher": 15,
+        "plain": 14,
+        "both_max": 15,
+        "sum": 29
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "GMBHTSRQUCDFIJNPKVAWOXYZLE",
+            "KVAWOXYZLEGMBHTSRQU",
+            16
+          ],
+          "cipher": [
+            "JNOPSTUWMABQCDLEKYZXFVRGHI",
+            "MABQCDLEKYZXFVR",
+            8
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "ELFGJOYHBCZNRIADKMPQSTUVWX",
+            "ELFGJOYHBCZNRI",
+            0
+          ],
+          "cipher": [
+            "DEGRVFHZYNMIJOQPKULWTSXABC",
+            "FHZYNMIJOQPKULWTSX",
+            5
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "ADFGJMPQUVWXIRNLCBHYOTSZKE",
+            "IRNLCBHYOTSZKE",
+            12
+          ],
+          "cipher": [
+            "BCDEHTUWXZPQVRIMNYJOFSLGKA",
+            "PQVRIMNYJOFSLGK",
+            10
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "ADFGJMPQUVWXIRNLCBHYOTSZKE",
+            "IRNLCBHYOTSZKE",
+            12
+          ],
+          "cipher": [
+            "BCDEHTUWXZPQVRIMNYJOFSLGKA",
+            "PQVRIMNYJOFSLGK",
+            10
+          ]
+        }
+      }
+    },
+    "16953": {
+      "orbits": 1034,
+      "minima": {
+        "cipher": 15,
+        "plain": 12,
+        "both_max": 16,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "ELKIHTWXYZSBRCDFGJMPQUVNAO",
+            "NAOELKIHTWXYZSBR",
+            23
+          ],
+          "cipher": [
+            "QFKZGUTWYXVSNRMPABCDEHIJLO",
+            "FKZGUTWYXVSNRMP",
+            1
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EFGIJLMPQTUVWXSDAHYZKRCNBO",
+            "SDAHYZKRCNBO",
+            14
+          ],
+          "cipher": [
+            "QFABGHTZYCDEIJVSLROUKWXMPN",
+            "YCDEIJVSLROUKWXMPNQF",
+            8
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "ELKIHTWXYZSBRCDFGJMPQUVNAO",
+            "NAOELKIHTWXYZSBR",
+            23
+          ],
+          "cipher": [
+            "QFKZGUTWYXVSNRMPABCDEHIJLO",
+            "FKZGUTWYXVSNRMP",
+            1
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "OANBYCRDFGHJMPQSUVWXTZIKLE",
+            "TZIKLEOANBYCR",
+            20
+          ],
+          "cipher": [
+            "JLNPMABCDEHIRUSVOYWTXGZKFQ",
+            "SVOYWTXGZKFQJLNPM",
+            14
+          ]
+        }
+      }
+    },
+    "20173": {
+      "orbits": 936,
+      "minima": {
+        "cipher": 14,
+        "plain": 13,
+        "both_max": 16,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "HOGVNDFIJMPQULCWXYRTSABKZE",
+            "LCWXYRTSABKZEHOGVN",
+            13
+          ],
+          "cipher": [
+            "ABCDEHIJOPVZUMWLKRNSGQXYTF",
+            "UMWLKRNSGQXYTF",
+            12
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EFGJMPSTUVWXKLAHRQIBCNYZOD",
+            "KLAHRQIBCNYZO",
+            12
+          ],
+          "cipher": [
+            "FTYHQGISJRABCDEZVOUKLMWNXP",
+            "VOUKLMWNXPFTYHQGISJR",
+            16
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EJVHRSTBCDFGLMPQUKIAWNXYOZ",
+            "KIAWNXYOZEJVHRST",
+            17
+          ],
+          "cipher": [
+            "FTYOQGSURMWNXPZVABCDEHIJKL",
+            "FTYOQGSURMWNXPZV",
+            0
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EFGJMPQUVWXHRSTBCKIALNYZOD",
+            "HRSTBCKIALNYZO",
+            11
+          ],
+          "cipher": [
+            "FTYOQGABCDEHIJSURMWNXPZVKL",
+            "RMWNXPZVKLFTYOQG",
+            16
+          ]
+        }
+      }
+    },
+    "20707": {
+      "orbits": 1343,
+      "minima": {
+        "cipher": 15,
+        "plain": 12,
+        "both_max": 15,
+        "sum": 28
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EBADHORUVWXYCFLGJMTPSQKINZ",
+            "CFLGJMTPSQKINZEB",
+            12
+          ],
+          "cipher": [
+            "SGYKTNLQFABCDMOPUWXZVEHIJR",
+            "VEHIJRSGYKTNLQF",
+            20
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EFGJMOPQRUVWXLCYKTBSZHAIND",
+            "LCYKTBSZHAIN",
+            13
+          ],
+          "cipher": [
+            "LGYITJUQFABCDEHMOPZVWXNKRS",
+            "VWXNKRSLGYITJUQF",
+            19
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EBADHOPRUVWXYCLFGJTMSQKINZ",
+            "CLFGJTMSQKINZEB",
+            13
+          ],
+          "cipher": [
+            "SGYKTNLQFABCDEMOPUWZVHIJXR",
+            "VHIJXRSGYKTNLQF",
+            20
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EFGJMOPQRUVWXLCYKTBSZHAIND",
+            "LCYKTBSZHAIN",
+            13
+          ],
+          "cipher": [
+            "LGYITJUQFABCDEHMOPZVWXNKRS",
+            "VWXNKRSLGYITJUQF",
+            19
+          ]
+        }
+      }
+    },
+    "22856": {
+      "orbits": 548,
+      "minima": {
+        "cipher": 14,
+        "plain": 15,
+        "both_max": 15,
+        "sum": 29
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EMPADFGJRSCKQUTNLIVOBHWXYZ",
+            "CKQUTNLIVOBHWXYZEMP",
+            10
+          ],
+          "cipher": [
+            "BCFLDEYAGHIKMOPRSUWVJQNTXZ",
+            "VJQNTXZBCFLDEY",
+            19
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "TJHBYSOCIRNDFGKMPQUVWXAZLE",
+            "AZLETJHBYSOCIRN",
+            22
+          ],
+          "cipher": [
+            "ONTPQMABCDEHIJKZUGWYXVLFSR",
+            "UGWYXVLFSRONTPQM",
+            16
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EFGJKMPQRSCBHUTNLIVOWXAYZD",
+            "CBHUTNLIVOWXAYZ",
+            10
+          ],
+          "cipher": [
+            "BCFDKEYAGHIJMNPRSUWVOQLTXZ",
+            "VOQLTXZBCFDKEY",
+            19
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EFGJKMPQRSCBHUTNLIVOWXAYZD",
+            "CBHUTNLIVOWXAYZ",
+            10
+          ],
+          "cipher": [
+            "BCFDKEYAGHIJMNPRSUWVOQLTXZ",
+            "VOQLTXZBCFDKEY",
+            19
+          ]
+        }
+      }
+    },
+    "26717": {
+      "orbits": 1316,
+      "minima": {
+        "cipher": 14,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 31
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EFGJMPQKDUBVWCSRHTXYILZNOA",
+            "KDUBVWCSRHTXYILZNO",
+            7
+          ],
+          "cipher": [
+            "UWQZYXFLKGABCDEHIJNOPRMSVT",
+            "MSVTUWQZYXFLKG",
+            22
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "JONWKIRHCXYZABDFGLMPQTUVSE",
+            "SEJONWKIRHCXYZ",
+            24
+          ],
+          "cipher": [
+            "TPAKLNOUWZBCDEVSGRHFIYJQXM",
+            "BCDEVSGRHFIYJQXMTP",
+            10
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EHWDFGJKMPQSUVTCXRLYIBZNOA",
+            "TCXRLYIBZNOAEHW",
+            14
+          ],
+          "cipher": [
+            "ZOQNYWFLKGABCDEHIJRUSVPXMT",
+            "SVPXMTZOQNYWFLKG",
+            20
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EHWDFGJKMPQSUVTCXRLYIBZNOA",
+            "TCXRLYIBZNOAEHW",
+            14
+          ],
+          "cipher": [
+            "ZOQNYWFLKGABCDEHIJRUSVPXMT",
+            "SVPXMTZOQNYWFLKG",
+            20
+          ]
+        }
+      }
+    },
+    "30016": {
+      "orbits": 1253,
+      "minima": {
+        "cipher": 14,
+        "plain": 14,
+        "both_max": 15,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "RIMPQONUVWBDFGHJALKXYTSCZE",
+            "ALKXYTSCZERIMPQONUVW",
+            16
+          ],
+          "cipher": [
+            "QABCDEHIJNOUVSLKZYRMPWFTGX",
+            "SLKZYRMPWFTGXQ",
+            13
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EFGJMPSTUVWLDQKRAXCNOHYZIB",
+            "LDQKRAXCNOHYZI",
+            11
+          ],
+          "cipher": [
+            "NGTFHIJOYARBZCDSVKLEUPMWXQ",
+            "ARBZCDSVKLEUPMWXQNGT",
+            9
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EVCSTHWXLBYKZADFGJMNOPQUIR",
+            "IREVCSTHWXLBYKZ",
+            24
+          ],
+          "cipher": [
+            "UGTFWPMRYZNXSVKLABCDEHIJOQ",
+            "GTFWPMRYZNXSVKL",
+            1
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EVCSTHWXLBYKZADFGJMNOPQUIR",
+            "IREVCSTHWXLBYKZ",
+            24
+          ],
+          "cipher": [
+            "UGTFWPMRYZNXSVKLABCDEHIJOQ",
+            "GTFWPMRYZNXSVKL",
+            1
+          ]
+        }
+      }
+    },
+    "30640": {
+      "orbits": 764,
+      "minima": {
+        "cipher": 15,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 31
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "CDFNPRUVWXKGJBASMTQYHZILOE",
+            "KGJBASMTQYHZILOE",
+            10
+          ],
+          "cipher": [
+            "ABCDEHIKORUSNJLVWYGZTXMQFP",
+            "SNJLVWYGZTXMQFP",
+            11
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "CDFNPRUVWXYZSGTJBKMQLAIHOE",
+            "SGTJBKMQLAIHOE",
+            12
+          ],
+          "cipher": [
+            "ABCDEHRUSIJOVWKNZYGXTLMQFP",
+            "SIJOVWKNZYGXTLMQFP",
+            8
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "CDFNPRUVWXKGJBASMTQYHZILOE",
+            "KGJBASMTQYHZILOE",
+            10
+          ],
+          "cipher": [
+            "ABCDEHIKORUSNJLVWYGZTXMQFP",
+            "SNJLVWYGZTXMQFP",
+            11
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "CDFNPRUVWXKGJBASMTQYHZILOE",
+            "KGJBASMTQYHZILOE",
+            10
+          ],
+          "cipher": [
+            "ABCDEHIKORUSNJLVWYGZTXMQFP",
+            "SNJLVWYGZTXMQFP",
+            11
+          ]
+        }
+      }
+    },
+    "30690": {
+      "orbits": 831,
+      "minima": {
+        "cipher": 15,
+        "plain": 14,
+        "both_max": 15,
+        "sum": 29
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EHCBDFGJMAPQSKUTVNWLXYORIZ",
+            "APQSKUTVNWLXYORIZEHC",
+            9
+          ],
+          "cipher": [
+            "TFZPNIMGYLABCDEHKORUWSVQJX",
+            "SVQJXTFZPNIMGYL",
+            21
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "HIROWXKYNZADFGJLMPQTUVSCBE",
+            "SCBEHIROWXKYNZ",
+            22
+          ],
+          "cipher": [
+            "DEQKHIZABCLOVSJURYGMWXPNFT",
+            "SJURYGMWXPNFTDEQKHIZ",
+            13
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EQHKBDFGJMPRSUVTCNWLXYOZIA",
+            "TCNWLXYOZIAEQHK",
+            15
+          ],
+          "cipher": [
+            "TFZOWNKGYABCDEHIJPRUMSVQXL",
+            "MSVQXLTFZOWNKGY",
+            20
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EFGKMPQUVWXRSDJTCNYLZHOBIA",
+            "RSDJTCNYLZHOBI",
+            11
+          ],
+          "cipher": [
+            "TFZOWXKGYABCDEHIJPRUMSVQNL",
+            "MSVQNLTFZOWXKGY",
+            20
+          ]
+        }
+      }
+    },
+    "30987": {
+      "orbits": 696,
+      "minima": {
+        "cipher": 13,
+        "plain": 13,
+        "both_max": 16,
+        "sum": 31
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "GKQUBCRIDFHJLMPNTVWASXYOZE",
+            "NTVWASXYOZEGKQUBCRI",
+            15
+          ],
+          "cipher": [
+            "HIJNOPTUWZVCDRQLSYEKFXMABG",
+            "VCDRQLSYEKFXM",
+            10
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "MXCRHAYIZDFGJKLNPQTUVWSOBE",
+            "SOBEMXCRHAYIZ",
+            22
+          ],
+          "cipher": [
+            "CLPABKTUWXDZVEQRHYSMFIJNOG",
+            "DZVEQRHYSMFIJNOGCLP",
+            10
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EWOSKBXTRCNLAYZDFGIJMPQUVH",
+            "HEWOSKBXTRCNLAYZ",
+            25
+          ],
+          "cipher": [
+            "GHIJOFNSYPRQKVZULWMTXABCDE",
+            "FNSYPRQKVZULWMTX",
+            5
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EWOTXKYLHZNRCABDFGIJMPQUVS",
+            "SEWOTXKYLHZNRC",
+            25
+          ],
+          "cipher": [
+            "GHISUFREYVZQPKJNOLWTXMABCD",
+            "FREYVZQPKJNOLWTXM",
+            5
+          ]
+        }
+      }
+    },
+    "36650": {
+      "orbits": 2107,
+      "minima": {
+        "cipher": 10,
+        "plain": 14,
+        "both_max": 15,
+        "sum": 29
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "ELDFONPQUVIHGJMBWCXYRKSAZT",
+            "IHGJMBWCXYRKSAZTELDFO",
+            10
+          ],
+          "cipher": [
+            "YLKSRGVQZFTABCDEHIJMNOPUWX",
+            "LKSRGVQZFT",
+            1
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "CAHKMPQUVWXYZDLITFGSNOJRBE",
+            "DLITFGSNOJRBEC",
+            13
+          ],
+          "cipher": [
+            "ABCDEHIZJVORSUWTFXQNGPKLMY",
+            "JVORSUWTFXQNGPKLMY",
+            8
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "ELDFONKGACIJRUVWXYZHMPSBQT",
+            "HMPSBQTELDFONKG",
+            19
+          ],
+          "cipher": [
+            "YXNSRGVQZFTMLKPABCDEHIJOUW",
+            "XNSRGVQZFTMLKP",
+            1
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "ELDFONKGACIJRUVWXYZHMPSBQT",
+            "HMPSBQTELDFONKG",
+            19
+          ],
+          "cipher": [
+            "YXNSRGVQZFTMLKPABCDEHIJOUW",
+            "XNSRGVQZFTMLKP",
+            1
+          ]
+        }
+      }
+    },
+    "38175": {
+      "orbits": 906,
+      "minima": {
+        "cipher": 15,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "VWXDFGJKMPQUTALSICRYOBNZHE",
+            "TALSICRYOBNZHEVWX",
+            12
+          ],
+          "cipher": [
+            "EHIJOVZKRPULSQMTWXNGFYABCD",
+            "KRPULSQMTWXNGFY",
+            7
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EHYNBOZRCISLATDFGJKMPQUVWX",
+            "EHYNBOZRCISLAT",
+            0
+          ],
+          "cipher": [
+            "HIJOYFGNUWTMQSLXPRKZVABCDE",
+            "FGNUWTMQSLXPRKZV",
+            5
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EHYNBOZRCISLATDFGJKMPQUVWX",
+            "EHYNBOZRCISLAT",
+            0
+          ],
+          "cipher": [
+            "HIJOYFGNUWTMQSLXPRKZVABCDE",
+            "FGNUWTMQSLXPRKZV",
+            5
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EHYNBOZRCISLATDFGJKMPQUVWX",
+            "EHYNBOZRCISLAT",
+            0
+          ],
+          "cipher": [
+            "HIJOYFGNUWTMQSLXPRKZVABCDE",
+            "FGNUWTMQSLXPRKZV",
+            5
+          ]
+        }
+      }
+    },
+    "38254": {
+      "orbits": 1108,
+      "minima": {
+        "cipher": 12,
+        "plain": 13,
+        "both_max": 16,
+        "sum": 29
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "UBVWDFGHJMPQKSAXCYTRLIZONE",
+            "KSAXCYTRLIZONEUBVW",
+            12
+          ],
+          "cipher": [
+            "BCDEHIJKMRSUWVLPOTGZQYFXNA",
+            "VLPOTGZQYFXN",
+            13
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "FGHJMPQSUVWXTKLADCYZRIBONE",
+            "TKLADCYZRIBON",
+            12
+          ],
+          "cipher": [
+            "DEHRSUWVKMIJOZXLPTGNQYFABC",
+            "VKMIJOZXLPTGNQYF",
+            7
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "FGJMPQUVWBKDASXHCYTRLIZONE",
+            "BKDASXHCYTRLIZON",
+            9
+          ],
+          "cipher": [
+            "DEHIJKNOMRSULVWPXTGZQYFABC",
+            "MRSULVWPXTGZQYF",
+            8
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "BVWDFGHJMPQUKSAXCYTRLIZONE",
+            "KSAXCYTRLIZONEBVW",
+            12
+          ],
+          "cipher": [
+            "BCDEHIJKMRSUWVLPOTGZQYFNXA",
+            "VLPOTGZQYFNX",
+            13
+          ]
+        }
+      }
+    },
+    "38888": {
+      "orbits": 645,
+      "minima": {
+        "cipher": 15,
+        "plain": 14,
+        "both_max": 17,
+        "sum": 31
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "ECLMNPRUVIDFGKJABHSQTWXYZO",
+            "IDFGKJABHSQTWXYZOE",
+            9
+          ],
+          "cipher": [
+            "SFVGYIZJQMPTABCDEHKNOUWLRX",
+            "LRXSFVGYIZJQMPT",
+            23
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "OPQUVWXYZLRFGJMCITASKNHBDE",
+            "LRFGJMCITASKNH",
+            9
+          ],
+          "cipher": [
+            "IJOUWZPMBVLSCRTKDQEXNYGAFH",
+            "PMBVLSCRTKDQEXNYG",
+            6
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EDLFNKGACIJMPRUVWXSQTYBHZO",
+            "SQTYBHZOEDLFNKG",
+            18
+          ],
+          "cipher": [
+            "SFVGYDZEQHKTABCLMPUWXIJORN",
+            "IJORNSFVGYDZEQHKT",
+            21
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "OPQUVWXYZLRFGJMCITASKNHBDE",
+            "LRFGJMCITASKNH",
+            9
+          ],
+          "cipher": [
+            "IJOUWZPMBVLSCRTKDQEXNYGAFH",
+            "PMBVLSCRTKDQEXNYG",
+            6
+          ]
+        }
+      }
+    },
+    "40909": {
+      "orbits": 3422,
+      "minima": {
+        "cipher": 10,
+        "plain": 12,
+        "both_max": 15,
+        "sum": 27
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EDFGVONWXKYABHJMPQURTCLZSI",
+            "RTCLZSIEDFGVONWXKY",
+            19
+          ],
+          "cipher": [
+            "SZMRYXFGTQABCDEHIJKLNOPUVW",
+            "SZMRYXFGTQ",
+            0
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "IJMPQUVWXYZCFRSALKTNOGHBDE",
+            "CFRSALKTNOGH",
+            11
+          ],
+          "cipher": [
+            "EHIJMOULKRPZSWVNQTGFXYABCD",
+            "LKRPZSWVNQTGFXY",
+            7
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "IJMPQUVWXYZCFRSALKTNOGHBDE",
+            "CFRSALKTNOGH",
+            11
+          ],
+          "cipher": [
+            "EHIJMOULKRPZSWVNQTGFXYABCD",
+            "LKRPZSWVNQTGFXY",
+            7
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "IJMPQUVWXYZCFRSALKTNOGHBDE",
+            "CFRSALKTNOGH",
+            11
+          ],
+          "cipher": [
+            "EHIJMOULKRPZSWVNQTGFXYABCD",
+            "LKRPZSWVNQTGFXY",
+            7
+          ]
+        }
+      }
+    },
+    "44157": {
+      "orbits": 1155,
+      "minima": {
+        "cipher": 13,
+        "plain": 12,
+        "both_max": 15,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "FGJOLMNITPCQUSRVWAXYHKBZDE",
+            "LMNITPCQUSRVWAXYHKBZ",
+            4
+          ],
+          "cipher": [
+            "TMWVSXRPABCDEHIJKLNOUFZYGQ",
+            "FZYGQTMWVSXRP",
+            21
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "BRJOYZNIADFGKLMPQTUVWXSCHE",
+            "SCHEBRJOYZNI",
+            22
+          ],
+          "cipher": [
+            "TBCDEZAKLOUWVSMRHIJXPFNYGQ",
+            "VSMRHIJXPFNYGQTBCDEZ",
+            12
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EHJMPQRSUVCDTFGWLKINXAOYZB",
+            "CDTFGWLKINXAOYZ",
+            10
+          ],
+          "cipher": [
+            "QGYNFABCDEHIJPRUSVOMWLKXZT",
+            "SVOMWLKXZTQGYNF",
+            16
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EHJMPQRSUVCDTFGWLKINXAOYZB",
+            "CDTFGWLKINXAOYZ",
+            10
+          ],
+          "cipher": [
+            "QGYNFABCDEHIJPRUSVOMWLKXZT",
+            "SVOMWLKXZTQGYNF",
+            16
+          ]
+        }
+      }
+    },
+    "52654": {
+      "orbits": 566,
+      "minima": {
+        "cipher": 15,
+        "plain": 15,
+        "both_max": 17,
+        "sum": 33
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "BDHJMPQUKFGIAVNSWOTXYZLCRE",
+            "KFGIAVNSWOTXYZLCRE",
+            8
+          ],
+          "cipher": [
+            "CDEHIKLTURJOQZSVFMGWXYPNAB",
+            "RJOQZSVFMGWXYPN",
+            9
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EFGRCAWXOKHNBDIJLMPQTUVSYZ",
+            "SYZEFGRCAWXOKHN",
+            23
+          ],
+          "cipher": [
+            "CDERYPHGIFMLKQJNABTUWXOVSZ",
+            "OVSZCDERYPHGIFMLKQJN",
+            22
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EFGLMPQTOJSNUAIVWKXRCYHZBD",
+            "OJSNUAIVWKXRCYHZ",
+            8
+          ],
+          "cipher": [
+            "MNOUYEHGIFVSZQJWRXTLKPABCD",
+            "EHGIFVSZQJWRXTLKP",
+            5
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "BDHJMPQUKFGIAVNSWOTXYZLCRE",
+            "KFGIAVNSWOTXYZLCRE",
+            8
+          ],
+          "cipher": [
+            "CDEHIKLTURJOQZSVFMGWXYPNAB",
+            "RJOQZSVFMGWXYPN",
+            9
+          ]
+        }
+      }
+    },
+    "54258": {
+      "orbits": 691,
+      "minima": {
+        "cipher": 14,
+        "plain": 10,
+        "both_max": 16,
+        "sum": 26
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "FINOPQBDGJHRKMCSTUVWAXYZLE",
+            "BDGJHRKMCSTUVWAXYZL",
+            6
+          ],
+          "cipher": [
+            "BCDEHNOPSUWKMRIVGYLTJZFXQA",
+            "KMRIVGYLTJZFXQ",
+            11
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "HINORQACDFGJMPSTUVWXYZBLKE",
+            "BLKEHINORQ",
+            22
+          ],
+          "cipher": [
+            "PABCLMOSUWXDREVHGYITZNFKQJ",
+            "DREVHGYITZNFKQJP",
+            11
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "ELFGJAMPQTSCDKRUVWXYZHONIB",
+            "HONIBELFGJAMPQTS",
+            21
+          ],
+          "cipher": [
+            "NQUFZJTLYGVORMKWXSPABCDEHI",
+            "FZJTLYGVORMKWXSP",
+            3
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "HINORQACDFGJMPSTUVWXYZBLKE",
+            "BLKEHINORQ",
+            22
+          ],
+          "cipher": [
+            "PABCLMOSUWXDREVHGYITZNFKQJ",
+            "DREVHGYITZNFKQJP",
+            11
+          ]
+        }
+      }
+    },
+    "56852": {
+      "orbits": 691,
+      "minima": {
+        "cipher": 14,
+        "plain": 10,
+        "both_max": 16,
+        "sum": 26
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EFINOPQADGJRMUCSTBVWXHYZLK",
+            "ADGJRMUCSTBVWXHYZLK",
+            7
+          ],
+          "cipher": [
+            "NGYHTZIFKQABCDELOPSUWXMRJV",
+            "MRJVNGYHTZIFKQ",
+            22
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EHINORQACDFGJMPSTUVWXYZBLK",
+            "BLKEHINORQ",
+            23
+          ],
+          "cipher": [
+            "DGYETZNFKQHPABCLMOSUWXIRJV",
+            "IRJVDGYETZNFKQHP",
+            22
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EFINOPQUVRGJCSTKBMWXHYLAZD",
+            "RGJCSTKBMWXHYLAZ",
+            9
+          ],
+          "cipher": [
+            "HGYZTLIFJQABCDEPSUWXMROVKN",
+            "MROVKNHGYZTLIFJQ",
+            20
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EHINORQACDFGJMPSTUVWXYZBLK",
+            "BLKEHINORQ",
+            23
+          ],
+          "cipher": [
+            "DGYETZNFKQHPABCLMOSUWXIRJV",
+            "IRJVDGYETZNFKQHP",
+            22
+          ]
+        }
+      }
+    },
+    "58456": {
+      "orbits": 566,
+      "minima": {
+        "cipher": 15,
+        "plain": 15,
+        "both_max": 17,
+        "sum": 33
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EBDHJMPQUKFGIAVNSWOTXYZLCR",
+            "KFGIAVNSWOTXYZLCRE",
+            9
+          ],
+          "cipher": [
+            "VFMGJOYPNABCDEHIKLTURWXQZS",
+            "RWXQZSVFMGJOYPN",
+            20
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "GWKXHYBORCNDFIJLMPQTUVSZAE",
+            "SZAEGWKXHYBORCN",
+            22
+          ],
+          "cipher": [
+            "PCQABMOTUWXDVSZEHIRYLKGJFN",
+            "DVSZEHIRYLKGJFNPCQ",
+            11
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "DFGJWXHOBYNZAIRCKLMPQTUVSE",
+            "SEDFGJWXHOBYNZAIR",
+            24
+          ],
+          "cipher": [
+            "INQUWXPTLKBMCDVSZEJYROGAFH",
+            "PTLKBMCDVSZEJYROG",
+            6
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "GJWRCXHOBYNZAIDFKLMPQTUVSE",
+            "SEGJWRCXHOBYNZAI",
+            24
+          ],
+          "cipher": [
+            "MNQUWXBTLKCDEIVSZJOYRPGAFH",
+            "BTLKCDEIVSZJOYRPG",
+            6
+          ]
+        }
+      }
+    },
+    "60101": {
+      "orbits": 3422,
+      "minima": {
+        "cipher": 10,
+        "plain": 12,
+        "both_max": 15,
+        "sum": 27
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "DFGVONWXKYABHJMPQURTCLZSIE",
+            "RTCLZSIEDFGVONWXKY",
+            18
+          ],
+          "cipher": [
+            "BCDEHIJKLNOPUVWSZMRYXFGTQA",
+            "SZMRYXFGTQ",
+            15
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EIJMPQUVWXYZASKLCTRFNOGHBD",
+            "ASKLCTRFNOGH",
+            12
+          ],
+          "cipher": [
+            "NQTGFJYABCDEHILKOURMZSWVXP",
+            "KOURMZSWVXPNQTGFJY",
+            15
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "DRFCONKGABHJMPQUVWXTYLZSIE",
+            "TYLZSIEDRFCONKG",
+            19
+          ],
+          "cipher": [
+            "MABCDKLNOUWXEVHSZIRYPFGTQJ",
+            "EVHSZIRYPFGTQJM",
+            12
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EIJMPQUVWXYZCFRSALKTNOGHBD",
+            "CFRSALKTNOGH",
+            12
+          ],
+          "cipher": [
+            "NQTGFWYABCDEHIJMOULKRPZSXV",
+            "LKRPZSXVNQTGFWY",
+            18
+          ]
+        }
+      }
+    },
+    "60319": {
+      "orbits": 1731,
+      "minima": {
+        "cipher": 12,
+        "plain": 12,
+        "both_max": 15,
+        "sum": 28
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EJMKHPBDFGRUCQVSLWTXONIYZA",
+            "CQVSLWTXONIYZAEJMKHP",
+            12
+          ],
+          "cipher": [
+            "FIQTKGYLNABCDEHMOPSUWXZJRV",
+            "JRVFIQTKGYLN",
+            23
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "ADFINOPQUVWXYZBTHLSCGRKJME",
+            "BTHLSCGRKJME",
+            14
+          ],
+          "cipher": [
+            "ABCDEHIJVROZNUPSMWLYGKTQXF",
+            "ROZNUPSMWLYGKTQXF",
+            9
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "DFGINOPQUVWXYKJMCARZBTHLSE",
+            "KJMCARZBTHLSE",
+            13
+          ],
+          "cipher": [
+            "UABCDEHIJLOPKMVRWZNYGSTQXF",
+            "KMVRWZNYGSTQXFU",
+            12
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "DFGINOPQUVWXYKJMCARZBTHLSE",
+            "KJMCARZBTHLSE",
+            13
+          ],
+          "cipher": [
+            "UABCDEHIJLOPKMVRWZNYGSTQXF",
+            "KMVRWZNYGSTQXFU",
+            12
+          ]
+        }
+      }
+    },
+    "62389": {
+      "orbits": 1056,
+      "minima": {
+        "cipher": 13,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "ELGJAOMTPSHBDFRUVWXYCIKQNZ",
+            "CIKQNZELGJAOMTPSH",
+            20
+          ],
+          "cipher": [
+            "YGWMXKFQZVLNRSABCDEHIJOPTU",
+            "GWMXKFQZVLNRS",
+            1
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "DNFCIJMPQRUVWXYASGTZOBHKLE",
+            "ASGTZOBHKLEDNF",
+            15
+          ],
+          "cipher": [
+            "PTABCDEHILOUSRKJVZQFMNWXGY",
+            "SRKJVZQFMNWXGYPT",
+            12
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "ELKHBOJTMSADFGRUVWXYCIPQNZ",
+            "CIPQNZELKHBOJTMS",
+            20
+          ],
+          "cipher": [
+            "YGIMNJFQZVOKRSWXLABCDEHPTU",
+            "GIMNJFQZVOKRSWXL",
+            1
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "ELGJAOMTPSHBDFRUVWXYCIKQNZ",
+            "CIKQNZELGJAOMTPSH",
+            20
+          ],
+          "cipher": [
+            "YGWMXKFQZVLNRSABCDEHIJOPTU",
+            "GWMXKFQZVLNRS",
+            1
+          ]
+        }
+      }
+    },
+    "66953": {
+      "orbits": 806,
+      "minima": {
+        "cipher": 13,
+        "plain": 13,
+        "both_max": 16,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "BKHMPADFGJRSUVCQTINWLOXYZE",
+            "CQTINWLOXYZEBKHMP",
+            14
+          ],
+          "cipher": [
+            "DEHIJLOPRUSVWMTQGYZFNXKABC",
+            "SVWMTQGYZFNXK",
+            10
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "ESXYOACNIKRHZBDFGJLMPQTUVW",
+            "ESXYOACNIKRHZ",
+            0
+          ],
+          "cipher": [
+            "HVSIRLFMYGQTJPKOUWXNZABCDE",
+            "SIRLFMYGQTJPKOUWXNZ",
+            2
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "FGJMPQRUVKCSBAHWTINXLOYZDE",
+            "KCSBAHWTINXLOYZ",
+            9
+          ],
+          "cipher": [
+            "IJOPKUNWRMSVXLTQGYZFABCDEH",
+            "KUNWRMSVXLTQGYZF",
+            4
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "BKHMPADFGJRSUVCQTINWLOXYZE",
+            "CQTINWLOXYZEBKHMP",
+            14
+          ],
+          "cipher": [
+            "DEHIJLOPRUSVWMTQGYZFNXKABC",
+            "SVWMTQGYZFNXK",
+            10
+          ]
+        }
+      }
+    },
+    "70094": {
+      "orbits": 1253,
+      "minima": {
+        "cipher": 14,
+        "plain": 14,
+        "both_max": 15,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "VCSTWXKLADFGJMPQUHNOYBZIRE",
+            "HNOYBZIREVCSTWXKL",
+            17
+          ],
+          "cipher": [
+            "LSVWABCDEHIJNOQUGTFXPMRYZK",
+            "GTFXPMRYZKLSVW",
+            16
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "QKRAXCDFGJMPSTUVWLNOHYZIBE",
+            "LNOHYZIBEQKRAX",
+            17
+          ],
+          "cipher": [
+            "ABCDEHRUZIJSVOQNGTFWKLXYPM",
+            "IJSVOQNGTFWKLXYPM",
+            9
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "VCSTWHXLYBKZADFGJMNOPQUIRE",
+            "IREVCSTWHXLYBKZ",
+            23
+          ],
+          "cipher": [
+            "NSVKLABCDEHIJOQUGTFWPMRYZX",
+            "GTFWPMRYZXNSVKL",
+            16
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "VCSTWHXLYBKZADFGJMNOPQUIRE",
+            "IREVCSTWHXLYBKZ",
+            23
+          ],
+          "cipher": [
+            "NSVKLABCDEHIJOQUGTFWPMRYZX",
+            "GTFWPMRYZXNSVKL",
+            16
+          ]
+        }
+      }
+    },
+    "70173": {
+      "orbits": 956,
+      "minima": {
+        "cipher": 12,
+        "plain": 14,
+        "both_max": 15,
+        "sum": 29
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "TSDFNPQUVWHBIGJCMXYALKOZRE",
+            "HBIGJCMXYALKOZRETS",
+            10
+          ],
+          "cipher": [
+            "SONTWABCDEHIJLMPUVZKFQXYRG",
+            "KFQXYRGSONTW",
+            19
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EBHOJLMKPADFGIRUVWXYZNQCST",
+            "NQCSTEBHOJLMKP",
+            21
+          ],
+          "cipher": [
+            "GRYEQFHZVKNABCDLOUWXIJTPMS",
+            "IJTPMSGRYEQFHZVKN",
+            20
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "TSQUNVWAXKYZIHBCDFGJLMOPRE",
+            "ETSQUNVWAXKYZIH",
+            25
+          ],
+          "cipher": [
+            "SLITJNOKABCDEHMPUVZWFQXYRG",
+            "WFQXYRGSLITJNOK",
+            19
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "TSDFNPQUVWXYIHBCGJMALKOZRE",
+            "IHBCGJMALKOZRETS",
+            12
+          ],
+          "cipher": [
+            "SJOTWNABCDEHILMPUVZKFQXYRG",
+            "KFQXYRGSJOTWN",
+            19
+          ]
+        }
+      }
+    },
+    "70410": {
+      "orbits": 1211,
+      "minima": {
+        "cipher": 15,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "HCBDFGJMPAQSUKTVNWLXYORIZE",
+            "AQSUKTVNWLXYORIZEHC",
+            9
+          ],
+          "cipher": [
+            "CDEHIJKRULSVQOWTFZPNXMGYAB",
+            "LSVQOWTFZPNXMGY",
+            9
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "FGKMPQUVWXRSDJTCNYLZHOBIAE",
+            "RSDJTCNYLZHOBI",
+            10
+          ],
+          "cipher": [
+            "BCDEHIPRUMSVQNJTFZOWXKGYLA",
+            "MSVQNJTFZOWXKGYL",
+            9
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "FGKMPQUVWXRSDJTCNYLZHOBIAE",
+            "RSDJTCNYLZHOBI",
+            10
+          ],
+          "cipher": [
+            "BCDEHIPRUMSVQNJTFZOWXKGYLA",
+            "MSVQNJTFZOWXKGYL",
+            9
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "FGKMPQUVWXRSDJTCNYLZHOBIAE",
+            "RSDJTCNYLZHOBI",
+            10
+          ],
+          "cipher": [
+            "BCDEHIPRUMSVQNJTFZOWXKGYLA",
+            "MSVQNJTFZOWXKGYL",
+            9
+          ]
+        }
+      }
+    },
+    "70460": {
+      "orbits": 696,
+      "minima": {
+        "cipher": 14,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 32
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EGMPBDFIJOSHTQNKUCLAVWRXYZ",
+            "HTQNKUCLAVWRXYZEGMP",
+            11
+          ],
+          "cipher": [
+            "POYGABCDEFHIJNRTSUQLVWKMZX",
+            "SUQLVWKMZXPOYG",
+            16
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EASDTBFIGOLCHJNPRUVWXYZKMQ",
+            "KMQEASDTBFIGOL",
+            23
+          ],
+          "cipher": [
+            "HLYGKIRJSFOUVWNTZMQXPABCDE",
+            "GKIRJSFOUVWNTZMQXP",
+            3
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "FGJMPQUVADWNKHXLOYIRBTZSCE",
+            "ADWNKHXLOYIRBTZS",
+            8
+          ],
+          "cipher": [
+            "CDEHIKOQLZTNJVUPFSMRWXGYAB",
+            "LZTNJVUPFSMRWXGY",
+            8
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EASDTBFIGOLCHJNPRUVWXYZKMQ",
+            "KMQEASDTBFIGOL",
+            23
+          ],
+          "cipher": [
+            "HLYGKIRJSFOUVWNTZMQXPABCDE",
+            "GKIRJSFOUVWNTZMQXP",
+            3
+          ]
+        }
+      }
+    },
+    "72856": {
+      "orbits": 1220,
+      "minima": {
+        "cipher": 14,
+        "plain": 13,
+        "both_max": 16,
+        "sum": 29
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": 1,
+          "plain": [
+            "EFGHJMPQUVSDWCXTRLYKZAIBON",
+            "SDWCXTRLYKZAIBON",
+            10
+          ],
+          "cipher": [
+            "ZJTGNQYFABCDEHIMRSUWVLPOKX",
+            "VLPOKXZJTGNQYF",
+            20
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EFGHJMPQSUVWXTKLADCYZRIBON",
+            "TKLADCYZRIBON",
+            13
+          ],
+          "cipher": [
+            "IPTGNQYFABCDEHRSLJVKMOUWZX",
+            "LJVKMOUWZXIPTGNQYF",
+            16
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EFGHJMPQSUVCDTRLWKXAYZIBON",
+            "CDTRLWKXAYZIBON",
+            11
+          ],
+          "cipher": [
+            "HITGNQYFABCDEMRSUWVLPJKOZX",
+            "VLPJKOZXHITGNQYF",
+            18
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EFGHJMPQSUVWXTDLYKCAZRIBON",
+            "TDLYKCAZRIBON",
+            13
+          ],
+          "cipher": [
+            "IPTGNQYFABCDEHRSUWVLMJKOZX",
+            "VLMJKOZXIPTGNQYF",
+            18
+          ]
+        }
+      }
+    },
+    "80303": {
+      "orbits": 1343,
+      "minima": {
+        "cipher": 15,
+        "plain": 12,
+        "both_max": 15,
+        "sum": 28
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "GADFOPQUVWXYBLRHJTMSCKINZE",
+            "BLRHJTMSCKINZEG",
+            12
+          ],
+          "cipher": [
+            "CDEHIJNOZVUMWPRSGYKTXLQFAB",
+            "VUMWPRSGYKTXLQF",
+            9
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "FHJMOPQRUVWXLCDKTGSYZAINBE",
+            "LCDKTGSYZAIN",
+            12
+          ],
+          "cipher": [
+            "CDEHMOPZVIJUKRSLGYNTWXQFAB",
+            "VIJUKRSLGYNTWXQF",
+            8
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "GADFOPQUVWXYBLRHJTMSCKINZE",
+            "BLRHJTMSCKINZEG",
+            12
+          ],
+          "cipher": [
+            "CDEHIJNOZVUMWPRSGYKTXLQFAB",
+            "VUMWPRSGYKTXLQF",
+            9
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "FHJMOPQRUVWXLCDKTGSYZAINBE",
+            "LCDKTGSYZAIN",
+            12
+          ],
+          "cipher": [
+            "CDEHMOPZVIJUKRSLGYNTWXQFAB",
+            "VIJUKRSLGYNTWXQF",
+            8
+          ]
+        }
+      }
+    },
+    "84393": {
+      "orbits": 1316,
+      "minima": {
+        "cipher": 14,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 31
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "FGJMPQKDUBVWCSRHTXYILZNOAE",
+            "KDUBVWCSRHTXYILZNO",
+            6
+          ],
+          "cipher": [
+            "BCDEHIJNOPRMSVTUWQZYXFLKGA",
+            "MSVTUWQZYXFLKG",
+            11
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EJONWKIRHCXYZABDFGLMPQTUVS",
+            "SEJONWKIRHCXYZ",
+            25
+          ],
+          "cipher": [
+            "SGRBFCYDQEMTPAKLNOUWZHIJXV",
+            "HIJXVSGRBFCYDQEMTP",
+            21
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EAONULIVWTXRSCDFGHJKMPQBYZ",
+            "BYZEAONULIVWTXRS",
+            23
+          ],
+          "cipher": [
+            "OGKLFUYZQWXTVSMRPABCDEHIJN",
+            "GKLFUYZQWXTVSMRP",
+            1
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EHONGLIBJTYRSCDFKMPQUVWXAZ",
+            "AZEHONGLIBJTYRS",
+            24
+          ],
+          "cipher": [
+            "LGOUFWYZQNXTVSMRPABCDEHIJK",
+            "GOUFWYZQNXTVSMRP",
+            1
+          ]
+        }
+      }
+    },
+    "84501": {
+      "orbits": 1050,
+      "minima": {
+        "cipher": 13,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "BFGJMNDHOPQUVWXRTAYCLZSKIE",
+            "RTAYCLZSKIEBFGJMN",
+            15
+          ],
+          "cipher": [
+            "QABCDEHIJLPUVWKRSZMYOXGTNF",
+            "KRSZMYOXGTNFQ",
+            14
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "RPQXCNBYOADFGHJKMTUVWLZSIE",
+            "LZSIERPQXCNBYO",
+            21
+          ],
+          "cipher": [
+            "QLIMNJKABCDEHVWXRSZYOPGTUF",
+            "RSZYOPGTUFQLIMNJK",
+            16
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "PKQXHNRYOZCDFGJMTUVWLASBIE",
+            "LASBIEPKQXHNRYOZ",
+            20
+          ],
+          "cipher": [
+            "QPABCDEHIMOUVLJRSZKYWNGTXF",
+            "LJRSZKYWNGTXFQP",
+            13
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EIBSALMPQTUVWXYZDOCFNHRGKJ",
+            "DOCFNHRGKJEIBS",
+            16
+          ],
+          "cipher": [
+            "FPTGNHYKZSRILVABCDEMOUWXJQ",
+            "JQFPTGNHYKZSRILV",
+            24
+          ]
+        }
+      }
+    },
+    "84551": {
+      "orbits": 490,
+      "minima": {
+        "cipher": 15,
+        "plain": 13,
+        "both_max": 17,
+        "sum": 32
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "NJMOPQADFGRUKVCWXLBIHYZTSE",
+            "KVCWXLBIHYZTSENJMOPQ",
+            12
+          ],
+          "cipher": [
+            "HIJKOPUWXZABCMVDNRTYEQGSLF",
+            "ABCMVDNRTYEQGSL",
+            10
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EKJMPQIACDFGRSTUVWXYLHOBZN",
+            "LHOBZNEKJMPQI",
+            20
+          ],
+          "cipher": [
+            "FAZGQBYTCMKDEHSLOPUWRIJVXN",
+            "RIJVXNFAZGQBYTCMKDEHS",
+            20
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "NPQODFGJMRUVWCXYALBIHZKTSE",
+            "CXYALBIHZKTSENPQO",
+            13
+          ],
+          "cipher": [
+            "HIJOPUWXLZBCMKVDNRTYEQGSAF",
+            "LZBCMKVDNRTYEQGS",
+            8
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "ESTJKHIBLMACDFGRUVWXYZOPQN",
+            "OPQNESTJKHIBLM",
+            22
+          ],
+          "cipher": [
+            "FHSGQIYTRNJVMKOUZWLXPABCDE",
+            "GQIYTRNJVMKOUZWLXP",
+            3
+          ]
+        }
+      }
+    },
+    "88254": {
+      "orbits": 1088,
+      "minima": {
+        "cipher": 14,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "LDFGVWBHJMPQURNCIXOSKYAZTE",
+            "RNCIXOSKYAZTELDFGVW",
+            13
+          ],
+          "cipher": [
+            "ABCDEHIMOPQUTJWRSFXVKYLGNZ",
+            "TJWRSFXVKYLGNZ",
+            12
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "YDFGJMPQSUVWXTNLIROCKZABHE",
+            "TNLIROCKZABHEY",
+            13
+          ],
+          "cipher": [
+            "CDEHRSUWVIQMTPZNJFOXKYLGAB",
+            "VIQMTPZNJFOXKYLG",
+            8
+          ]
+        },
+        "both_max": {
+          "sign": -1,
+          "plain": [
+            "WDFGJMPQSUVBHTNLIXORKCAYZE",
+            "BHTNLIXORKCAYZEW",
+            11
+          ],
+          "cipher": [
+            "CDENRSUWVHQITMZPJFOXKYLGAB",
+            "VHQITMZPJFOXKYLG",
+            8
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "YDFGJMPQSUVWXTNLIROCKZABHE",
+            "TNLIROCKZABHEY",
+            13
+          ],
+          "cipher": [
+            "CDEHRSUWVIQMTPZNJFOXKYLGAB",
+            "VIQMTPZNJFOXKYLG",
+            8
+          ]
+        }
+      }
+    },
+    "94157": {
+      "orbits": 946,
+      "minima": {
+        "cipher": 14,
+        "plain": 13,
+        "both_max": 16,
+        "sum": 31
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "LDIHTFGJWSBKMPQUVAXYRCNZOE",
+            "AXYRCNZOELDIHTFGJWS",
+            17
+          ],
+          "cipher": [
+            "SNRABCDEHIJKMPUQFLZGOTWYXV",
+            "QFLZGOTWYXVSNR",
+            15
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "BDIJLMPQTUVWXSKFGRCHAYNZOE",
+            "SKFGRCHAYNZOE",
+            13
+          ],
+          "cipher": [
+            "CDEVSHRABMPUWXKQFNIGLTZYJO",
+            "KQFNIGLTZYJOCDEVSHR",
+            14
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EOBNCRPQAHDFGJKMSUVWXTYIZL",
+            "TYIZLEOBNCRPQAH",
+            21
+          ],
+          "cipher": [
+            "VOYWTXGZLFQNPMKABCDEHIJRUS",
+            "SVOYWTXGZLFQNPMK",
+            25
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EOBNCRPQAHDFGJKMSUVWXTYIZL",
+            "TYIZLEOBNCRPQAH",
+            21
+          ],
+          "cipher": [
+            "VOYWTXGZLFQNPMKABCDEHIJRUS",
+            "SVOYWTXGZLFQNPMK",
+            25
+          ]
+        }
+      }
+    },
+    "98800": {
+      "orbits": 1322,
+      "minima": {
+        "cipher": 14,
+        "plain": 14,
+        "both_max": 16,
+        "sum": 30
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "FSUVWXYZDGIJMPQNHLOBKCRTAE",
+            "DGIJMPQNHLOBKCRT",
+            8
+          ],
+          "cipher": [
+            "ABCDEHIJOQTZUWNMPVFKGSLRXY",
+            "UWNMPVFKGSLRXY",
+            12
+          ]
+        },
+        "plain": {
+          "sign": 1,
+          "plain": [
+            "EATRCKBOLHNYDFGIJMPQUVWXSZ",
+            "SZEATRCKBOLHNY",
+            24
+          ],
+          "cipher": [
+            "YURLSGKFVPMNWXZTQABCDEHIJO",
+            "URLSGKFVPMNWXZTQ",
+            1
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EATRCKBOLHNYDFGIJMPQUVWXSZ",
+            "SZEATRCKBOLHNY",
+            24
+          ],
+          "cipher": [
+            "YURLSGKFVPMNWXZTQABCDEHIJO",
+            "URLSGKFVPMNWXZTQ",
+            1
+          ]
+        },
+        "sum": {
+          "sign": 1,
+          "plain": [
+            "EATRCKBOLHNYDFGIJMPQUVWXSZ",
+            "SZEATRCKBOLHNY",
+            24
+          ],
+          "cipher": [
+            "YURLSGKFVPMNWXZTQABCDEHIJO",
+            "URLSGKFVPMNWXZTQ",
+            1
+          ]
+        }
+      }
+    },
+    "98850": {
+      "orbits": 2402,
+      "minima": {
+        "cipher": 14,
+        "plain": 13,
+        "both_max": 15,
+        "sum": 29
+      },
+      "witnesses": {
+        "cipher": {
+          "sign": -1,
+          "plain": [
+            "BUHCRVDFGJMPQSTIWKLXNAYOZE",
+            "IWKLXNAYOZEBUHCRV",
+            15
+          ],
+          "cipher": [
+            "ABCDEHIJORUWSVQTKZFLGNXMPY",
+            "SVQTKZFLGNXMPY",
+            12
+          ]
+        },
+        "plain": {
+          "sign": -1,
+          "plain": [
+            "ABDHJMPQUVWXYSTICRLFNGKOZE",
+            "STICRLFNGKOZE",
+            13
+          ],
+          "cipher": [
+            "ABCDEHIJORMPSVQTUZFWGKNXLY",
+            "MPSVQTUZFWGKNXLY",
+            10
+          ]
+        },
+        "both_max": {
+          "sign": 1,
+          "plain": [
+            "EBOLFNGTSDIJMPQUVWXYARCZKH",
+            "ARCZKHEBOLFNGTS",
+            20
+          ],
+          "cipher": [
+            "YPMWZGNFVSTQRXABCDEHIJLOUK",
+            "KYPMWZGNFVSTQRX",
+            25
+          ]
+        },
+        "sum": {
+          "sign": -1,
+          "plain": [
+            "ABDHJMPQUVWXYSTICRLFNGKOZE",
+            "STICRLFNGKOZE",
+            13
+          ],
+          "cipher": [
+            "ABCDEHIJORMPSVQTUZFWGKNXLY",
+            "MPSVQTUZFWGKNXLY",
+            10
+          ]
+        }
+      }
+    }
+  }
+}

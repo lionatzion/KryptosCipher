@@ -1,0 +1,795 @@
+{
+  "indices": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+  ],
+  "cases": [
+    {
+      "id": "plant0",
+      "cipher": "RDNFQINHXSDODIRJHLEAVOIWRTUQRDOIWRKTOTVVGOROYKYPLDBZGSWPUMBQHGLBOQVATJVUJZIBKHHOYXBCMHINVGNXZGSKT",
+      "known": "RZJQVCHQERZJQARHNPVDNCDO",
+      "expected": {
+        "alphabet": "ABSCIDEFGHJKLMNOPQRTUVWXYZ",
+        "sign": -1,
+        "primer": "00000",
+        "plaintext_positions": {
+          "A": 1,
+          "C": 20,
+          "D": 10,
+          "E": 5,
+          "H": 17,
+          "J": 22,
+          "N": 21,
+          "O": 25,
+          "P": 0,
+          "Q": 18,
+          "R": 15,
+          "V": 19,
+          "Z": 4
+        }
+      }
+    },
+    {
+      "id": "tamper0",
+      "cipher": "RDNFQINHXSDODIRJHLEAVOIWRTUQRDPIWRKTOTVVGOROYKYPLDBZGSWPUMBQHGLBOQVATJVUJZIBKHHOYXBCMHINVGNXZGSKT",
+      "known": "RZJQVCHQERZJQARHNPVDNCDO",
+      "excluded": {
+        "alphabet": "ABSCIDEFGHJKLMNOPQRTUVWXYZ",
+        "sign": -1,
+        "primer": "00000",
+        "plaintext_positions": {
+          "A": 1,
+          "C": 20,
+          "D": 10,
+          "E": 5,
+          "H": 17,
+          "J": 22,
+          "N": 21,
+          "O": 25,
+          "P": 0,
+          "Q": 18,
+          "R": 15,
+          "V": 19,
+          "Z": 4
+        }
+      }
+    },
+    {
+      "id": "plant1",
+      "cipher": "UJPTTGJZBINQJVNFPMEEGMPLCVTUGDNMNDZXLHTUQNIPTJMVPNEATRBCKVYENNDNHWDPOVFBBCAYOEGSBKIJMFZHMKEWHJSRQ",
+      "known": "NXHBYJCBPNXHBSNCWEYTWJTD",
+      "expected": {
+        "alphabet": "KRYPTOSUVWXZABCDEFGHIJLMNQ",
+        "sign": 1,
+        "primer": "00001",
+        "plaintext_positions": {
+          "B": 12,
+          "C": 7,
+          "D": 10,
+          "E": 24,
+          "H": 18,
+          "J": 4,
+          "N": 19,
+          "P": 8,
+          "S": 22,
+          "T": 6,
+          "W": 11,
+          "X": 23,
+          "Y": 3
+        }
+      }
+    },
+    {
+      "id": "tamper1",
+      "cipher": "UJPTTGJZBINQJVNFPMEEGMPLCVTUGDQMNDZXLHTUQNIPTJMVPNEATRBCKVYENNDNHWDPOVFBBCAYOEGSBKIJMFZHMKEWHJSRQ",
+      "known": "NXHBYJCBPNXHBSNCWEYTWJTD",
+      "excluded": {
+        "alphabet": "KRYPTOSUVWXZABCDEFGHIJLMNQ",
+        "sign": 1,
+        "primer": "00001",
+        "plaintext_positions": {
+          "B": 12,
+          "C": 7,
+          "D": 10,
+          "E": 24,
+          "H": 18,
+          "J": 4,
+          "N": 19,
+          "P": 8,
+          "S": 22,
+          "T": 6,
+          "W": 11,
+          "X": 23,
+          "Y": 3
+        }
+      }
+    },
+    {
+      "id": "plant2",
+      "cipher": "MCVBHSLJOYNUQCBPHPRWTELJQPWRZDYSHZZTTQHEICMULSUSOAQQSVVWTBYEMDARWLJENAMJDDFRZIWZWGQTTODYETNJKYTXC",
+      "known": "YPXKFHNKOYPXKQYNJBFDJHDV",
+      "expected": {
+        "alphabet": "ABQDIYEFULCSNHWPKRJTMXGVZO",
+        "sign": -1,
+        "primer": "00475",
+        "plaintext_positions": {
+          "B": 13,
+          "D": 8,
+          "F": 20,
+          "H": 18,
+          "J": 21,
+          "K": 7,
+          "N": 17,
+          "O": 3,
+          "P": 15,
+          "Q": 25,
+          "V": 9,
+          "X": 22,
+          "Y": 14
+        }
+      }
+    },
+    {
+      "id": "tamper2",
+      "cipher": "MCVBHSLJOYNUQCBPHPRWTELJQPWRZDESHZZTTQHEICMULSUSOAQQSVVWTBYEMDARWLJENAMJDDFRZIWZWGQTTODYETNJKYTXC",
+      "known": "YPXKFHNKOYPXKQYNJBFDJHDV",
+      "excluded": {
+        "alphabet": "ABQDIYEFULCSNHWPKRJTMXGVZO",
+        "sign": -1,
+        "primer": "00475",
+        "plaintext_positions": {
+          "B": 13,
+          "D": 8,
+          "F": 20,
+          "H": 18,
+          "J": 21,
+          "K": 7,
+          "N": 17,
+          "O": 3,
+          "P": 15,
+          "Q": 25,
+          "V": 9,
+          "X": 22,
+          "Y": 14
+        }
+      }
+    },
+    {
+      "id": "plant3",
+      "cipher": "EBLAMTSPQDVLSYIRGWSVKGDCGBTQBHBJFDGDNEPCHSXZJVCKIPHUWWVFKVBNWGPAGNVHMVZTRMTJAUGJSYEYMVWAPBQIDOFIS",
+      "known": "NCMFHXKFANCMFLNKOGHUOXUJ",
+      "expected": {
+        "alphabet": "PALIMSETBCDFGHJKNOQRUVWXYZ",
+        "sign": 1,
+        "primer": "80802",
+        "plaintext_positions": {
+          "A": 11,
+          "C": 10,
+          "F": 6,
+          "G": 5,
+          "H": 2,
+          "J": 0,
+          "K": 12,
+          "L": 23,
+          "M": 3,
+          "N": 4,
+          "O": 21,
+          "U": 19,
+          "X": 25
+        }
+      }
+    },
+    {
+      "id": "tamper3",
+      "cipher": "EBLAMTSPQDVLSYIRGWSVKGDCGBTQBHCJFDGDNEPCHSXZJVCKIPHUWWVFKVBNWGPAGNVHMVZTRMTJAUGJSYEYMVWAPBQIDOFIS",
+      "known": "NCMFHXKFANCMFLNKOGHUOXUJ",
+      "excluded": {
+        "alphabet": "PALIMSETBCDFGHJKNOQRUVWXYZ",
+        "sign": 1,
+        "primer": "80802",
+        "plaintext_positions": {
+          "A": 11,
+          "C": 10,
+          "F": 6,
+          "G": 5,
+          "H": 2,
+          "J": 0,
+          "K": 12,
+          "L": 23,
+          "M": 3,
+          "N": 4,
+          "O": 21,
+          "U": 19,
+          "X": 25
+        }
+      }
+    },
+    {
+      "id": "plant4",
+      "cipher": "TTIQTDCOFSCAHCXDASDTAEZIBUAPFVJWMZUCVPPNHTFGPRPPNHJKXFIFFNUUVGVVFPKJRPSIJDDSSVABXVFFGQLTBNUJAHEAT",
+      "known": "TQRXHVLXWTQRXKTLUPHFUVFZ",
+      "expected": {
+        "alphabet": "ABSCIJKLMNOPQRTUVWXYZDEFGH",
+        "sign": -1,
+        "primer": "56201",
+        "plaintext_positions": {
+          "F": 13,
+          "H": 16,
+          "K": 21,
+          "L": 15,
+          "P": 10,
+          "Q": 20,
+          "R": 8,
+          "T": 5,
+          "U": 6,
+          "V": 9,
+          "W": 19,
+          "X": 3,
+          "Z": 0
+        }
+      }
+    },
+    {
+      "id": "tamper4",
+      "cipher": "TTIQTDCOFSCAHCXDASDTAEZIBUAPFVKWMZUCVPPNHTFGPRPPNHJKXFIFFNUUVGVVFPKJRPSIJDDSSVABXVFFGQLTBNUJAHEAT",
+      "known": "TQRXHVLXWTQRXKTLUPHFUVFZ",
+      "excluded": {
+        "alphabet": "ABSCIJKLMNOPQRTUVWXYZDEFGH",
+        "sign": -1,
+        "primer": "56201",
+        "plaintext_positions": {
+          "F": 13,
+          "H": 16,
+          "K": 21,
+          "L": 15,
+          "P": 10,
+          "Q": 20,
+          "R": 8,
+          "T": 5,
+          "U": 6,
+          "V": 9,
+          "W": 19,
+          "X": 3,
+          "Z": 0
+        }
+      }
+    },
+    {
+      "id": "plant5",
+      "cipher": "IMZPPJHAABGTRUVSYJFAHSOMNJQVUJMATFECTJZHBFGIBPXMPMYYZZWHYKKVGBFCQEZUJYOETRWJZCFXFLTHSCPYOIZWCISLM",
+      "known": "ZUXVNAHVEZUXVGZHPBNDPADL",
+      "expected": {
+        "alphabet": "KAHUOFNPDLXRBIVSGQTEMZYCJW",
+        "sign": 1,
+        "primer": "11380",
+        "plaintext_positions": {
+          "A": 17,
+          "B": 1,
+          "D": 18,
+          "E": 22,
+          "G": 20,
+          "H": 10,
+          "L": 9,
+          "N": 16,
+          "P": 21,
+          "U": 23,
+          "V": 2,
+          "X": 13,
+          "Z": 12
+        }
+      }
+    },
+    {
+      "id": "tamper5",
+      "cipher": "IMZPPJHAABGTRUVSYJFAHSOMNJQVUJZATFECTJZHBFGIBPXMPMYYZZWHYKKVGBFCQEZUJYOETRWJZCFXFLTHSCPYOIZWCISLM",
+      "known": "ZUXVNAHVEZUXVGZHPBNDPADL",
+      "excluded": {
+        "alphabet": "KAHUOFNPDLXRBIVSGQTEMZYCJW",
+        "sign": 1,
+        "primer": "11380",
+        "plaintext_positions": {
+          "A": 17,
+          "B": 1,
+          "D": 18,
+          "E": 22,
+          "G": 20,
+          "H": 10,
+          "L": 9,
+          "N": 16,
+          "P": 21,
+          "U": 23,
+          "V": 2,
+          "X": 13,
+          "Z": 12
+        }
+      }
+    },
+    {
+      "id": "plant6",
+      "cipher": "OUBSSZDDEVJQLAEQRDQMJFSQRPTECNKUQPQXZGJXOYKPISUTESLVLRXXYMKRHIZPFEQXTBKRBBUAKBSOSRVBWETIHYEIVYTHT",
+      "known": "WGVUJTYUQWGVUPWYBSJCBTCO",
+      "expected": {
+        "alphabet": "ALEXNDRPTZBCFGHIJKMOQSUVWY",
+        "sign": -1,
+        "primer": "02531",
+        "plaintext_positions": {
+          "B": 23,
+          "C": 19,
+          "G": 3,
+          "J": 14,
+          "O": 15,
+          "P": 7,
+          "Q": 8,
+          "S": 6,
+          "T": 12,
+          "U": 13,
+          "V": 25,
+          "W": 18,
+          "Y": 5
+        }
+      }
+    },
+    {
+      "id": "tamper6",
+      "cipher": "OUBSSZDDEVJQLAEQRDQMJFSQRPTECNMUQPQXZGJXOYKPISUTESLVLRXXYMKRHIZPFEQXTBKRBBUAKBSOSRVBWETIHYEIVYTHT",
+      "known": "WGVUJTYUQWGVUPWYBSJCBTCO",
+      "excluded": {
+        "alphabet": "ALEXNDRPTZBCFGHIJKMOQSUVWY",
+        "sign": -1,
+        "primer": "02531",
+        "plaintext_positions": {
+          "B": 23,
+          "C": 19,
+          "G": 3,
+          "J": 14,
+          "O": 15,
+          "P": 7,
+          "Q": 8,
+          "S": 6,
+          "T": 12,
+          "U": 13,
+          "V": 25,
+          "W": 18,
+          "Y": 5
+        }
+      }
+    },
+    {
+      "id": "plant7",
+      "cipher": "SZSNBNIBQFPQSEMTLGZLQAAGPDPFMHIEKONPGDQEMCJIDJBVEECNGIKZAPWHUDZMQFRCCLOLTHLEJRWJVOKOXFNHGLXVRFASI",
+      "known": "YNEIJXDIPYNEIFYDKRJGKXGH",
+      "expected": {
+        "alphabet": "PALIMSETUVWXYZBCDFGHJKNOQR",
+        "sign": 1,
+        "primer": "90612",
+        "plaintext_positions": {
+          "D": 9,
+          "E": 14,
+          "F": 1,
+          "G": 0,
+          "H": 10,
+          "I": 21,
+          "J": 8,
+          "K": 22,
+          "N": 23,
+          "P": 16,
+          "R": 15,
+          "X": 25,
+          "Y": 20
+        }
+      }
+    },
+    {
+      "id": "tamper7",
+      "cipher": "SZSNBNIBQFPQSEMTLGZLQAAGPDPFMHMEKONPGDQEMCJIDJBVEECNGIKZAPWHUDZMQFRCCLOLTHLEJRWJVOKOXFNHGLXVRFASI",
+      "known": "YNEIJXDIPYNEIFYDKRJGKXGH",
+      "excluded": {
+        "alphabet": "PALIMSETUVWXYZBCDFGHJKNOQR",
+        "sign": 1,
+        "primer": "90612",
+        "plaintext_positions": {
+          "D": 9,
+          "E": 14,
+          "F": 1,
+          "G": 0,
+          "H": 10,
+          "I": 21,
+          "J": 8,
+          "K": 22,
+          "N": 23,
+          "P": 16,
+          "R": 15,
+          "X": 25,
+          "Y": 20
+        }
+      }
+    },
+    {
+      "id": "plant8",
+      "cipher": "DICHJOUBIDVFYBASLQWDAZXYNVGQFLVVQLGGUGCGNMIOWTMQIEWNMQOWKXYNSVYZUZAJESKRDIGMQKRNYNQFQZYOYDOHNXWJU",
+      "known": "ITAFUDRFHITAFSIRMQUJMDJN",
+      "expected": {
+        "alphabet": "ADJOUZBEKPVCGMRXIHNTYSFLQW",
+        "sign": -1,
+        "primer": "23832",
+        "plaintext_positions": {
+          "A": 0,
+          "D": 21,
+          "F": 25,
+          "H": 6,
+          "I": 11,
+          "J": 4,
+          "M": 9,
+          "N": 20,
+          "Q": 10,
+          "R": 7,
+          "S": 13,
+          "T": 18,
+          "U": 12
+        }
+      }
+    },
+    {
+      "id": "tamper8",
+      "cipher": "DICHJOUBIDVFYBASLQWDAZXYNVGQFLCVQLGGUGCGNMIOWTMQIEWNMQOWKXYNSVYZUZAJESKRDIGMQKRNYNQFQZYOYDOHNXWJU",
+      "known": "ITAFUDRFHITAFSIRMQUJMDJN",
+      "excluded": {
+        "alphabet": "ADJOUZBEKPVCGMRXIHNTYSFLQW",
+        "sign": -1,
+        "primer": "23832",
+        "plaintext_positions": {
+          "A": 0,
+          "D": 21,
+          "F": 25,
+          "H": 6,
+          "I": 11,
+          "J": 4,
+          "M": 9,
+          "N": 20,
+          "Q": 10,
+          "R": 7,
+          "S": 13,
+          "T": 18,
+          "U": 12
+        }
+      }
+    },
+    {
+      "id": "plant9",
+      "cipher": "IUJRYWMXWGDAHPAICRZQTOZDXRJWOBPKOWGARFPXMARGPUXAZLQLELSHQBKEBEHQRVARYBDQCJBPERPYFFLHNSFQWAMSCBILK",
+      "known": "XNCDGEUDTXNCDQXUMIGWMEWB",
+      "expected": {
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "sign": 1,
+        "primer": "51753",
+        "plaintext_positions": {
+          "B": 8,
+          "C": 3,
+          "D": 23,
+          "E": 12,
+          "G": 0,
+          "I": 22,
+          "M": 4,
+          "N": 18,
+          "Q": 11,
+          "T": 6,
+          "U": 19,
+          "W": 2,
+          "X": 24
+        }
+      }
+    },
+    {
+      "id": "tamper9",
+      "cipher": "IUJRYWMXWGDAHPAICRZQTOZDXRJWOBTKOWGARFPXMARGPUXAZLQLELSHQBKEBEHQRVARYBDQCJBPERPYFFLHNSFQWAMSCBILK",
+      "known": "XNCDGEUDTXNCDQXUMIGWMEWB",
+      "excluded": {
+        "alphabet": "KRYPTOSABCDEFGHIJLMNQUVWXZ",
+        "sign": 1,
+        "primer": "51753",
+        "plaintext_positions": {
+          "B": 8,
+          "C": 3,
+          "D": 23,
+          "E": 12,
+          "G": 0,
+          "I": 22,
+          "M": 4,
+          "N": 18,
+          "Q": 11,
+          "T": 6,
+          "U": 19,
+          "W": 2,
+          "X": 24
+        }
+      }
+    },
+    {
+      "id": "plant10",
+      "cipher": "HUZXSNEYSDJVIBUUZGYXXFUSPKOHFGOWYTVJCWNBTEVSFZZDXOKWITEVBQPYTTBFOGZFQRTQPDHOGYFNBSLVGOSYUZKPVXIIV",
+      "known": "ZUYHMKPHVZUYHXZPIDMOIKOL",
+      "expected": {
+        "alphabet": "ALEXNDRPTZBCFGHIJKMOQSUVWY",
+        "sign": -1,
+        "primer": "87922",
+        "plaintext_positions": {
+          "D": 18,
+          "H": 13,
+          "I": 15,
+          "K": 22,
+          "L": 12,
+          "M": 25,
+          "O": 8,
+          "P": 14,
+          "U": 1,
+          "V": 17,
+          "X": 16,
+          "Y": 0,
+          "Z": 20
+        }
+      }
+    },
+    {
+      "id": "tamper10",
+      "cipher": "HUZXSNEYSDJVIBUUZGYXXFUSPKOHFGQWYTVJCWNBTEVSFZZDXOKWITEVBQPYTTBFOGZFQRTQPDHOGYFNBSLVGOSYUZKPVXIIV",
+      "known": "ZUYHMKPHVZUYHXZPIDMOIKOL",
+      "excluded": {
+        "alphabet": "ALEXNDRPTZBCFGHIJKMOQSUVWY",
+        "sign": -1,
+        "primer": "87922",
+        "plaintext_positions": {
+          "D": 18,
+          "H": 13,
+          "I": 15,
+          "K": 22,
+          "L": 12,
+          "M": 25,
+          "O": 8,
+          "P": 14,
+          "U": 1,
+          "V": 17,
+          "X": 16,
+          "Y": 0,
+          "Z": 20
+        }
+      }
+    },
+    {
+      "id": "plant11",
+      "cipher": "ECRZRWCDXACCEIPCVFUVLZOKQMLWJTRTXDQBBDIJOFUVXJZJXOERHKMVWFBRIOQTIDBQQCGGEXDRTUJSJRTKMMUTFHUBPSFJE",
+      "known": "YKCFBAEFRYKCFHYEDSBJDAJG",
+      "expected": {
+        "alphabet": "ACOZEJWIFRLDQMGUPBNYSHVTKX",
+        "sign": 1,
+        "primer": "99999",
+        "plaintext_positions": {
+          "A": 8,
+          "B": 6,
+          "C": 21,
+          "D": 12,
+          "E": 4,
+          "F": 3,
+          "G": 25,
+          "H": 14,
+          "J": 23,
+          "K": 19,
+          "R": 17,
+          "S": 11,
+          "Y": 0
+        }
+      }
+    },
+    {
+      "id": "tamper11",
+      "cipher": "ECRZRWCDXACCEIPCVFUVLZOKQMLWJTLTXDQBBDIJOFUVXJZJXOERHKMVWFBRIOQTIDBQQCGGEXDRTUJSJRTKMMUTFHUBPSFJE",
+      "known": "YKCFBAEFRYKCFHYEDSBJDAJG",
+      "excluded": {
+        "alphabet": "ACOZEJWIFRLDQMGUPBNYSHVTKX",
+        "sign": 1,
+        "primer": "99999",
+        "plaintext_positions": {
+          "A": 8,
+          "B": 6,
+          "C": 21,
+          "D": 12,
+          "E": 4,
+          "F": 3,
+          "G": 25,
+          "H": 14,
+          "J": 23,
+          "K": 19,
+          "R": 17,
+          "S": 11,
+          "Y": 0
+        }
+      }
+    },
+    {
+      "id": "shuffle0",
+      "cipher": "ZUKFTJWRNLTSBBWAUDOSWKIZOLUJQKQIUOXKGBTZMNFUQPUKCOSPFWRXWHACGRPNIBZAIKQSGTJDGYADVVKRTLLHBSTEOKFSE",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle1",
+      "cipher": "JVJKNGITJFWFIDZSTHGVOGLRUHKFSAWOLTNBOINTBWLCBZYUFGKIQZSOWEQSDUPAQBTUSUTSDKKUKZKPORRCEPALXQMAXWKBR",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle2",
+      "cipher": "ETJBQPUHZOZDSKXSIWAVQLEIUSJSXKADWTZBNTOCVGPJKRWGPFFOSBUIUNDWUMKYABOGGRLKWUOTLLFQCKNTKASKZRBIQRFHT",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle3",
+      "cipher": "QYJAPCEDMRDTFVSWUUZFJLPZJGSHCTDAROPBZRWFNLOSNKUIOBWOSKFQSKZTIRKIKVWEKXGBKLGITUSALUKGUQHXBOWTTNBQA",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle4",
+      "cipher": "KLWNNSHWRBERPKBLOFOKUKTBTIVORWEUXBAMCZJZGQUHISPCQARGJODUPAKLGWKLTSFAGTIWDVSIOZFJTBNTDKUUSQFXZYKSQ",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle5",
+      "cipher": "GSROTITTAGTWBKPWOKQADDQTPOUURHBBTAQURYGBHZSPWXLOKVUXZUNJZSOGQSEKBKWLUERVCMDFIFJAJKWLFSNLIKFCNKZSI",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle6",
+      "cipher": "CHBMLZTEOCSUNOTXPSPDQQZRBHIWKISLRGKWGBVWKTAUOIOLKZYBTNJVQTZDJQATUSKUSRWBELSUGGPWOIXRFNKFKKJDUAFAF",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle7",
+      "cipher": "TKUSTSRIGBKPCGKDGVSFZFWQSPOMLSHALQGSIJUZJRDUKTERYAKLFRNITKJUUOWETWTIBXVNZLBCKWOZQDKUPOAQOABFXWNBH",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle8",
+      "cipher": "CSBPDNHASIWKENWOVQSOBJKXWAFFUFFBTKDDBUQGJMUGKRAIRUGKBNTLRKIZTHEKLWCWOJSIUSYPSZZTLPZLOTQTOUGKARQVX",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle9",
+      "cipher": "TNKPWRHNVEJZQZKJQKOSGLUBWKBWPIKXQLZHWUSULWYJGFIOBCAOAFASTCBFTMRSXDLGKZTUDSBEKPNARGOVOTTDQRFISUKIU",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle10",
+      "cipher": "JPPASGNIELCRUUKHFYUTJIRIGOZBKGUMOWNKQHKGFQZIBZNVXQOKTTQDFSDBTJRAWOLPALKAUBWRCOSSXSUVWBSWLTFZKTEKD",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle11",
+      "cipher": "KPTTRPGKWIAARTQSVXONSZVKWAFLZQCTUULQPTOKKKERWKMFSDIFHJIBRZGCLGOBZLBUHEUSFNIGBTDSOKSXBNOUJWJDQWUYA",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle12",
+      "cipher": "ASLSDOGGFJGWKITEOKWWAXBFSRCPJPQOBKIRLNZJRHKBVGQSLTTNXTOQYOFFSUDWCULTUVHIAEKIPKSKBUMNRAZKZBDZTWUQU",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle13",
+      "cipher": "BSOWNNVTLWICUTSIDPUQKMTZGURRAFFPRWIRYKXZDGFLQVZTKHKAOBSIUOCHKUTXSFOJNEKJOULLSWBWBKDSGJBAPKTGQQZAE",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle14",
+      "cipher": "WGVTBTPRGKDHKAKDSIFYUELKGZLUISQWQBUOSJIRANEOWAPQKRRDTBUCJFHZQGVOZNWATMSUTBWLXJTUKOPLKSKSFFOBCINXZ",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "shuffle15",
+      "cipher": "KQSAIDPWUJKWLKMCUTDOKNOFQVLUSOEUKGSTNGFLSBSARRLIBTAFGBBDPTOQJTWKHWTWKZUOXAVSBXCZZRIUYGRKJZPNEQIHF",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform0",
+      "cipher": "OXXAWLRTLTIWCLZRWELOAAXEICSDCAOYMAKMQXKBHOLHUEOZNLXCVQVJWZYFKCLAHIEDMOTQRHEDXPYBCLIGWHJQISKMNGPDX",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform1",
+      "cipher": "DVFKSOCTYSMIISYCKVNKSQGGUWBWQSACNCMRBBHJPYLWFMKZFNCOVDIBTCCGGIUNNXZNDQQLABRQLZZKUEXQYHCGZNYDQFBRY",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform2",
+      "cipher": "SSQWSZGYFJZGQZRLXOUJRRAKRWVCSOCYHWGJHZGOPXKOASLAAPLLCOFFKSXHEVULTAVYBBXUEMQTWCPNLYWMUJPFEXXBFVRAT",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform3",
+      "cipher": "MIYVKIORRHOZOGDFDQVFWZQXOUUALHGFHVABFPVXPGKQFLWZEWHQQPRMPDYTSMFJXBUKPDBZLLSQDDSULIAMXYAYIVYOYKUGF",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform4",
+      "cipher": "EDSOJUWNONWUCJIXGYBTXAMSFDQCSQYASZWHTONFFTUADDRWVWUSPBWHQNVBSXEOOYQXFASOJBUCFKCPGQJRWVFICKPCTUJOF",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform5",
+      "cipher": "ELTUZAYJKMZLZRCAFSRKQHAJCLMHIRBWFTYSOOCHBBQHZCSTAXOYOELOTXBCQZSUJPHRCSNKNXYIPJFRZOKZUQTQOEBNVPANH",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform6",
+      "cipher": "NGUCMFESEMPEYEZWHNJKKNEDWZJRHOZCQJNWIVHAAMOBUALMXZBNRMALGQFDXJYSTYGOCLXWNTBDTPHLYIHLJCSVIXTFWYGIU",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform7",
+      "cipher": "GXYDRZCZINSPLVJPUCPRYEAAXNIWGIFNKUOSHMAPTGYHYMQCVAIVMLRRDCQDRNWTBYEZPFDHGMKWWORWWGLQTKQHCTUSUUGKE",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform8",
+      "cipher": "PTIANAHPJYEQNWZHXUJGEWBWKAWGRTQOFSKYCRBCSGSIPRROHBXQISIHKHZUPYYMZHDLNUXBFJCXHEJCWXHEOBMKASDDQCHDE",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform9",
+      "cipher": "ENHILVVTRWZTJDCTVWULCOGGCCJHCDNFTJLPGLQBXSKEEIKBDGIOUARUELSXVDWRKBLUBVUIMBTVYVHBFKKBCNDNXZMIXCVVZ",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform10",
+      "cipher": "AVQBLUCNNOFUZBMUKBLMFQIUPYXKNIZAGMTKPSAJZNAGAOWWLBHVSMRNHHTSWKVGCLQATYLSPMIZDWHWAUYRVKLJONVQZMMYO",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform11",
+      "cipher": "POCQWPRIJHICJJRDSRHOPWEPHMCDGMWOTDABRTQHTFGUQRHDTULBFKNNNCCELBUFJQXQYZADNOFVPZODVUUEKNDQDDRUZQIWA",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform12",
+      "cipher": "IWFTJLFFMMRXLQQUMRYNPEGKCAGXXHJVLMVCZSQOITMMLJXSLLUHSJWMYJSQNEGBIAIIKYAMTPITEHREAWUZLGKUFXWYDMKZS",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform13",
+      "cipher": "SALDJVJJCUTHUPKWJSLLHXTYLETRZVJCROBLQJQHFZKZJZIVFFUJLESREEZPLVAVUSQIMKMJAAPBJOTIGYCGSNMUCQTMDJRDC",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform14",
+      "cipher": "KWBTEYZEVTUNWIBFTXIAIHKXWRRFUDVUTRXTCVPJLAVRUSSPDZTTXVZWGQGVUKKEPQRABQBHXZSRLOLMRJMOKOQPTDHQUZWBO",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "uniform15",
+      "cipher": "JKDDEVHOIAKTIHTNBIMNGYRCDPAJMHIRKIEIFUBEJLNJXVNOOIDMVKLLQQNZBDDODZUHYVPWAWBTAZGVZARHWQNPSLYHKDKHC",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    },
+    {
+      "id": "K4",
+      "cipher": "OBKRUOXOGHULBSOLIFBBWFLRVQQPRNGKSSOTWTQSJQSSEKZZWATJKLUDIAWINFBNYPVTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+      "known": "EASTNORTHEASTBERLINCLOCK"
+    }
+  ]
+}
