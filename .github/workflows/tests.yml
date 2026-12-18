@@ -18,3 +18,5 @@ jobs:
       - run: python -m kryptos verify
       - run: python -m research.verify_report_claims --output /tmp/report-claims-audit.json
       - run: python -m research.november_audit --output /tmp/november-audit.json
+      - run: python -m research.joint_gromark_20261218.validate --output /tmp/joint-gromark-validation.json
+      - run: python -m research.joint_gromark_20261218.audit

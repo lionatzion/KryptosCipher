@@ -3,21 +3,30 @@
 A reproducible Python workbench for investigating Kryptos K4, the final
 97-character passage on Jim Sanborn's sculpture.
 
-**December 12, 2026.** The project has 24 confirmed letters. The encryption
+**December 18, 2026.** The project has 24 confirmed letters. The encryption
 method and the other 73 letters remain unverified.
 
+[Read the joint solver and randomized controls](research/joint_gromark_20261218/README.md) ·
 [Read the December findings](research/december_20261212/README.md) ·
 [Download the interactive clue checker](https://github.com/lionatzion/KryptosCipher/raw/refs/heads/main/research/december_20261212/Kryptos-K4-2026-12-12.html) ·
 [Browse the evidence](research/december_20261212/results/)
 
-The new study rules out the tested catalog of 617,732 ciphertext alphabets
+The December 12 study rules out the tested catalog of 617,732 ciphertext alphabets
 under a specific decimal Gromark rule, even with an arbitrary plaintext
 alphabet. Allowing two unrestricted alphabets leaves 39 possible five digit
 primers. If a new letter were confirmed at position 53, at most 19 of those
 primers could remain. These are conditional tests of the model.
 
+The new joint solver checks multiple proposed letters using the same two alphabet
+permutations. All 25.7 million checks in its registered randomized comparison
+completed: 19 of 128 shuffled controls and 27 of 128 uniform controls had at most
+K4's 39 surviving seeds. The seed count alone gives limited support for this model.
+No additional plaintext was recovered.
+
 Open the downloaded HTML file in a browser to try all 1,898 possible new
-letter and position pairs offline. Each query tests one additional letter.
+letter and position pairs offline. Each HTML query tests one additional letter;
+use the [joint solver](research/joint_gromark_20261218/README.md#use-and-reproduction)
+for multiple letters or phrases.
 
 ## Where the project stands
 
@@ -26,9 +35,10 @@ letter and position pairs offline. Each query tests one additional letter.
 | K1–K3 | Expected plaintexts and exact ciphertext round trips pass, including both carved and corrected K2 |
 | K4 plaintext | 24 public anchor letters; the remaining 73 positions are unconfirmed |
 | Implementation | Anchor constraints, both substitution/transposition orders, explicit key completion budgets, diagnostics and separate scoring windows |
-| Validation | 56 tests passed locally; Python 3.11 and 3.13 checks passed for the merged review commit |
+| Validation | 70 project tests, independent Python/C++ checks of 74,022 single-letter cells, and CI on Python 3.11 and 3.13 |
 | Language scoring | Scorer and matched controls implemented; production English calibration still requires an external quadgram count table |
 | December tests | Six registered experiments, including keyword bounds, line breaks, parity and a conditional check of a published proposal |
+| Joint solver and controls | All 39 baseline seeds reproduced; 128 shuffles and 128 uniform controls scanned over all 100,000 seeds each |
 
 The four confirmed anchors are fixed at these **one-based positions**. Code uses
 zero-based indices.
@@ -113,7 +123,9 @@ need a rule that determines where they occur.
 
 The [December reproduction guide](research/december_20261212/README.md#reproduction)
 covers the separate Python and C++ checks, including planted examples.
-The main workbench commands above are unchanged.
+The [joint solver guide](research/joint_gromark_20261218/README.md) adds simultaneous
+clue queries and full randomized replay. The seed-count comparison supplies no
+strong reason by itself to prioritize unrestricted Gromark over other open models.
 
 ## Evidence required from a new experiment
 
@@ -145,6 +157,7 @@ No command submits candidates to an external verifier or incurs verification fee
 | [docs/HYPOTHESIS_LEDGER.json](docs/HYPOTHESIS_LEDGER.json) | Scoped exclusions, open models and unverified reports |
 | [out/november_20261123/](out/november_20261123/) | Recorded audit outputs and provenance manifest |
 | [December study](research/december_20261212/README.md) | Clue checker, calculations, protocols, controls and replay instructions |
+| [Joint solver study](research/joint_gromark_20261218/README.md) | Shared alphabet constraints, 256 randomized controls, validation and replay |
 | [research/](research/) | Reproduction scripts and earlier experiment implementations |
 | [docs/LEGACY_ARTIFACTS.md](docs/LEGACY_ARTIFACTS.md) | File-specific treatment of older scripts, notebooks and exports |
 
