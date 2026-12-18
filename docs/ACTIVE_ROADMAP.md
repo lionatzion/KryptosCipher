@@ -1,5 +1,22 @@
 # Active research roadmap
 
+## December 18, 2026 update
+
+The [joint solver and randomized comparison](../research/joint_gromark_20261218/README.md)
+are implemented and executed. All 39 decimal seeds remain compatible with the
+original 24 anchors. Proposed extra letters must now fit jointly in the same two
+permutations; separate single-letter compatibility is insufficient.
+
+Across all 100,000 seeds per case, 19 of 128 histogram shuffles and 27 of 128
+uniform controls had at most 39 survivors. This limits the evidential value of
+the survivor count alone. It neither identifies the cipher nor eliminates it.
+The full 25.7 million checks completed without budget exhaustion.
+
+Next work should obtain independently justified alphabet construction or measured
+geometry before fitting more plaintext. The joint checker can evaluate additional
+clues in the existing alignment; transpositions require their own model and cannot
+inherit the 39-seed restriction. The December 12 single-letter report remains valid.
+
 ## December 12, 2026 update
 
 [The December study](../research/december_20261212/README.md) tested specific models from

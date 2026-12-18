@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-18",
   "hypotheses": [
     {
       "id": "direct-periodic-1-26",
@@ -223,7 +223,8 @@
       "assumptions": [
         "Direct alignment, five digit decimal (5,4) recurrence with independent permutations",
         "Prefix limits require the unused A to Z letters in order",
-        "Compatibility is tested one new letter at a time"
+        "Compatibility is tested one new letter at a time",
+        "Multiple additional pairs must fit jointly; the December 18 solver enforces shared alphabet permutations"
       ],
       "evidence_files": [
         "research/december_20261212/protocol2.md",
@@ -231,7 +232,9 @@
         "research/december_20261212/results/bounds.json",
         "research/december_20261212/results/independent_bounds.json",
         "research/december_20261212/results/next_letter.json",
-        "research/december_20261212/results/independent_next.json"
+        "research/december_20261212/results/independent_next.json",
+        "src/kryptos/joint_gromark.py",
+        "research/joint_gromark_20261218/results/validation.json"
       ],
       "positive_controls": [
         "192 exhaustive small cases and 12 plants. Independent check of all 98358 primer, position and letter cells."
@@ -275,6 +278,33 @@
         "16 planted systems, 16 tamper tests and a separate affine plant in the independent implementation."
       ],
       "reproduce": "cd research/december_20261212 && python3 audit.py --replay"
+    },
+    {
+      "id": "joint-gromark-seed-count-controls",
+      "status": "statistical",
+      "evidence_type": "matched_random_controls",
+      "scope": "Original alignment, decimal five-digit (5,4) recurrence and two unrestricted alphabets. K4 has 39 compatible seeds; 19/128 histogram shuffles and 27/128 uniform controls have at most 39. All 25,700,000 seed/case checks completed.",
+      "assumptions": [
+        "Each control scans all 100,000 seeds with the same 24 plaintext anchors",
+        "The 39 seeds are not full keys or plaintext solutions",
+        "Descriptive conditional ranks, not corrected discovery probabilities or a cipher exclusion",
+        "Node budget is 100,000 packing nodes per seed; zero unknown results occurred",
+        "Additional letters must use the same two alphabet permutations"
+      ],
+      "evidence_files": [
+        "research/joint_gromark_20261218/PROTOCOL.md",
+        "research/joint_gromark_20261218/inputs/controls.json",
+        "research/joint_gromark_20261218/results/randomized_controls.json",
+        "research/joint_gromark_20261218/results/validation.json"
+      ],
+      "positive_controls": [
+        "16 seeded complete-message recoveries covering both signs",
+        "120 small exhaustive permutation comparisons",
+        "74,022 single-letter decisions checked by both Python and C++ against the December table",
+        "12,220 Python cross-checks of production scanner decisions",
+        "Joint inconsistency and explicit budget exhaustion controls"
+      ],
+      "reproduce": "python -m research.joint_gromark_20261218.audit --replay"
     }
   ]
 }

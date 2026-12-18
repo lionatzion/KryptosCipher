@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "base_commit": "5976eaea5918bc23d0628425cd42158d4cf88cf2",
+  "protocol_commit": "52b7755e361c7224e1eb73749b02a8952a784c8d",
+  "files": {
+    "research/december_20261212/results/bounds.json": "e25ee7e1c9d2debd69123cb41c97ef77794d2f0e110135a5f47bf76da43036b3",
+    "research/december_20261212/results/next_letter.json": "83be305b2a61de4c740e812013562f84e7e6c625fb7a4e9b57bc72ca1ed83622",
+    "research/joint_gromark_20261218/PROTOCOL.md": "d1e0e84caf4c7985763ebb11ba9f048da7cf5a10de90b1de99c3a446904cc560",
+    "research/joint_gromark_20261218/README.md": "1f4776e637543264637e788438ae5b83d1df288b67976b3d7a6705824bc153b3",
+    "research/joint_gromark_20261218/audit.py": "aebc64f26720a18a927a0c324ceeb00ecefea4afaf5f2bc383d59091de6d97a4",
+    "research/joint_gromark_20261218/inputs/controls.json": "611b9bd7d76dd9d708253490cbf994329e5998bfb005a0cea796daed232535d2",
+    "research/joint_gromark_20261218/results/baseline.json": "a936eb1f8e6276a0214584c1e15da56f21bb171919ddade36388ba345bbade73",
+    "research/joint_gromark_20261218/results/randomized_controls.json": "f3c9d9867b376ea8320531dc09469117fdb3bf9b4dc1fd3cb26bddb6345fedb1",
+    "research/joint_gromark_20261218/results/tests.txt": "1ad8f8b5be6ee4c80d5bf77e8cfbedd656669c59431f1965f8171a98c0589dfb",
+    "research/joint_gromark_20261218/results/validation.json": "67c1ac34f6719b8c66f62adbf9ff2b9c81c3e798d2c4564f7099786d40c855a3",
+    "research/joint_gromark_20261218/run.py": "1865532c4bf3105a9593085d56562c89c4f9833128ee4282abcac0ad91dde975",
+    "research/joint_gromark_20261218/scan.cpp": "d29e995bcdbdaeb69eb404bc7b08bdc2b03f9d5df4622eba5be45a56d689396a",
+    "research/joint_gromark_20261218/validate.py": "96148d65d17fab2c22e0ff7afff18ef5a6bcaff8df0a1c2d848e58ac3daa6701",
+    "src/kryptos/constants.py": "eaac5c9055ee8af52030259d68159e252dddd94df454fa30bbec1898c1f947ed",
+    "src/kryptos/joint_gromark.py": "4f0f59fee62296eab284620db52ba7bfca4e5b63277b5d9614022f585536f1b8",
+    "tests/test_joint_gromark.py": "d365613efd8a0b6df4615fbc47204cefb36e1bf520c406969ffb366ab34ff9b4"
+  },
+  "commands": [
+    "python -m unittest discover -s tests -v",
+    "python -m research.joint_gromark_20261218.validate --output research/joint_gromark_20261218/results/validation.json",
+    "python -m research.joint_gromark_20261218.run prepare-controls --output research/joint_gromark_20261218/inputs/controls.json",
+    "python -m research.joint_gromark_20261218.run solve --output research/joint_gromark_20261218/results/baseline.json",
+    "python -m research.joint_gromark_20261218.run controls --inputs research/joint_gromark_20261218/inputs/controls.json --output research/joint_gromark_20261218/results/randomized_controls.json"
+  ],
+  "unit_tests_passed": 70,
+  "scope": "Frozen study inputs, implementations, output artifacts and regression controls. Living overview documents are outside this evidence manifest.",
+  "is_solution": false
+}
