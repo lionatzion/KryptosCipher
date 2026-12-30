@@ -63,3 +63,15 @@ For each screen and direction, count m = crib cells whose overlay matches:
 - For the ten best configurations, list front azimuths and dates (1990–2026, sun
   above the horizon) whose sun direction lies within 0.5°. Descriptive only.
 - Renders made for sharing are schematic, labelled unmeasured, and not evidence.
+
+## Addendum, December 30, 2026 (before any K4 matching)
+
+Timing runs with random synthetic targets showed that no direction in this family
+reaches more than about 19 of the 24 crib cells, because the S blocks some rays.
+The rule "m ≥ 20" could therefore never be met. Revised rules, fixed before K4:
+
+- Let h be the number of crib cells a direction reaches on the tableau. A true
+  overlay matches every reached cell, so the planted positives must give m = h.
+- Support requires either m ≥ 20, or m = h with h ≥ 10, at some configuration,
+  and a K4 maximum m above every control maximum for that variant.
+- Report the maximum m, the best m/h with h ≥ 6, and both control distributions.
