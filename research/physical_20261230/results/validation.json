@@ -1,0 +1,250 @@
+{
+ "planted": [
+  {
+   "trial": 0,
+   "h": 10,
+   "max_m": 10,
+   "full": true
+  },
+  {
+   "trial": 1,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 2,
+   "h": 13,
+   "max_m": 13,
+   "full": true
+  },
+  {
+   "trial": 3,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 4,
+   "h": 12,
+   "max_m": 12,
+   "full": true
+  },
+  {
+   "trial": 5,
+   "h": 10,
+   "max_m": 10,
+   "full": true
+  },
+  {
+   "trial": 6,
+   "h": 19,
+   "max_m": 19,
+   "full": true
+  },
+  {
+   "trial": 7,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 8,
+   "h": 15,
+   "max_m": 15,
+   "full": true
+  },
+  {
+   "trial": 9,
+   "h": 15,
+   "max_m": 15,
+   "full": true
+  },
+  {
+   "trial": 10,
+   "h": 19,
+   "max_m": 19,
+   "full": true
+  },
+  {
+   "trial": 11,
+   "h": 19,
+   "max_m": 19,
+   "full": true
+  },
+  {
+   "trial": 12,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 13,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 14,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 15,
+   "h": 12,
+   "max_m": 12,
+   "full": true
+  },
+  {
+   "trial": 16,
+   "h": 14,
+   "max_m": 14,
+   "full": true
+  },
+  {
+   "trial": 17,
+   "h": 14,
+   "max_m": 14,
+   "full": true
+  },
+  {
+   "trial": 18,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 19,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 20,
+   "h": 15,
+   "max_m": 15,
+   "full": true
+  },
+  {
+   "trial": 21,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 22,
+   "h": 17,
+   "max_m": 17,
+   "full": true
+  },
+  {
+   "trial": 23,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 24,
+   "h": 19,
+   "max_m": 19,
+   "full": true
+  },
+  {
+   "trial": 25,
+   "h": 20,
+   "max_m": 20,
+   "full": true
+  },
+  {
+   "trial": 26,
+   "h": 12,
+   "max_m": 12,
+   "full": true
+  },
+  {
+   "trial": 27,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 28,
+   "h": 17,
+   "max_m": 17,
+   "full": true
+  },
+  {
+   "trial": 29,
+   "h": 13,
+   "max_m": 13,
+   "full": true
+  },
+  {
+   "trial": 30,
+   "h": 14,
+   "max_m": 14,
+   "full": true
+  },
+  {
+   "trial": 31,
+   "h": 17,
+   "max_m": 17,
+   "full": true
+  },
+  {
+   "trial": 32,
+   "h": 15,
+   "max_m": 15,
+   "full": true
+  },
+  {
+   "trial": 33,
+   "h": 17,
+   "max_m": 17,
+   "full": true
+  },
+  {
+   "trial": 34,
+   "h": 11,
+   "max_m": 11,
+   "full": true
+  },
+  {
+   "trial": 35,
+   "h": 17,
+   "max_m": 17,
+   "full": true
+  },
+  {
+   "trial": 36,
+   "h": 17,
+   "max_m": 17,
+   "full": true
+  },
+  {
+   "trial": 37,
+   "h": 10,
+   "max_m": 10,
+   "full": true
+  },
+  {
+   "trial": 38,
+   "h": 10,
+   "max_m": 10,
+   "full": true
+  },
+  {
+   "trial": 39,
+   "h": 13,
+   "max_m": 13,
+   "full": true
+  }
+ ],
+ "planted_all_full": true,
+ "solar_vs_pysolar": {
+  "max_azimuth_diff_deg": 0.0343,
+  "max_elevation_diff_deg_above_20": 0.0487,
+  "note": "pysolar includes refraction; this engine does not"
+ }
+}

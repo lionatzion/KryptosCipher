@@ -1,0 +1,30 @@
+{
+ "files": {
+  "PROTOCOL.md": "1ab56885930cea67b01635293b47e91f6eb8dd361a4be3fff0a94b69843d696b",
+  "README.md": "0498c0ee45e6ba6361cbe6a7b61bdd984ebabd28745ba2a78c4f632fee556200",
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "blender_scene.py": "22a1d632919e71b5bd47ef9709442c524dac38894f776774449853f3f8cf2b96",
+  "figures/blender_front_1990-11-03.png": "16ccde788c3971f128785737d6224f678f5ad197aae9686911c33e03efc79c87",
+  "figures/blender_ground_1990-11-03.png": "60027aa16d484d8e24259e4d165726d9b89040eb6faffc19c5bf5e39e250e7e5",
+  "figures/ground_light_1990-11-03.png": "f1f5e79f236c5c2ac05cca463d67f5d1acc927a6413b1459748d779f0c430aef",
+  "figures/overlay_reach.png": "aaac4653c6030865e9609e98a1aeec64b52c13469e1b56075a2e9feabe8fafd3",
+  "figures/overlay_results.png": "bc5b1aa1f55f5c57f50fc23e6304e21466f4ce5140ca3ff0202d15c4b379612b",
+  "figures/schematic_screen.png": "6b1c1631f7fd2cb0b80fa5ebb16aab6d7b6e19926377cff76ca4a9974cde3a19",
+  "geometry.py": "c5832e89f4fe3f3143fdb041de3765652f0b8646540dc2eff1a6285c38c7474d",
+  "inputs/transcript.json": "12e5aef8a978ac98204a34fe75a72a149cfb4110dfeb7b751cbf6a758c36cccd",
+  "layout.py": "0cc9e7aabef362f766b91c7e884d95ec4f306a451916b6483869b5210f636246",
+  "overlay.py": "4e528e4a2c3eafc0e2bd46885e3f0e31db7a6357c12a5b9c5cf554de8a86258a",
+  "render.py": "cfcfb8e5218333af6fba8bd19bb7a9eceef4ececd3753bb40ab3a272a4a36f0f",
+  "results/letter_map.json": "0d2ad9f21c7045f1fd564ebfdcdcfb8e39307b889f5895fe88b25402f11673c1",
+  "results/overlay_k4.json.gz": "ec6eeafbfbfd3f667fbdb1d4b32908cb5644ff3d73e72f8404c7fe2295f5a05d",
+  "results/overlay_summary.json": "8468e1add63de39b2ea114138f405ab279c3294f77306c1b9853fdaad4082b05",
+  "results/validation.json": "d689637e6e17417267d7cdd832fa7de3d43a1ddbb0dbdcc1eebcd89786f32a0b",
+  "run.py": "6fe8dfffa9c20c8538aee0c40c5ed2b1e18a9d726b1ec525bc7f9ef16a7e4233",
+  "solar.py": "f2706bf99d62d5995628da29e1cc09ed2d041ce598f453c57e98ee39a3050c17"
+ },
+ "protocol_commits": {
+  "PROTOCOL.md": "0851492",
+  "addendum": "f576551"
+ },
+ "study": "physical_20261230"
+}
