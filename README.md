@@ -3,13 +3,23 @@
 A reproducible Python workbench for investigating Kryptos K4, the final
 97-character passage on Jim Sanborn's sculpture.
 
-**December 18, 2026.** The project has 24 confirmed letters. The encryption
+**December 30, 2026.** The project has 24 confirmed letters. The encryption
 method and the other 73 letters remain unverified.
 
+[Read the December 30 exact eliminations](research/exact_families_20261230/README.md) ·
 [Read the joint solver and randomized controls](research/joint_gromark_20261218/README.md) ·
 [Read the December findings](research/december_20261212/README.md) ·
 [Download the interactive clue checker](https://github.com/lionatzion/KryptosCipher/raw/refs/heads/main/research/december_20261212/Kryptos-K4-2026-12-12.html) ·
 [Browse the evidence](research/december_20261212/results/)
+
+The [December 30 study](research/exact_families_20261230/README.md) tests seven
+families that earlier work had not covered. Sanborn's clues name ciphertext letters,
+so standard transpositions (columnar, rail fence, decimation) cannot be combined
+with any letter-wise substitution. Short periodic keys stay impossible even with
+three key interruptions anywhere. Compound two-keyword keys, mixed KRYPTOS/STD
+layers, 2×2 and 3×3 Hill, ciphertext autokey to lag 70, Porta, Enigma-type machines
+and Playfair-family final layers are excluded within stated scopes. 256 matched
+controls show K4 behaves like random text under every one of these families.
 
 The December 12 study rules out the tested catalog of 617,732 ciphertext alphabets
 under a specific decimal Gromark rule, even with an arbitrary plaintext
@@ -35,10 +45,11 @@ for multiple letters or phrases.
 | K1–K3 | Expected plaintexts and exact ciphertext round trips pass, including both carved and corrected K2 |
 | K4 plaintext | 24 public anchor letters; the remaining 73 positions are unconfirmed |
 | Implementation | Anchor constraints, both substitution/transposition orders, explicit key completion budgets, diagnostics and separate scoring windows |
-| Validation | 70 project tests, independent Python/C++ checks of 74,022 single-letter cells, and CI on Python 3.11 and 3.13 |
+| Validation | 85 project tests, independent Python/C++ checks of 74,022 single-letter cells, and CI on Python 3.11 and 3.13 |
 | Language scoring | Scorer and matched controls implemented; production English calibration still requires an external quadgram count table |
 | December tests | Six registered experiments, including keyword bounds, line breaks, parity and a conditional check of a published proposal |
 | Joint solver and controls | All 39 baseline seeds reproduced; 128 shuffles and 128 uniform controls scanned over all 100,000 seeds each |
+| December 30 exact families | Seven registered experiments, planted positives, independent cross-checks and 256 matched controls; prior Astra and December results reproduced |
 
 The four confirmed anchors are fixed at these **one-based positions**. Code uses
 zero-based indices.
@@ -66,6 +77,11 @@ an explicit, testable interpretation.
 | The tested base-12 recurrence has no exact fit | 1,492,992 model/primer checks across six defined models, five-digit primers and fixed taps (5,4) |
 | Period 27 is compatible but not established | The 24 anchors occupy distinct residues, giving zero independent repeat checks and leaving three free key values |
 | Crib parity is an observed relation | It does not prove that the whole key alternates parity or identify the order of cipher layers |
+| Standard transpositions contradict the clue wording | Columnar widths 2–48, rail fence 2–75 rails, decimation mod 97; any letter-wise substitution in either order |
+| Interrupted periodic keys still fail | Fixed STD/KRYPTOS tableaux, periods 1–19 with up to three key jumps anywhere |
+| Compound and stacked keys fail where testable | Every two-key pair with at least two checks; mixed-alphabet layers wherever chance survival is below 5% |
+| Hill 2×2, 3×3 and linear 4×4 fail | Direct alignment, STD or KRYPTOS numbering, every block offset; n ≥ 5 is untestable from the cribs |
+| Porta, Enigma-type and Playfair-family ciphers fail | Fixed points S→S and K→K, and all 26 letters present in K4 |
 
 The [hypothesis ledger](docs/HYPOTHESIS_LEDGER.json) gives assumptions and evidence
 for each exclusion. The [executed November evidence](out/november_20261123/README.md)
@@ -158,6 +174,7 @@ No command submits candidates to an external verifier or incurs verification fee
 | [out/november_20261123/](out/november_20261123/) | Recorded audit outputs and provenance manifest |
 | [December study](research/december_20261212/README.md) | Clue checker, calculations, protocols, controls and replay instructions |
 | [Joint solver study](research/joint_gromark_20261218/README.md) | Shared alphabet constraints, 256 randomized controls, validation and replay |
+| [Exact families study](research/exact_families_20261230/README.md) | Transpositions under clue wording, interrupted and compound keys, Hill, autokey, structural exclusions |
 | [research/](research/) | Reproduction scripts and earlier experiment implementations |
 | [docs/LEGACY_ARTIFACTS.md](docs/LEGACY_ARTIFACTS.md) | File-specific treatment of older scripts, notebooks and exports |
 

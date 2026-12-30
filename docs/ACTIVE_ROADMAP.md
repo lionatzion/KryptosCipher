@@ -1,5 +1,26 @@
 # Active research roadmap
 
+## December 30, 2026 update
+
+The [exact families study](../research/exact_families_20261230/README.md) closes
+several gaps left by the October–December work. Results are exact within scope:
+
+| Question | Result | Still open |
+|---|---|---|
+| Can a standard transposition sit under the clues? | No. Clue words must stay contiguous; columnar (w 2–48), rail fence (2–75 rails) and decimation routes all split them, whatever the substitution | Rearrangements that move whole words |
+| Do key interruptions rescue short periods? | No for fixed STD/KRYPTOS tableaux: periods 1–19 fail with three jumps anywhere, 1–22 for any word rearrangement | Unknown alphabets at period 6+ |
+| Two keywords stacked? | Same alphabet: every testable pair fails. Mixed KRYPTOS/STD: every cell with chance survival below 5% fails | Pairs and cells the cribs cannot test |
+| Hill, autokey, Porta, Enigma, Playfair family? | Hill 2–3 (and linear 4), ciphertext autokey to lag 70, plaintext autokey 1–25 and 33–49, and all fixed-point-free or 25-letter ciphers fail | Hill n ≥ 5; long autokey lags |
+
+Route searches must now pair each crib with the ciphertext letter Sanborn named.
+The workbench `S_T`/`T_S` convention moves those letters and is retired for route
+tests (see the ledger entry `route-models-pair-moved-ciphertext`).
+
+Every fixed-tableau family tested so far fails. The open space is unknown alphabets
+with a key from an independent source, clue-preserving rearrangements, and block
+ciphers too large for 24 letters. Each needs a new authenticated letter or an
+independently sourced key or alphabet, not a larger blind search.
+
 ## December 18, 2026 update
 
 The [joint solver and randomized comparison](../research/joint_gromark_20261218/README.md)

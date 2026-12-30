@@ -1,0 +1,188 @@
+{
+ "distinct_letters": 26,
+ "experiment": "E6",
+ "fixed_points_1b": [
+  {
+   "letter": "S",
+   "position_1b": 33
+  },
+  {
+   "letter": "K",
+   "position_1b": 74
+  }
+ ],
+ "missing_letters": [],
+ "provenance": {
+  "ciphertext_sha256": "eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab",
+  "numpy": "2.6.0",
+  "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "source_sha256": {
+   "PROTOCOL.md": "6f5367c344f0bc46a90de248b74e377bdeb00e6cd7419170ae5d6be6f5286445",
+   "core.py": "c62f89fbd53160bb2780a10fed6217d0b1b193d4683eb93231006864f625333e",
+   "experiments.py": "4dc6ca9b7867cbad6abb36c054f4eab20bf55558d8482e01fb0a9fbeb7c43398",
+   "run.py": "070047246263876c09f3d56835b78c5064673f6ff6c60b1fa1720e58dfbf8ebd",
+   "validate.py": "fb7875063f422e04e707e52aade658c5a329f3c6ea43149daf0b0a6241ffbbdd"
+  }
+ },
+ "required_shifts": {
+  "KA_beaufort": {
+   "count": 14,
+   "digit_stream_0_9_possible": false,
+   "max": 25,
+   "min": 0,
+   "required_values": [
+    0,
+    1,
+    4,
+    5,
+    7,
+    10,
+    12,
+    13,
+    16,
+    17,
+    19,
+    23,
+    24,
+    25
+   ],
+   "shortest_cyclic_window": 23,
+   "values_0_11_possible": false,
+   "values_0_23_possible": false,
+   "values_1_24_possible": false
+  },
+  "KA_variant_beaufort": {
+   "count": 16,
+   "digit_stream_0_9_possible": false,
+   "max": 25,
+   "min": 0,
+   "required_values": [
+    0,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    24,
+    25
+   ],
+   "shortest_cyclic_window": 23,
+   "values_0_11_possible": false,
+   "values_0_23_possible": false,
+   "values_1_24_possible": false
+  },
+  "KA_vigenere": {
+   "count": 16,
+   "digit_stream_0_9_possible": false,
+   "max": 23,
+   "min": 0,
+   "required_values": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    23
+   ],
+   "shortest_cyclic_window": 23,
+   "values_0_11_possible": false,
+   "values_0_23_possible": true,
+   "values_1_24_possible": false
+  },
+  "STD_beaufort": {
+   "count": 12,
+   "digit_stream_0_9_possible": false,
+   "max": 20,
+   "min": 1,
+   "required_values": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    10,
+    11,
+    14,
+    17,
+    19,
+    20
+   ],
+   "shortest_cyclic_window": 20,
+   "values_0_11_possible": false,
+   "values_0_23_possible": true,
+   "values_1_24_possible": true
+  },
+  "STD_variant_beaufort": {
+   "count": 14,
+   "digit_stream_0_9_possible": false,
+   "max": 25,
+   "min": 0,
+   "required_values": [
+    0,
+    1,
+    2,
+    6,
+    9,
+    12,
+    13,
+    14,
+    15,
+    16,
+    20,
+    23,
+    24,
+    25
+   ],
+   "shortest_cyclic_window": 23,
+   "values_0_11_possible": false,
+   "values_0_23_possible": false,
+   "values_1_24_possible": false
+  },
+  "STD_vigenere": {
+   "count": 14,
+   "digit_stream_0_9_possible": false,
+   "max": 25,
+   "min": 0,
+   "required_values": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    10,
+    11,
+    12,
+    13,
+    14,
+    17,
+    20,
+    24,
+    25
+   ],
+   "shortest_cyclic_window": 23,
+   "values_0_11_possible": false,
+   "values_0_23_possible": false,
+   "values_1_24_possible": false
+  }
+ }
+}

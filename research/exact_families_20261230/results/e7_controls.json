@@ -1,0 +1,518 @@
+{
+ "cases": [
+  {
+   "ciphertext": "ZOEIBKMDBSKSUALIDQAEQUVDFGJUQAHSVNWONWTSZNFAWUCGLISKYOBQTRBSFHKIGOLXZPOZKTRKXTWUPJBTTGUKKRCPJLWRF",
+   "feasible_cells": 233,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_00",
+   "sha256": "3e422de356d203ab291c5471e4c3281eaf1d76b30d1995535115cbfdb3808d43",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "BSRLUJOAWCURJTNPMGDLKDIYRHOSRTKKVTSZWCEFZOFIAQDSPZPKGUJVOTBXSNKTINFKWBOWQLUUUGABLKZHKQBTESGIXFQAW",
+   "feasible_cells": 260,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_01",
+   "sha256": "20ca47486abec8194d1fcd4189b6dbe786aca1079afcad93e861acb4a5fcb5f9",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "ZSZCDOWGUFNBKTYBDVZIKAKBDKJHQJSRSSQAJWKIMEFVITWQHTZKRTXNSUOWIUSTTKAGBUNXLLORFQLLFPGPOCKUWGABPUOER",
+   "feasible_cells": 259,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_02",
+   "sha256": "04dba9400ab05258ca17118f06c9f17595bf75718c54d160199d6cf93cc8ade5",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "RMQTULUWKOXTGWANJKUKNBPZGDKYVCIVXOJROKGIBJSZRRQDFEOFANDWTFKUPUAWHCBIWTHOBSSLLBIGSTFQSQLKEZZPAUSKT",
+   "feasible_cells": 236,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_03",
+   "sha256": "c57670d72e2b00f08c69f420175973e9b839568f904af630ea206090b70e1839",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "PTKNRIJBTKHNOUKEIZCQGCWZIDKZTHBSUBKZTSWSKUQWSEFJLDOSTKROUFODIGVXPARBVXFUSRMAYQWLLWGAUQBAPTKOLGNJF",
+   "feasible_cells": 242,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_04",
+   "sha256": "46fe75e3b8c7d955e6943eab5f68c3e659f01fb0a9b16b788a79a9966a00497e",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "YUICOKVZUERBHVDTNGIPTTDFJSTSXIBEXFFOWSMTKAKKJLCUISSZWAKGDRBPTBUFLQONZSWRKHZOPJKAWWLUURGQAQLOKNQBG",
+   "feasible_cells": 267,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_05",
+   "sha256": "e4e2f760b0bd5ce92691b854726f4f6a4b5c1f46b4fedc4604edf71e73b358a6",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "RHIHPUDVEGAOIASFATSMIXLWTQKOOFZGKOUWKTERKKTCRDKCRGKJBSBNTXNQILUDWUBNUULPSPLSKZGFOSZVAJFBBYJWQZWQT",
+   "feasible_cells": 272,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_06",
+   "sha256": "524b636defc1a1a65283828b667ec36b61899e835beb768a9a36f04eccc19b8f",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "AALIWJUKUFTLDNQUPGMFOZKSSLTUPZQWISRNDRSQRVJAROIKOXLWZBGUJDVAQFYWFEKKOBWGCSBZIGBTXHUNKBTTSOHTKKPEC",
+   "feasible_cells": 237,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_07",
+   "sha256": "6a6dee28a4d7868528388aca61880caa300484c71a9160e3f61ef97cfbc99836",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "JLYKDTSKTRCUBKGDONWKAXZBKGPEQSTSTKNFPMGAIFGODCFZUBSUBUQTIIPRHJTLUARZOVLOSHEWQUKAKWIZQONSFBVXLRJWW",
+   "feasible_cells": 244,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_08",
+   "sha256": "9d8853e743be06b27013e34312a65db912d107b13197cf1e3bfee3bcc4bd0210",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "DRJEUXUHICOFBNUIOAKFYKLABMWWLSBGERNIAPTFVCOQKZOHFXGKZSTSWZPDLJKTURGTUSUKWSDQIRJSBNATBQWTVGPQOZLKK",
+   "feasible_cells": 262,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_09",
+   "sha256": "7b25d1579052330423af9315d8614564343aa1f16d7c5f317d7d4a21ed6d453c",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "LRVCNBCBNWLNUMGWDRSEKLKZFYQOAKOITIIZBQKGKTADIFQFJUAUWZTWSPTSGTOXGHJKRPLKTBUOAEKXSHOSSUUFWJPZBDVRQ",
+   "feasible_cells": 248,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_10",
+   "sha256": "e828df4319178d496120cf428a7f3e9d026edd2313be376514bd02b0a8e248d2",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "WMZLKTKFAOWUJRPRWESQWPXFYWKKPSSFUZKCQVKBIGGLUKGBSTAGSBIDNLEFUAAROQDKJNZBRNTTIZJHUOCTUQIBSHLTVXOOD",
+   "feasible_cells": 279,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_11",
+   "sha256": "fa7e191b4fde539388a55bc2cd5d61dd9b608978cec1c653c90d0d57cdc12b18",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "DEWFORIKAIALQPCCLMHBQUXTAZJHJWKLUSTSBSNNQGQGKWKKOODSBSXZWTRBKPUOTOLYUISVTEKGKUPRDZFRIFFVZNGTAWUBJ",
+   "feasible_cells": 245,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_12",
+   "sha256": "98905a283143fa3a79cf163e9d40d3d1d4e943322a1aee9a5c4716526f7b0247",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "STBTTLJJYZOXFPIKNKBLOBTLUNFKDDQURAXWGPWSUIIOFOVNKMUWHQZQKEHWZTCTDKSAGRASPUFRCUGABEKKZBQOSSVGRWIJL",
+   "feasible_cells": 274,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_13",
+   "sha256": "2ba3ec58f4e41ce6894c48cbd4d2d23e46be8d87e6ad8b30bf1b4afb0296ed38",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "BBPOMCUUOUUEVKUDOPWTSKFSWOCGLKGWQRKBZFZKKIYFEJBWXQTLGIZNNSFDKQHSSTBTOVANLAAKTUIRIGLJHWPZRSRTXJDQA",
+   "feasible_cells": 216,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_14",
+   "sha256": "21e846cd7e4fbed24e5ffafd9a6b633181799a87fb329eb0d7688c5713066592",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "GSLJFIBTSGKGRWQSKOARUUZVNDTZFIZFWOWBKHIAKSJKOPLKTUCHMECTUTZRQAWSJRLSBTBKUQEFYPOWDAPBNDUXOIKQGNVXL",
+   "feasible_cells": 228,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_15",
+   "sha256": "1288c9b6b7e34c4ea0d517285320990f2040e94432c2418b3838d3d74a74abd2",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "HAARWGBKULTAWGSULZZBOMQPCTRJERXLDSQWPJONKUSKAVUNBTHWYOQVBIFKKQLBUIKFWSZPTIJGNOITXCDKERDGSOZSFKFTU",
+   "feasible_cells": 263,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_16",
+   "sha256": "9e1bf74a720e537e6d3862f2ba7548ec1de8d17d7fa6c95e268aebd04a5a4667",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "TRKUALQOOGFPJBKXZUSWKZOBSRFKCGSSNQSGNPJLDKFKEBRWWQHBAHFXGWLEMKYTSTRVUTOJLNOCWZBIUTUVQDIUTKAIAIPDZ",
+   "feasible_cells": 284,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_17",
+   "sha256": "56afb4c568f54665bd74bd529fdafa3686dfddd79548ef28d55ac47ffdcc2006",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "TZSSFOWKBUHBBUNZBRNKOYOJFOGWUADBZPFAGHCUVEIKWTRPTTAJALODCESQQLDKUJQSIMRKLKLZRPUWFVIQINWTTKXSXGSKG",
+   "feasible_cells": 259,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_18",
+   "sha256": "e1be87daad48cc8e9628ccd70e112ef6379b48ea1b75c95c4fc54a929c3a587f",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "RZOGLRWNUIQITSXQYOULKPWUSAECTRVBDTFAINOSKXJMTCZUQZWLGKHVADGWBPSKIZKNHKDQWLAEFPFTBUBGJSBUFTKROSOJK",
+   "feasible_cells": 277,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_19",
+   "sha256": "9989667e87f1e2d3b449c2a1cab57cf5c71fb196a1ebcf9640d8208d9f522e1d",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "TKNGZZOGSUHQIAZXUTJWUWUKACMAJKPPRSBWUGDOSLWSBNLWBTGBOLKAKSRNODXKHFFLPVTRCEIVRBQOFDEUFKIZJTQQYKITS",
+   "feasible_cells": 273,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_20",
+   "sha256": "4e3defe623e9c15f140cf8add9219ccc4b1966d3caf3c9d115533738f0da71d7",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "KLAKGYIZKSQKURGBZAWBFSCLPKMDWJXUUFKDNTITUDOOUROHJFLNOXQTOTSSZNSSPWVAQRWBGJBUWIRVKHQEZAKTCBPGIETLF",
+   "feasible_cells": 268,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_21",
+   "sha256": "a884773b4b1bbb59bd1a2b1aafa272e370a203d21d91b14728e6cbda699968e1",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "OTOWUEUTQUADKPTYLEKRJQVKUIDQRTLKGTGLKBCJPIOWFFALJRVZSBHAOTFZURNDBKZKSWSGWQWSNNSMZSBAGXOBKUICFIXPH",
+   "feasible_cells": 224,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_22",
+   "sha256": "b48b70ade25132661e0a640e091bd37049ec42a2a50e5a7566ba48547d90f3f3",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "KBSARKRGBKZEPWJNITXTCULTJHWIGSRYHUUTZPFKBZLKKURQADFMBVXOGFONAEOZWSTNGIVQQIASKPWWJBODFLQKLCDOTUUSS",
+   "feasible_cells": 279,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_23",
+   "sha256": "c21284bbc18e7be21d32e1b59bf83dad60219326e107d8ef8daa22ddd8030b6f",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "CBIICTAKVARKTUHLIKADQSPUERWDUAESXRKZLYUFWHKFSJOZTOSLPKFGZTNWPTJFTIKBGMOBQXQWOULSWBBJOZGDGNKVRUSNQ",
+   "feasible_cells": 256,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_24",
+   "sha256": "2f68d76d3aa71ebb309e3345b1227699d09a006cb8be0febb0966a5cd34de45c",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "YNGASKWRWGAJSMBPRVWOTBOVPFKHWZJBDOCQFNAUTEGKKQBKQCILUBTATZKRTULDUNPSOOTJWLIRXUXHIKDFLSISQUKSZGFZE",
+   "feasible_cells": 238,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_25",
+   "sha256": "5e979bf03d419e872552725afe4dea637f03350aa5210474b53288a94a8e9167",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "BLVKJFROWTTDWKLAQYLCVSZADWOOFNIUIEGUZBKPIQXMFJZHKDRNRAFBUKQTGOSQSTJHWUKTZKLNOUAXIWSSCGEPPGSBTUBKR",
+   "feasible_cells": 276,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_26",
+   "sha256": "d0d8ef733930fa31420ac29573f473b9937006da86deffa5fe43a1a816c1cafe",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "YGIIGWQHKGBXPOQASJSIVCMKUVNLUKKXECFLTUQTFDSAALBBDRBHRNPKNJLWZSTEWDFTKKWAOURUTPGBKOITQSROFJZUZWSZO",
+   "feasible_cells": 265,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_27",
+   "sha256": "8659492a2b2d486d56fba561edc15b627a049f44fa23100c6b5fa10f2f9652ee",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "OKWBEKXVZRKKKLZBWPFASTIZUDPQUSRGSYGCEGTSOJOBKMIZBTDWVUXONRSNFULTQHDTWHTASAIUNCWQFQOLFLAJKRUBJIPGK",
+   "feasible_cells": 268,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_28",
+   "sha256": "7c788490976e7a59945c3a14de72b0ffc007d3f1737bee1ec4d000b8b1f0d289",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "BGQGURZUUUXKFWARTYGBJSNOVKHLILWAQATVFHTWTCEJXSQOIPCKOJDOKPLQWIMBPKNASFTSFEZKLSBKNUOGTRKIZRDZSBWDU",
+   "feasible_cells": 266,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_29",
+   "sha256": "f3c46f77153f99d774200ae6ba392cc3b9fb697983f1e8b2bfa66fd01e9355e4",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "OCQOCGARITBZYHSJXSAKBIKNWTNHGKFVDRKLTTLLSSPTKJEEAUBTZPWRQUUFDKWMUAGIOUZDZWRXSGIWBOPFUJLSKKVQQNOBF",
+   "feasible_cells": 255,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_30",
+   "sha256": "3ad5e0d239c0e79b98db2ec330c7d944e185aa3014f7ca13a36656043774157d",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "UOOLOWCRNLUPDLWODVRSPYZGENOSZFAKVWBNZJPGQHCTIGKFABLSRSGBBWTBUUKQQTMAKEWJFTJTAKKDUSRSIQIIFXKUHXKZT",
+   "feasible_cells": 245,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "shuffle_31",
+   "sha256": "f8854d22b2dc1823807b8171b0fd70256646b98e953b5e80707f722ea98f9964",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "CZSJCTZFMIQTVHTWTHGLOJAPZLGQMHXJZBPZIIFAGNVKRONSVOBIXDIRYKXGVDTHWDKOLVONEEHJODPSEXULJOUEDDZTXPAIK",
+   "feasible_cells": 287,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_00",
+   "sha256": "6f0ed999ebdf70da85cc6abaf2e0b4146fc85a102bd85445d6b912ad6c229dd3",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "LJBZARQZLPFZWXBRBOXHQOONLPUCMMLQABIRRJLLWJNHTIMHGGPYETXACMOMGDLFDSTVUKETCDSRKREEWHXIIPBKLGBMIEXQY",
+   "feasible_cells": 255,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_01",
+   "sha256": "380c9a999849b2f22125543c9c03cc09471884dacc100aa884fa44a600f6bede",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "YMFUITIUHUKEDLJEZNDCODZFJNJSNWYIMQWDHYHHPJBKSQBDTAUCOGPTDVBOEWTBSDJHFLERHWXASVXRAYDKGMICEHCUBYBVM",
+   "feasible_cells": 274,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_02",
+   "sha256": "447c94cde90eb99486e878cd5b1c5fa73ab2aaa49e67b095d19ae5d94f708474",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "AKWHXJASDGQEXPGXHFXVOKOGNLQYHATGAJKMNXZRMDJYLDOPRXYWTEBCDGHPROKKALGSQHUVXDLUVKDVSHDRTRRZHCFMHCFMQ",
+   "feasible_cells": 258,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_03",
+   "sha256": "ed8215304b0f2b9321b49f556e83084c9bdeebed84225eb4623a3028cf72b348",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "FRVTEARXVDBCBVMJQIAWSKTAYDFRABUKORGFEFFZPICLNWZNSLPJUIUCBKLSBQZKARPHHYTKODAJPWKOQLTSWHIPLUJHXOPZT",
+   "feasible_cells": 254,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_04",
+   "sha256": "ff07130d4968ff454bde9a88245b22536cd540361b45161ddcd5981961fcea0c",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "PJNAYSOBQDQQEEFPZEUBZHJVRWRFXXFXWJSRULMSCYNXYKGACSGWQXRBTBZQBTZZVJWUSUAFSYHPWLXIGQPZZXUBEPNUTCRSK",
+   "feasible_cells": 256,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_05",
+   "sha256": "fee05069336a3d4b232b4e581a6d520589ffa6f66657ec400cfb0f6840520e36",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "JYEYEZZSCXEVQMXJMSKQTPIIAMTTBNDOJSTMXJDATPVQFQKOSBIDPOCVESJFGFCAZVJOQFWFLUWILVXZUDDAYCOICZWYWFKHA",
+   "feasible_cells": 245,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_06",
+   "sha256": "82b22c3c180688d626b72fad9e4d5f79bbad1400c77205795fe33cda0388ae8a",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "BYFEJMABBVIKTHUGGWXBBGGTFARPNIVDVLAPTJXWCCPOUPCXTJLUGXIBHXFCAHFTYHWRWEHLGKUUYYDLYMWWTQNJMDLUVLWWR",
+   "feasible_cells": 277,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_07",
+   "sha256": "7b35f095ac7f2e0088e1b4f8d5cbf9aa4b71a889fdf1facf4e718e6311e71269",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "DANTZTKYSEISNGXFYCVCZQIPNLSYEQCVRWLDXJEEHALGLQEIHXVSMIKRFXERGTSGIETMLLFUCBKUKLLRHAJZRQDWZEUKGBSIL",
+   "feasible_cells": 260,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_08",
+   "sha256": "c30eb1671bae7b44b58d1baa6fa85a4bc505b81d5c09d0f6ade45b8cfaaeda29",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "UCMZRCVXAMMSHGSOVGBRKZRDVROFHGKEWPIBLNQYSKOADYVFISSEHMIJIDXNKPEZNKGXLBZHIETPMLZXATBCDTGTHOGFKYQJI",
+   "feasible_cells": 275,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_09",
+   "sha256": "b80bebb182e31e2cc9922bfb83b018eeca102ab5e8afcc6d284eefabca5ae528",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "QHSAEXKUQFZQPNBDMMUUQCGQBXQAQWCRFOJWPELAVNCPGHNOYQPQJYBJRZSEYGMZTGBTXQGNQJRNFCZQOKBVNTULEPHSVTUCL",
+   "feasible_cells": 253,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_10",
+   "sha256": "2fbf9bc6db7a16e736ae1000b048788a91b3c5d48193190aa448c03c2802fb53",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "CNFMSVZLSWFFAZDEPUBPCPLJVIVAJGHZPYFWEVECTTIMFCYXOZNHZKBQJKAAOHJEMPWORCYZOSFPKWFTNFRIKCKCEOXSWEVHM",
+   "feasible_cells": 249,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_11",
+   "sha256": "078ea6f3bdb085df2d35378bb795e943935a39c143a3a1e352274d116dc76837",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "TISJVOLLGLXLUZEGCMPLXFUKTVVSWZVGLDIOVJHWMHGBLUKDTIMPRMZGTLDNMIVEAVLNTIRBAPPBETFHJTBEZLAHHYXOWYUUY",
+   "feasible_cells": 233,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_12",
+   "sha256": "688658948ba210d6352927de00301d0ed031334502b3f01b39d683ac6d51c8c2",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "CMIITIZZCAQMMJWQLAVMAOBUDFQRQMKTYVYGLQLINBOSATAOERTKXJYPLOFLGEVDTPGUNBKHUCPBHTIIJFXTUBTVPMIMIODWI",
+   "feasible_cells": 266,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_13",
+   "sha256": "f3708afa2fca62e82ae2c9bb5e74f24eed6a1089e79ae5c7e7a269ebd4505dad",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "MLYSGHFAMTOKKDISLWNLPHWXCFTFNOXLNWTLUHBWFPIMZCINEXAVALPZJLFPTMHMZKRHMSJQJHYUGSEONHELEPUHWUSIAWZWD",
+   "feasible_cells": 226,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_14",
+   "sha256": "b98e716353ac257a199311f03fc91c6b90069c29575102646df6221c08d1540b",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "NXTRKJBVCBFEIWTWVZCUNWGMPKQBGVPTAAZFTMCDAPNCABHXKIIMYUOITHZZDLFRIVSEMVZGMBGXNBWQTSJQRMYNFKGXJVMWT",
+   "feasible_cells": 282,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_15",
+   "sha256": "3fb45a51698ba9128f296644e2e5718a07ba55e08994498fe59e4dc00b616eb9",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "XBFZRYRBTFXZZTCRUJVICBSFAUVHXTXMZVNGWNTUHCPIVZNCHDMLOPMYUFMEIIFINZMPONSXEIRQDPQCCOENYZMWXECEYVWNP",
+   "feasible_cells": 252,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_16",
+   "sha256": "41f19e93a9eefae865a527c48d74c542350f58b71001d810c9023ee06e171648",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "KGWMJPBKYXNRRJGODIJOXCOUSYZRWTBCXMVWSAURWSQEWCQQEYRJPKGOHMVKZZYNPDIFBZIEISQMUWOISXOSMYYESHEFFDIFT",
+   "feasible_cells": 255,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_17",
+   "sha256": "c1200f409f20ebd20ee6f2eb5fd0e0768d0c8e106e6afced943e702fe0ce0d31",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "ZMKAMLRJIQYSQGBGYSXJXNMKCLWRJABZHHQGZBKBQDNXUMZIFTSKTVTOYNKLQUDMCJLUIUFCJGJJTHKBMTXWYDKFRAAVUVSJY",
+   "feasible_cells": 256,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_18",
+   "sha256": "b43b684b49a3d8ca180405ded0d92d4dc80c88299eaf844249309d5b434ed851",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "VPDULQOJNXRLOXOJLYYQUNEFBNLPVZYBGJHFJFDDRRMHYCCYBEKKZZNCXFBKIERFCIVRIVLTYSWPBMKODGJMPJYJTBDKVQEHB",
+   "feasible_cells": 274,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_19",
+   "sha256": "64476a03da98e41a598dfc85306d81bb2eb7e9034e249d2043d87c5cee279804",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "AYWHXTOCDAENJHGJNICKNKCRDWIQMJODUDOQEPPAXRNXRTKVBPKJXQDWCBGQITQTLXPIUQLTNFHEMHRQKPWRPQIWFHUOWCCQX",
+   "feasible_cells": 263,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_20",
+   "sha256": "09ccba00b95482cd4d0b310bf49f279637e35f7829de35a468165305942f17bc",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "IWYWBPFLKDYTKJGNXITCLOGCLRXRCURRWWSRQSFWVAJBWNSSMXAEWZESVIBXTAUTRGFQRHMITUKAMCXSMUDNYAHTZNBFMQDUV",
+   "feasible_cells": 276,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_21",
+   "sha256": "63cc0d35a129ed7eee6914eaf7f2292e37e9252d005fc64f5660cb8f14e779a6",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "QCHFGHLLURVJNVICPBDFGOXXWKNCGQBHNSVMVWJOALNCMACESTZDDZKQONNQNNWAIKNYNBDDSZBQQYIKWJDZVHIWVVGDMQSHV",
+   "feasible_cells": 266,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_22",
+   "sha256": "4c2e8a3fb32dd1c382028ddbc40008e87a04838ae6be8c970cde0eadf8957e2f",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "KERAWXICOSSLANPELSGGHHVOPWENGGVKUJPAPKYAZIJYUQHFWGKZVLVXROOGCJZUFELMTHQAYTCRWOSVOMOYIDBPAWDPRTWLM",
+   "feasible_cells": 265,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_23",
+   "sha256": "da4fb98ff0f57c46a977ff3292a3fea06c110c8d136db3d816bc590e7cbf5b79",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "VFIOQPFOVSKSQXAZXLPTOSKUBXTSMPNBFCTNXFITCVGCXKOZURSXEEJKORFEMUNKUTBGXHJMISKYEYSTLTAZWDUUQPESBTNZU",
+   "feasible_cells": 227,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_24",
+   "sha256": "ea2bb0506d50391e534b1cb35fff2aa11e75fe10abb54947c06b9cecf8bfe1b5",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "IIUQTLHMQGXHQVMRNXCDDKBGBOFLZCFESZFHMJDUBXBTTXHDPOFRLKAMVRQTEYTPIIJBPWSETTXROARZLGHUWJKWWZFKTZIUB",
+   "feasible_cells": 265,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_25",
+   "sha256": "bbb7224c2a3e375d2d39a3696bd30949f4ea1cfe001c81476a526eeb2ac48e2d",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "QAOBEZBCVCGWMZQNUTQEKCQYKJEVLECEXMAJPFFJPSLUMJOZVZFEKMJEIMKFNHOFWJRUASYCKOOLMFEYMXELKIUFNLLONJBWP",
+   "feasible_cells": 260,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_26",
+   "sha256": "03c81e85334cdf37d16575400259c84f8c3b42ecd843207032f7240b02df3bed",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "OEOCYGXNKDRBLWDNXDYSERTJQOPKAMKDUXQITGKMFQHWHGFBOTQOVHKNOFEXCTPFWTBBMSUJPTTAUYUBGTJSUYWMFOSJEWYZK",
+   "feasible_cells": 256,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_27",
+   "sha256": "491a4731d1d726c9cc041b21e95bc693ebe982399d1c5860ff73d6238eea0049",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "SEQIUJLTTNBPGYYVENJNCRCUJDZTGYQDNXWEPTFFUJVZGYKKTHSPUMACLTCQFFKVQJWNDTLZXJRSVJJFIJGYWYPDLIIRECFWV",
+   "feasible_cells": 284,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_28",
+   "sha256": "1217bbaaecea9ddd746911a2f3043c922f0a84718c2420e194b19656a660ea12",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "KFKTLVPKMUUWDJSSQDRQIJOPVFCCJCEDMBUNGWQRYKQHXRMSCGJLWVQGGINPHKCOGCBDRDMHFFEEIUUDWAKMSFKLJWFJWVGQK",
+   "feasible_cells": 247,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_29",
+   "sha256": "12ce91bb6ac9010835f05c59152fe5846db8dff2a4d0d25be1732474104ec00a",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "KTCOMQWPYSWNGYXRIXVHASBWKHHDOPSBKUNKQZCOTQPTRQKMFTRDJJTNDTXIGRQANHZTRDKZWJRLWIUHBRULSPLWLPDXOEJAU",
+   "feasible_cells": 268,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_30",
+   "sha256": "c20db86aa4fd95afaa8331647117a6cb5071c56dc66c3a75e7c55cefb24533bf",
+   "unknown_cells": 0
+  },
+  {
+   "ciphertext": "BVWKBFOYSHANPMFAITAHBPIWXUCVIPEBOGLGUCESUMSILECOSYZKCNVLZFHSVUDRRRFLWUBXKLRTTCFAMDAKYSXWZHOLLOYHR",
+   "feasible_cells": 256,
+   "feasible_cells_min_period_le_4_max_le_20": 0,
+   "name": "uniform_31",
+   "sha256": "148b1743610942fe2650b3de7e41d97f5a8f4c5e5819ce816aa776458a1f3d80",
+   "unknown_cells": 0
+  }
+ ],
+ "experiment": "E7 controls",
+ "seconds": 141.3
+}

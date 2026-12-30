@@ -1,0 +1,42 @@
+{
+ "all_passed": true,
+ "break_scan_vs_scalar": {
+  "mismatches": 0,
+  "trials": 300
+ },
+ "compound": {
+  "planted_failures": 0,
+  "trials": 200,
+  "unionfind_disagreements": 0
+ },
+ "hill_bruteforce_vs_elimination": {
+  "mismatches": [],
+  "trials": 60
+ },
+ "planted_autokey": {
+  "failures": [],
+  "trials": 40
+ },
+ "planted_breaks": {
+  "failures": [],
+  "trials": 60
+ },
+ "planted_hill": {
+  "failures": [],
+  "no_invertible_witness": 0,
+  "trials": 60
+ },
+ "planted_quagmire_w4": {
+  "infeasible_count": 0,
+  "statuses": {
+   "feasible": 20
+  },
+  "trials": 20
+ },
+ "routes": {
+  "cyclic_shift_5_passes": true,
+  "identity_passes": true,
+  "vectorized_columnar_mismatches": 0
+ },
+ "seed": 20261230
+}

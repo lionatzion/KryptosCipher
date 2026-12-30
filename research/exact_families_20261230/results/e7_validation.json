@@ -1,0 +1,8 @@
+{
+ "all_passed": true,
+ "backtracking_vs_enumeration_mismatches": 0,
+ "cross_checked_cells": 11760,
+ "planted": 40,
+ "planted_failures": [],
+ "seconds": 27.3
+}

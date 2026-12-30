@@ -1,0 +1,34 @@
+{
+ "base_commit": "00d4f97",
+ "files": {
+  "PROTOCOL.md": "6f5367c344f0bc46a90de248b74e377bdeb00e6cd7419170ae5d6be6f5286445",
+  "PROTOCOL_E7.md": "a8a02134f10ce7ac656bb20aae7657c4c8456b2bff692382dc49992513b75b64",
+  "README.md": "35bc5f7c5032a18ee56ad3f5720890ea106c25cd588741157139b3a02933d46c",
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "core.py": "c62f89fbd53160bb2780a10fed6217d0b1b193d4683eb93231006864f625333e",
+  "e7.py": "3716ac8b27eb4133396db287947bd7fc8d55bf8835d81f4800ccf67755614ac3",
+  "experiments.py": "4dc6ca9b7867cbad6abb36c054f4eab20bf55558d8482e01fb0a9fbeb7c43398",
+  "manifest.py": "79eb13c16c026b6c6241a089e09bbe3fa936eef676453ec4f046b7f0d758a13f",
+  "results/controls.json": "e63f2eaf67270404c09a7cea9513dd0567f417fb3f388ab325ae029ef4be7260",
+  "results/e1_routes.json": "1ea43c025dcd618f1c4a961bc0ec881fb05bfbbdba8aa5357790b17a5b3248d6",
+  "results/e2_interrupted.json": "b0d0b17c456dbb960ea2fd5181ae884a8ce2c6d9685d1f82b3a5b5147d3ee5f6",
+  "results/e3_compound.json": "db70c94567fe256b94fffc08142a5c22df327af5eb81c17c4fe43f403e4a24c3",
+  "results/e4_hill.json": "0e83efaa289d39ef4f8ea08ffc33186886f53f360169ffa0410fcddeda37b7b1",
+  "results/e5_autokey.json": "97882d9f44d41d045afd44e40053db80d8452a16c00229fb26e6e4f8d529fc9f",
+  "results/e6_structural.json": "34a661e6b01a7968dd165f39da9b51a6aef20524fdd619bdbf82804535e48d41",
+  "results/e7_controls.json": "287092b1cb5b684dfceddc22aead8a11df5c883b35afdb7db91e5b95f011ce13",
+  "results/e7_stacked.json": "dd5bdd65c8b0f643443b34cb6430a519979fb870ff31573123a90975aed0c13b",
+  "results/e7_validation.json": "263dcbd37afef125d367f3fecf003578e832263881183085849cbbfb49dafb6e",
+  "results/summary.json": "599c38a41d35c92e5763bca0ee5d0a2ed1359ae449550f1004e4c2080872750c",
+  "results/timing_k4.json": "6c987886c3d995342a6f97ab9d140aa12ffbebcbf2a48e369dc839c0989d15fa",
+  "results/validation.json": "73145c0aa992f9ab4635fa493e50924ad43adacc016c8c12ecbf97e88efe83e1",
+  "run.py": "070047246263876c09f3d56835b78c5064673f6ff6c60b1fa1720e58dfbf8ebd",
+  "summarize.py": "d0a4f68008f2134aeb4c6b6c6f86ab61e1d0fbd9ad1c9df2694c5f00e1629c71",
+  "validate.py": "fb7875063f422e04e707e52aade658c5a329f3c6ea43149daf0b0a6241ffbbdd"
+ },
+ "protocol_commits": {
+  "PROTOCOL.md": "7a3fdc6",
+  "PROTOCOL_E7.md": "1e394ec"
+ },
+ "study": "exact_families_20261230"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-30",
   "hypotheses": [
     {
       "id": "direct-periodic-1-26",
@@ -305,6 +305,227 @@
         "Joint inconsistency and explicit budget exhaustion controls"
       ],
       "reproduce": "python -m research.joint_gromark_20261218.audit --replay"
+    },
+    {
+      "id": "clue-semantics-standard-transpositions",
+      "status": "eliminated",
+      "evidence_type": "exact_conflict",
+      "scope": "Any letter-wise substitution, in either layer order, combined with: incomplete columnar transposition of width 2-48 in every column order and both directions (all 4,037,912 orders enumerated for widths 2-10); rail fence with 2-75 rails, every phase and both read orders; affine routes j -> a*j+b mod 97 with a != 1; every non-identity route in the workbench catalog. None keeps the four clue words EAST, NORTHEAST, BERLIN and CLOCK contiguous and in order.",
+      "assumptions": [
+        "Clue semantics: the named ciphertext letters decrypt to the stated words, and each word is contiguous in the plaintext",
+        "Letter-wise substitution: each ciphertext letter decrypts to one plaintext letter",
+        "Widths 11-48 rest on the stated lemma, checked with 10,000 random orders per width; widths 49-96 are untested",
+        "The 924 surviving rail fences use 76-96 rails, hold at most two letters per rail and fix all 24 anchors"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/PROTOCOL.md",
+        "research/exact_families_20261230/results/e1_routes.json"
+      ],
+      "positive_controls": [
+        "Identity and cyclic shifts pass",
+        "200 vectorized columnar routes match the scalar workbench construction"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "route-models-pair-moved-ciphertext",
+      "status": "retired",
+      "evidence_type": "methodological_correction",
+      "scope": "Workbench S_T/T_S route models pair plaintext anchor i with ciphertext letter C[inv[i]]. Only the identity route in the 71-route catalog fixes all 24 anchors, so every other catalog route pairs a crib with a ciphertext letter the clue did not name. Route results in weltzeituhr-numeric-routes therefore test models that the clue wording already excludes.",
+      "assumptions": [
+        "Sanborn's clues name ciphertext letters at sculpture positions",
+        "This qualifies, but does not reverse, the bounded clock-route exclusion"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/results/e1_routes.json",
+        "src/kryptos/solver.py"
+      ],
+      "positive_controls": [
+        "Identity route fixes all anchors"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "interrupted-periodic-key-fixed-tableaux",
+      "status": "eliminated",
+      "evidence_type": "exhaustive_bounded",
+      "scope": "Periodic key, direct alignment, STD or KRYPTOS alphabet on both sides, Vigenere, Beaufort or variant Beaufort. Allowing the key phase to jump at up to three places anywhere among the 23 gaps between consecutive anchors still excludes periods 1-19 (1-20 for STD Vigenere, STD Beaufort and KRYPTOS Vigenere). Any rearrangement that keeps the four clue words intact (block moves, strips, nulls between words) excludes 1-22 (1-23 for the Vigenere classes).",
+      "assumptions": [
+        "Same alphabet for plaintext and ciphertext numbering",
+        "Phase jumps cover skipped, repeated or restarted key steps and any clue-consistent rearrangement of a plaintext-indexed key",
+        "A key indexed by ciphertext position reduces to direct-periodic-1-26"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/PROTOCOL.md",
+        "research/exact_families_20261230/results/e2_interrupted.json",
+        "research/exact_families_20261230/results/controls.json",
+        "research/exact_families_20261230/results/summary.json"
+      ],
+      "positive_controls": [
+        "60 planted interrupted keys with 0-3 breaks recovered",
+        "300 vectorized-versus-scalar comparisons, zero mismatches",
+        "One break at 33|63 reproduces intact-crib-relative-phase-1-23 exactly"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "clue-consistent-rearrangement-unknown-alphabets",
+      "status": "eliminated",
+      "evidence_type": "exact_conflict",
+      "scope": "Periodic substitution with unknown mixed alphabets (Quagmire I-IV) or one unknown Latin-square tableau, plaintext-indexed key, four clue words moved independently: periods 1-5 fail. With the two phrases EASTNORTHEAST and BERLINCLOCK moved independently: periods 1-7 and 9 fail. With an arbitrary alphabet per residue and up to three phase jumps anywhere: periods 1-3 fail.",
+      "assumptions": [
+        "Infeasibility comes from forced letter collisions or Latin-square conflicts, never from sampling",
+        "Feasible periods are compatible, not supported"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/results/e2_interrupted.json"
+      ],
+      "positive_controls": [
+        "20 planted keyed-Vigenere instances with free word phases were found feasible"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "compound-periodic-keys",
+      "status": "eliminated",
+      "evidence_type": "exact_conflict",
+      "scope": "Direct alignment, key k[i]=a[i mod p1]+b[i mod p2] (stacked Vigenere/Beaufort layers in one STD or KRYPTOS alphabet). Every pair 2<=p1<p2<=26 with at least two independent checks fails in all four classes (158 pairs each); every pair with p2<=13 fails. Triples up to period 16 with at least two checks fail. This includes any keywords of the K1-K3 lengths 7+8, 7+10 and 8+10.",
+      "assumptions": [
+        "Both layers share one alphabet; mixed alphabets are covered by stacked-mixed-alphabet-layers",
+        "Feasible pairs have zero checks except KRYPTOS Beaufort (9,19) and (12,15), one check each"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/results/e3_compound.json",
+        "research/exact_families_20261230/results/controls.json"
+      ],
+      "positive_controls": [
+        "200 planted compound keys recovered",
+        "Weighted union-find agrees with elimination on every pair"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "stacked-mixed-alphabet-layers",
+      "status": "eliminated",
+      "evidence_type": "exhaustive_bounded",
+      "scope": "Two periodic layers in different alphabets, (KRYPTOS then STD) or (STD then KRYPTOS), each Vigenere or Beaufort, periods p1,p2 in 1-26 with min(p1,p2)<=8. All 2,416 cells whose expected chance survivors are below 0.05 fail; all 275 feasible cells have a period of at least 17 and expected chance survivors of at least one.",
+      "assumptions": [
+        "Direct alignment",
+        "Exhaustive backtracking with no budget exhaustion"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/PROTOCOL_E7.md",
+        "research/exact_families_20261230/results/e7_stacked.json",
+        "research/exact_families_20261230/results/e7_validation.json",
+        "research/exact_families_20261230/results/e7_controls.json"
+      ],
+      "positive_controls": [
+        "40 planted instances recovered",
+        "Backtracking matches enumeration on 11,760 cells"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.e7 k4 --output out/local/e7.json"
+    },
+    {
+      "id": "hill-small-matrices",
+      "status": "eliminated",
+      "evidence_type": "exact_conflict",
+      "scope": "Hill cipher c=Kp (+v) with direct alignment, STD or KRYPTOS numbering for each side, every block offset: all 2x2 and 3x3 cells fail with or without v; all linear 4x4 cells fail; 10 of 16 affine 4x4 cells fail. K need not be invertible.",
+      "assumptions": [
+        "Only blocks wholly inside anchor runs are used",
+        "From n=5 the cribs give fewer equations per row than unknowns, so larger Hill ciphers stay open"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/results/e4_hill.json"
+      ],
+      "positive_controls": [
+        "60 planted invertible Hill ciphers recovered",
+        "Brute force agrees with elimination on 60 cells with n<=4"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "ciphertext-autokey",
+      "status": "eliminated",
+      "evidence_type": "exact_conflict",
+      "scope": "C(i)=a*P(i)+b*N(C[i-L])+t with P, C and key numbering each STD or KRYPTOS, a and b units mod 26, all t, arbitrary primer: every lag 1-70 fails. Lags 71-73 pass at chance level with at most two effective checks; lags 74-96 put every anchor in the primer and cannot be tested.",
+      "assumptions": [
+        "Direct alignment"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/results/e5_autokey.json"
+      ],
+      "positive_controls": [
+        "40 planted autokey instances recovered"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "plaintext-autokey-broad",
+      "status": "eliminated",
+      "evidence_type": "exact_conflict",
+      "scope": "C(i)=a*P(i)+b*N(P[i-L])+t with a and b any units, independent numbering of the key letter: lags 1-25 and 33-49 fail. Survivors: 26-32 and 50-52; lags 53-96 have no checks. Restricted to Astra's scope, the per-lag counts reproduce Astra exactly.",
+      "assumptions": [
+        "Direct alignment",
+        "Residue chains propagated exactly through unknown positions"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/results/e5_autokey.json",
+        "out/astra_20261007/feedback.json"
+      ],
+      "positive_controls": [
+        "40 planted autokey instances recovered",
+        "Exact agreement with Astra lags 1-48"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "fixed-point-free-and-25-letter-ciphers",
+      "status": "eliminated",
+      "evidence_type": "exact_conflict",
+      "scope": "K4 uses all 26 letters, so no final layer with at most 25 output letters (Playfair, two-square, four-square, 5x5 Bifid letter output). Positions 33 (S) and 74 (K), 1b, encrypt to themselves, so no direct letter-wise cipher without fixed points: the Porta tableau with any key stream, and Enigma-type reflector machines with any settings.",
+      "assumptions": [
+        "Clue semantics and direct alignment for the fixed-point argument"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/results/e6_structural.json"
+      ],
+      "positive_controls": [
+        "Facts recomputed from the hashed ciphertext"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "bounded-key-streams-fixed-tableaux",
+      "status": "eliminated",
+      "evidence_type": "exact_conflict",
+      "scope": "Under each of the six STD/KRYPTOS Vigenere, Beaufort and variant Beaufort tableaux, the anchors need 12-16 distinct shifts spread over a cyclic window of at least 20 values (23 for five of the six). Any key generator, whatever its rule, whose shifts stay inside a shorter cyclic run of consecutive values fails: digit streams 0-9 (Gronsfeld, Gromark with standard alphabets), base-12 values, and 24-hour values 0-23 except under KRYPTOS Vigenere and STD Beaufort.",
+      "assumptions": [
+        "Key values are used directly as shifts in a fixed tableau",
+        "Mixed or unknown alphabets are outside this result"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/results/e6_structural.json"
+      ],
+      "positive_controls": [
+        "Required shifts match the direct key values in research/december_20261212"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "large-hill-and-long-period-stacks",
+      "status": "open",
+      "evidence_type": "future_experiment",
+      "scope": "Hill ciphers with n>=5, stacked mixed-alphabet layers with both periods above 8 or a period of 17 or more, compound keys with no checks, and clue-consistent rearrangements with unknown alphabets at periods 6 or more. The cribs alone cannot constrain these; they need another authenticated letter or an independent key source.",
+      "assumptions": [
+        "Feasible cells are counted in the evidence files but carry no support"
+      ],
+      "evidence_files": [
+        "research/exact_families_20261230/results/summary.json"
+      ],
+      "positive_controls": [
+        "Not applicable"
+      ],
+      "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
     }
   ]
 }

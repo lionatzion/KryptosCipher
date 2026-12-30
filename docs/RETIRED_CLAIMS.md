@@ -1,6 +1,6 @@
 # Retired and qualified claims
 
-Updated November 23, 2026. Historical outputs are retained. Retiring an argument
+Updated December 30, 2026. Historical outputs are retained. Retiring an argument
 does not necessarily eliminate the cipher it advocated.
 
 | Earlier claim | Correction |
@@ -18,6 +18,8 @@ does not necessarily eliminate the cipher it advocated.
 | W rectangle uniqueness proves significance | Its meaning depends on the rectangle definition and the searches used to find it. |
 | Billions of misses eliminate classical ciphers | Only the specific equations, alphabets, routes and bounds are tested. |
 | The Gemini 61.8 million campaign ran here | Its complete runner/logs were not supplied. Our executed ledger is separate. |
+| Route models may pair a crib with any ciphertext letter | Sanborn's clues name the ciphertext letters. Only routes that keep each clue word contiguous are consistent; standard columnar, rail fence and decimation routes are not. See the [December 30 study](../research/exact_families_20261230/README.md). |
+| A transposition stage is merely disfavored | Standard transpositions are now excluded under the clue wording for any letter-wise substitution. Clue-preserving rearrangements remain open. |
 
 See [the dossier](RESEARCH_DOSSIER.md) and
 [executed evidence](../out/november_20261123/README.md).

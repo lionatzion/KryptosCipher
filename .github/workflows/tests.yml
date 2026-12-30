@@ -20,3 +20,4 @@ jobs:
       - run: python -m research.november_audit --output /tmp/november-audit.json
       - run: python -m research.joint_gromark_20261218.validate --output /tmp/joint-gromark-validation.json
       - run: python -m research.joint_gromark_20261218.audit
+      - run: python -m research.exact_families_20261230.validate --output /tmp/exact-families-validation.json

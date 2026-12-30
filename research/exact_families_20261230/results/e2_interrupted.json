@@ -1,0 +1,3242 @@
+{
+ "experiment": "E2",
+ "min_breaks_by_model": {
+  "G_any_alphabets": [
+   null,
+   null,
+   null,
+   3,
+   2,
+   1,
+   1,
+   0,
+   1,
+   1,
+   0,
+   0,
+   0,
+   1,
+   1,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "KA_beaufort": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   3,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1
+  ],
+  "KA_vigenere": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   3,
+   2,
+   2,
+   1,
+   1,
+   1
+  ],
+  "STD_beaufort": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   3,
+   2,
+   2,
+   1,
+   1,
+   1
+  ],
+  "STD_vigenere": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   3,
+   3,
+   2,
+   1,
+   1,
+   1
+  ]
+ },
+ "min_breaks_detail": {
+  "G_any_alphabets": {
+   "1": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "2": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "3": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "4": {
+    "example_breaks_after_1b": [
+     22,
+     28,
+     67
+    ],
+    "example_phases": [
+     0,
+     1,
+     2,
+     1
+    ],
+    "feasible_placements": 22,
+    "min_breaks": 3,
+    "placements": 1771
+   },
+   "5": {
+    "example_breaks_after_1b": [
+     24,
+     29
+    ],
+    "example_phases": [
+     0,
+     4,
+     3
+    ],
+    "feasible_placements": 20,
+    "min_breaks": 2,
+    "placements": 253
+   },
+   "6": {
+    "example_breaks_after_1b": [
+     34
+    ],
+    "example_phases": [
+     0,
+     1
+    ],
+    "feasible_placements": 4,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "7": {
+    "example_breaks_after_1b": [
+     66
+    ],
+    "example_phases": [
+     0,
+     1
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "8": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "9": {
+    "example_breaks_after_1b": [
+     28
+    ],
+    "example_phases": [
+     0,
+     1
+    ],
+    "feasible_placements": 3,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "10": {
+    "example_breaks_after_1b": [
+     22
+    ],
+    "example_phases": [
+     0,
+     2
+    ],
+    "feasible_placements": 21,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "11": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "12": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "13": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "14": {
+    "example_breaks_after_1b": [
+     32
+    ],
+    "example_phases": [
+     0,
+     1
+    ],
+    "feasible_placements": 6,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "15": {
+    "example_breaks_after_1b": [
+     28
+    ],
+    "example_phases": [
+     0,
+     1
+    ],
+    "feasible_placements": 15,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "16": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "17": {
+    "example_breaks_after_1b": [
+     31
+    ],
+    "example_phases": [
+     0,
+     2
+    ],
+    "feasible_placements": 4,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "18": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "19": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "20": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "21": {
+    "example_breaks_after_1b": [
+     32
+    ],
+    "example_phases": [
+     0,
+     1
+    ],
+    "feasible_placements": 6,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "22": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "23": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "24": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   },
+   "25": {
+    "example_breaks_after_1b": [
+     22
+    ],
+    "example_phases": [
+     0,
+     1
+    ],
+    "feasible_placements": 21,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "26": {
+    "example_breaks_after_1b": [],
+    "example_phases": [
+     0
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 0,
+    "placements": 1
+   }
+  },
+  "KA_beaufort": {
+   "1": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "2": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "3": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "4": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "5": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "6": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "7": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "8": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "9": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "10": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "11": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "12": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "13": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "14": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "15": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "16": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "17": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "18": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "19": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "20": {
+    "example_breaks_after_1b": [
+     22,
+     24,
+     34
+    ],
+    "example_phases": [
+     0,
+     10,
+     2,
+     13
+    ],
+    "feasible_placements": 2,
+    "min_breaks": 3,
+    "placements": 1771
+   },
+   "21": {
+    "example_breaks_after_1b": [
+     22,
+     24,
+     32
+    ],
+    "example_phases": [
+     0,
+     13,
+     5,
+     16
+    ],
+    "feasible_placements": 13,
+    "min_breaks": 3,
+    "placements": 1771
+   },
+   "22": {
+    "example_breaks_after_1b": [
+     22,
+     23,
+     30
+    ],
+    "example_phases": [
+     0,
+     5,
+     8,
+     19
+    ],
+    "feasible_placements": 63,
+    "min_breaks": 3,
+    "placements": 1771
+   },
+   "23": {
+    "example_breaks_after_1b": [
+     22,
+     28
+    ],
+    "example_phases": [
+     0,
+     11,
+     22
+    ],
+    "feasible_placements": 14,
+    "min_breaks": 2,
+    "placements": 253
+   },
+   "24": {
+    "example_breaks_after_1b": [
+     26
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 4,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "25": {
+    "example_breaks_after_1b": [
+     24
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 5,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "26": {
+    "example_breaks_after_1b": [
+     22
+    ],
+    "example_phases": [
+     0,
+     5
+    ],
+    "feasible_placements": 7,
+    "min_breaks": 1,
+    "placements": 23
+   }
+  },
+  "KA_vigenere": {
+   "1": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "2": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "3": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "4": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "5": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "6": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "7": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "8": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "9": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "10": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "11": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "12": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "13": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "14": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "15": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "16": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "17": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "18": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "19": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "20": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "21": {
+    "example_breaks_after_1b": [
+     32,
+     33,
+     64
+    ],
+    "example_phases": [
+     0,
+     9,
+     15,
+     10
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 3,
+    "placements": 1771
+   },
+   "22": {
+    "example_breaks_after_1b": [
+     65,
+     73
+    ],
+    "example_phases": [
+     0,
+     12,
+     3
+    ],
+    "feasible_placements": 1,
+    "min_breaks": 2,
+    "placements": 253
+   },
+   "23": {
+    "example_breaks_after_1b": [
+     22,
+     28
+    ],
+    "example_phases": [
+     0,
+     19,
+     7
+    ],
+    "feasible_placements": 21,
+    "min_breaks": 2,
+    "placements": 253
+   },
+   "24": {
+    "example_breaks_after_1b": [
+     26
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 5,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "25": {
+    "example_breaks_after_1b": [
+     24
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 7,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "26": {
+    "example_breaks_after_1b": [
+     22
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 8,
+    "min_breaks": 1,
+    "placements": 23
+   }
+  },
+  "STD_beaufort": {
+   "1": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "2": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "3": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "4": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "5": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "6": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "7": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "8": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "9": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "10": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "11": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "12": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "13": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "14": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "15": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "16": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "17": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "18": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "19": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "20": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "21": {
+    "example_breaks_after_1b": [
+     22,
+     25,
+     34
+    ],
+    "example_phases": [
+     0,
+     19,
+     8,
+     1
+    ],
+    "feasible_placements": 12,
+    "min_breaks": 3,
+    "placements": 1771
+   },
+   "22": {
+    "example_breaks_after_1b": [
+     22,
+     29
+    ],
+    "example_phases": [
+     0,
+     14,
+     3
+    ],
+    "feasible_placements": 4,
+    "min_breaks": 2,
+    "placements": 253
+   },
+   "23": {
+    "example_breaks_after_1b": [
+     22,
+     28
+    ],
+    "example_phases": [
+     0,
+     16,
+     5
+    ],
+    "feasible_placements": 29,
+    "min_breaks": 2,
+    "placements": 253
+   },
+   "24": {
+    "example_breaks_after_1b": [
+     26
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 4,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "25": {
+    "example_breaks_after_1b": [
+     24
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 5,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "26": {
+    "example_breaks_after_1b": [
+     22
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 11,
+    "min_breaks": 1,
+    "placements": 23
+   }
+  },
+  "STD_vigenere": {
+   "1": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "2": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "3": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "4": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "5": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "6": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "7": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "8": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "9": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "10": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "11": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "12": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "13": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "14": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "15": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "16": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "17": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "18": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "19": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "20": {
+    "min_breaks": null,
+    "note": "infeasible with up to 3 breaks"
+   },
+   "21": {
+    "example_breaks_after_1b": [
+     23,
+     32,
+     67
+    ],
+    "example_phases": [
+     0,
+     6,
+     17,
+     18
+    ],
+    "feasible_placements": 3,
+    "min_breaks": 3,
+    "placements": 1771
+   },
+   "22": {
+    "example_breaks_after_1b": [
+     22,
+     23,
+     30
+    ],
+    "example_phases": [
+     0,
+     4,
+     13,
+     3
+    ],
+    "feasible_placements": 35,
+    "min_breaks": 3,
+    "placements": 1771
+   },
+   "23": {
+    "example_breaks_after_1b": [
+     23,
+     28
+    ],
+    "example_phases": [
+     0,
+     16,
+     6
+    ],
+    "feasible_placements": 12,
+    "min_breaks": 2,
+    "placements": 253
+   },
+   "24": {
+    "example_breaks_after_1b": [
+     26
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 3,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "25": {
+    "example_breaks_after_1b": [
+     24
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 5,
+    "min_breaks": 1,
+    "placements": 23
+   },
+   "26": {
+    "example_breaks_after_1b": [
+     22
+    ],
+    "example_phases": [
+     0,
+     11
+    ],
+    "feasible_placements": 8,
+    "min_breaks": 1,
+    "placements": 23
+   }
+  }
+ },
+ "named_cases": {
+  "W2": [
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 1
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 2
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 3
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 4
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 5
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 6
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 7
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FVRMAKBCNDEHTISJYOUPWZGLQX",
+      "phases": [
+       0,
+       0
+      ],
+      "plain_alphabet": "DFGJRMPQUNOVSLEAKCBWXYHIZT"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 8
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 9
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FMSGTRALNBZKCDEHIJQOUWXPVY",
+      "phases": [
+       0,
+       1
+      ],
+      "plain_alphabet": "DFGHCJEMITOPSQURLAVBWXKYZN"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 10
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FYASRBVKLCPDMZGEQNHIJOUTWX",
+      "phases": [
+       0,
+       3
+      ],
+      "plain_alphabet": "BDFNOGJMPQUITVWXRAELCSYHZK"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 11
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FMRAKLSGNBCDQEHIJOUWXPTYZV",
+      "phases": [
+       0,
+       1
+      ],
+      "plain_alphabet": "DLCTOSAFHBGRJMPQUVWNXIKEYZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 12
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FMRABKNCDESTHIJOUQWZXYVLGP",
+      "phases": [
+       0,
+       0
+      ],
+      "plain_alphabet": "DKFGOJMPQLTURHSVWXNIBAEYZC"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 13
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FKRTNAVBCLPQMZSDEHIJOUGWXY",
+      "phases": [
+       0,
+       1
+      ],
+      "plain_alphabet": "DLFGIBNJETASORMPQUHCVWXYKZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 14
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FSGMKTNAQRBCDEHPIJOYUWXVLZ",
+      "phases": [
+       0,
+       4
+      ],
+      "plain_alphabet": "OCEDLFGTJMPHQUVNAWSXYKZIBR"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 15
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FARGZMKSTLYBNVCDEQHPIJOUWX",
+      "phases": [
+       0,
+       0
+      ],
+      "plain_alphabet": "SNTELDFICAGJMPRBKHQUVWXYOZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 16
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      2
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FQAKGMPRBVCDETYZHILSNJOUWX",
+      "phases": [
+       0,
+       2
+      ],
+      "plain_alphabet": "DAFCSGJIRONMPHLKQUBVWTXYZE"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 17
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FQKVTRNAPBCDSGEMHLIZJOUWYX",
+      "phases": [
+       0,
+       1
+      ],
+      "plain_alphabet": "DFNCGOJMPRTBKQEUVIWXALHYZS"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 18
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FRQMGTAKNBCDEHIVJOSUZPWYLX",
+      "phases": [
+       0,
+       0
+      ],
+      "plain_alphabet": "DFCGIJAHMKPTRQENUVWOXBYSZL"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 19
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FNLAYKBTRMSCZGVDPEHIJOUQWX",
+      "phases": [
+       0,
+       0
+      ],
+      "plain_alphabet": "SIDFGJCLEMRPQKUVONTBWAXYHZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 20
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FRKAVMNTBPZQCDESHIYJOLUWGX",
+      "phases": [
+       0,
+       1
+      ],
+      "plain_alphabet": "DFGJKMIHEPOLAQUTVSNCRWXBYZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 21
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FYSRLAMNTQKBCDVEZHIGPJOUWX",
+      "phases": [
+       0,
+       3
+      ],
+      "plain_alphabet": "EDSFGJIOMHKPANQBUVLTWXCYZR"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 22
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FLYKAZRMPBNCSGDTEVHIJQOUWX",
+      "phases": [
+       0,
+       0
+      ],
+      "plain_alphabet": "DKFGNERJMOBTPQHUAVWXISCYZL"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 23
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      19
+     ]
+    },
+    "KA_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      19
+     ]
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "via": "fixed tableau witness"
+     },
+     "partitions_checked": 0,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      19
+     ]
+    },
+    "STD_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      19
+     ]
+    },
+    "period": 24
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      21
+     ]
+    },
+    "KA_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      21
+     ]
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "via": "fixed tableau witness"
+     },
+     "partitions_checked": 0,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      21
+     ]
+    },
+    "STD_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      21
+     ]
+    },
+    "period": 25
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      23
+     ]
+    },
+    "KA_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      23
+     ]
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "via": "fixed tableau witness"
+     },
+     "partitions_checked": 0,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      23
+     ]
+    },
+    "STD_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      23
+     ]
+    },
+    "period": 26
+   }
+  ],
+  "W4": [
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 1
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 2
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 3
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 4
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": false
+    },
+    "Q_unknown_alphabets": {
+     "detail": null,
+     "partitions_checked": 0,
+     "status": "infeasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 5
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FKRMAPBYVCDNEGHZIJOUQSWXTL",
+      "phases": [
+       0,
+       0,
+       4,
+       1
+      ],
+      "plain_alphabet": "RDFGJINMOSPQUAVKTCHWXELBYZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 6
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      2,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FKNRGPABQCMDEHISJLTOUYWZVX",
+      "phases": [
+       0,
+       0,
+       2,
+       1
+      ],
+      "plain_alphabet": "CKLDFRGHNJMPOQBSEUITVWAXYZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 7
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FVRMAKBCNDEHTISJYOUPWZGLQX",
+      "phases": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "plain_alphabet": "DFGJRMPQUNOVSLEAKCBWXYHIZT"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 8
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      1,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FKGARNMBSPCDQEHIJTVZOULYWX",
+      "phases": [
+       0,
+       1,
+       0,
+       0
+      ],
+      "plain_alphabet": "TDFNGRJMIPBLQACUSOVEWXYKHZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 9
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FARKBTYCLDENHIPJOUGWZVQMSX",
+      "phases": [
+       0,
+       0,
+       0,
+       1
+      ],
+      "plain_alphabet": "CDFGJRMPQUTVWNSLOXKYHEIBAZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 10
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FGABCDRKEVTLMNZPHYIJOUQWSX",
+      "phases": [
+       0,
+       0,
+       0,
+       1
+      ],
+      "plain_alphabet": "DFHBCLRAGJMPQUOSVEWITNXKYZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 11
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FRAKLSNGPBCQDEHMIJOUWTXYVZ",
+      "phases": [
+       0,
+       0,
+       1,
+       0
+      ],
+      "plain_alphabet": "LDTOSAHBFGKJCMPQUVNWIXYERZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 12
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FMRABKNCDESTHIJOUQWZXYVLGP",
+      "phases": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "plain_alphabet": "DKFGOJMPQLTURHSVWXNIBAEYZC"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 13
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FKRTNAVBCLPQMZSDEHIJOUGWXY",
+      "phases": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "plain_alphabet": "DLFGIBNJETASORMPQUHCVWXYKZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 14
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FRAKNMBCVDPQGEHYIJOSUWTLZX",
+      "phases": [
+       0,
+       0,
+       0,
+       1
+      ],
+      "plain_alphabet": "BDKHNFOGJSMEIAPTRQULVWXYCZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 15
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FARGZMKSTLYBNVCDEQHPIJOUWX",
+      "phases": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "plain_alphabet": "SNTELDFICAGJMPRBKHQUVWXYOZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 16
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      1,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FAKGZMVBRQYNCDPEHIJLTOUSWX",
+      "phases": [
+       0,
+       0,
+       1,
+       0
+      ],
+      "plain_alphabet": "DFTCGJMAPQULVRWEKHNXIYSBZO"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 17
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FNGRSAKBYZCMTDPLEHIJOUVQWX",
+      "phases": [
+       0,
+       0,
+       1,
+       0
+      ],
+      "plain_alphabet": "BLTEDFSGKCNAJMIRPQUVWXHYOZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 18
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FRQMGTAKNBCDEHIVJOSUZPWYLX",
+      "phases": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "plain_alphabet": "DFCGIJAHMKPTRQENUVWOXBYSZL"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 19
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FNLAYKBTRMSCZGVDPEHIJOUQWX",
+      "phases": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "plain_alphabet": "SIDFGJCLEMRPQKUVONTBWAXYHZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 20
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      1,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FRKAVMNTBPZQCDESHIYJOLUWGX",
+      "phases": [
+       0,
+       0,
+       1,
+       1
+      ],
+      "plain_alphabet": "DFGJKMIHEPOLAQUTVSNCRWXBYZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 21
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "cipher_alphabet": "FAMYRKBTCPDNELHIVJOGUQWSZX",
+      "phases": [
+       0,
+       0,
+       0,
+       1
+      ],
+      "plain_alphabet": "DSOFIATBLCEHGJMPQUVRWXKNYZ"
+     },
+     "partitions_checked": 1,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": false,
+     "phases": null
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 22
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      22,
+      11
+     ]
+    },
+    "KA_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "via": "fixed tableau witness"
+     },
+     "partitions_checked": 0,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      4,
+      21,
+      1
+     ]
+    },
+    "STD_vigenere": {
+     "feasible": false,
+     "phases": null
+    },
+    "period": 23
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      13
+     ]
+    },
+    "KA_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      13
+     ]
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "via": "fixed tableau witness"
+     },
+     "partitions_checked": 0,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      13
+     ]
+    },
+    "STD_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      13
+     ]
+    },
+    "period": 24
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      1
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      1,
+      15
+     ]
+    },
+    "KA_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      1,
+      15
+     ]
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "via": "fixed tableau witness"
+     },
+     "partitions_checked": 0,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      1,
+      15
+     ]
+    },
+    "STD_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      1,
+      15
+     ]
+    },
+    "period": 25
+   },
+   {
+    "G_any_alphabets": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "KA_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      2,
+      17
+     ]
+    },
+    "KA_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      2,
+      17
+     ]
+    },
+    "L_latin_square": {
+     "feasible": true
+    },
+    "Q_unknown_alphabets": {
+     "detail": {
+      "via": "fixed tableau witness"
+     },
+     "partitions_checked": 0,
+     "status": "feasible"
+    },
+    "STD_beaufort": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      2,
+      17
+     ]
+    },
+    "STD_vigenere": {
+     "feasible": true,
+     "phases": [
+      0,
+      0,
+      2,
+      17
+     ]
+    },
+    "period": 26
+   }
+  ]
+ },
+ "provenance": {
+  "ciphertext_sha256": "eea813570c7f1fd3b34674e47b5c3da8948026f5cefee612a0b38ffaa515ceab",
+  "numpy": "2.6.0",
+  "platform": "Linux-6.18.44-fc-v5796-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "source_sha256": {
+   "PROTOCOL.md": "6f5367c344f0bc46a90de248b74e377bdeb00e6cd7419170ae5d6be6f5286445",
+   "core.py": "c62f89fbd53160bb2780a10fed6217d0b1b193d4683eb93231006864f625333e",
+   "experiments.py": "4dc6ca9b7867cbad6abb36c054f4eab20bf55558d8482e01fb0a9fbeb7c43398",
+   "run.py": "070047246263876c09f3d56835b78c5064673f6ff6c60b1fa1720e58dfbf8ebd",
+   "validate.py": "fb7875063f422e04e707e52aade658c5a329f3c6ea43149daf0b0a6241ffbbdd"
+  }
+ }
+}
