@@ -187,7 +187,7 @@
       "id": "physical-masking-and-yar",
       "status": "open",
       "evidence_type": "future_experiment",
-      "scope": "YAR, extra L, measured overlays and positional masking with explicit geometry.",
+      "scope": "YAR, extra L, measured overlays and positional masking with explicit geometry. The transcript places both the raised YAR and the extra L on line 15; a parametric overlay test found no signal (see physical-tableau-overlay-parametric). Measured geometry is still required.",
       "assumptions": [
         "No ad hoc per-position lookup card",
         "Calibrated imaging and coordinate uncertainty required",
@@ -526,6 +526,30 @@
         "Not applicable"
       ],
       "reproduce": "python -m research.exact_families_20261230.run k4 --output-dir out/local/exact_families"
+    },
+    {
+      "id": "physical-tableau-overlay-parametric",
+      "status": "statistical",
+      "evidence_type": "matched_random_controls",
+      "scope": "Light or sight lines through the tableau half landing on K4's 24 crib cells, for 576 parametric S-screens (two opposite arcs, length 18-22 ft, height 10-12 ft, bend 15-120 degrees per half) and 64,440 parallel directions each. Ten readings of the overlaid cell (letter as plaintext or as key under six conventions, column header, row label). K4's best is 6 of 24; 200 random targets reach a median of 6 and a maximum of 8. No direction matches every reached cell, for K4 or any control.",
+      "assumptions": [
+        "Line layout from the Gwyn/Dunin transcript, checked against the K1-K4 fixtures",
+        "Letters on a 31-column grid per half; the real spacing, curvature and orientation are unmeasured",
+        "No support within this family; not an elimination of physical masking"
+      ],
+      "evidence_files": [
+        "research/physical_20261230/PROTOCOL.md",
+        "research/physical_20261230/results/overlay_summary.json",
+        "research/physical_20261230/results/overlay_k4.json.gz",
+        "research/physical_20261230/inputs/transcript.json",
+        "research/physical_20261230/results/validation.json"
+      ],
+      "positive_controls": [
+        "40 planted overlays recovered with every reached cell matching",
+        "1,000 planted rays: every hit lies on the screen surface; unblocked rays recover the target cell exactly",
+        "Solar engine agrees with pysolar within 0.035 degrees in azimuth"
+      ],
+      "reproduce": "python -m research.physical_20261230.run k4 --output out/local/overlay_k4.json"
     }
   ]
 }

@@ -7,6 +7,7 @@ A reproducible Python workbench for investigating Kryptos K4, the final
 method and the other 73 letters remain unverified.
 
 [Read the December 30 exact eliminations](research/exact_families_20261230/README.md) ·
+[See the 3D sunlight model](research/physical_20261230/README.md) ·
 [Read the joint solver and randomized controls](research/joint_gromark_20261218/README.md) ·
 [Read the December findings](research/december_20261212/README.md) ·
 [Download the interactive clue checker](https://github.com/lionatzion/KryptosCipher/raw/refs/heads/main/research/december_20261212/Kryptos-K4-2026-12-12.html) ·
@@ -20,6 +21,12 @@ three key interruptions anywhere. Compound two-keyword keys, mixed KRYPTOS/STD
 layers, 2×2 and 3×3 Hill, ciphertext autokey to lag 70, Porta, Enigma-type machines
 and Playfair-family final layers are excluded within stated scopes. 256 matched
 controls show K4 behaves like random text under every one of these families.
+
+A [physical model](research/physical_20261230/README.md) adds a verified
+line-by-line letter map, a solar model for the site, a parametric 3D screen and a
+Blender scene. Light passing through the tableau onto K4's crib letters showed no
+signal across 576 assumed screen shapes; measured geometry would make the test
+decisive. Both physical anomalies (raised YAR and the extra L) sit on line 15.
 
 The December 12 study rules out the tested catalog of 617,732 ciphertext alphabets
 under a specific decimal Gromark rule, even with an arbitrary plaintext
@@ -45,7 +52,7 @@ for multiple letters or phrases.
 | K1–K3 | Expected plaintexts and exact ciphertext round trips pass, including both carved and corrected K2 |
 | K4 plaintext | 24 public anchor letters; the remaining 73 positions are unconfirmed |
 | Implementation | Anchor constraints, both substitution/transposition orders, explicit key completion budgets, diagnostics and separate scoring windows |
-| Validation | 85 project tests, independent Python/C++ checks of 74,022 single-letter cells, and CI on Python 3.11 and 3.13 |
+| Validation | 94 project tests, independent Python/C++ checks of 74,022 single-letter cells, and CI on Python 3.11 and 3.13 |
 | Language scoring | Scorer and matched controls implemented; production English calibration still requires an external quadgram count table |
 | December tests | Six registered experiments, including keyword bounds, line breaks, parity and a conditional check of a published proposal |
 | Joint solver and controls | All 39 baseline seeds reproduced; 128 shuffles and 128 uniform controls scanned over all 100,000 seeds each |
@@ -175,6 +182,7 @@ No command submits candidates to an external verifier or incurs verification fee
 | [December study](research/december_20261212/README.md) | Clue checker, calculations, protocols, controls and replay instructions |
 | [Joint solver study](research/joint_gromark_20261218/README.md) | Shared alphabet constraints, 256 randomized controls, validation and replay |
 | [Exact families study](research/exact_families_20261230/README.md) | Transpositions under clue wording, interrupted and compound keys, Hill, autokey, structural exclusions |
+| [Physical model](research/physical_20261230/README.md) | Letter map, solar model, parametric 3D screen, Blender renders and the overlay test |
 | [research/](research/) | Reproduction scripts and earlier experiment implementations |
 | [docs/LEGACY_ARTIFACTS.md](docs/LEGACY_ARTIFACTS.md) | File-specific treatment of older scripts, notebooks and exports |
 

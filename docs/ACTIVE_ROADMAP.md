@@ -21,6 +21,15 @@ with a key from an independent source, clue-preserving rearrangements, and block
 ciphers too large for 24 letters. Each needs a new authenticated letter or an
 independently sourced key or alphabet, not a larger blind search.
 
+### Physical model (December 30)
+
+The [physical study](../research/physical_20261230/README.md) verified the
+line-by-line layout against the K1–K4 ciphertexts and built a parametric 3D
+screen with a solar model. Tableau overlays on K4's cribs showed no signal across
+576 assumed shapes. The next step is measurement: a plan view for curvature,
+straight-on photos for letter spacing, the front's compass bearing, and the base
+height. With those, the registered test reruns on one measured screen.
+
 ## December 18, 2026 update
 
 The [joint solver and randomized comparison](../research/joint_gromark_20261218/README.md)

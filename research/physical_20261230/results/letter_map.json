@@ -1,0 +1,718 @@
+{
+ "units": "line 1 is the top line; column 0 is the first letter in reading order",
+ "source": {
+  "source": "https://elonka.com/kryptos/transcript.html",
+  "attribution": "Doug Gwyn's transcription (Washington Post, 1999), hand-verified by Elonka Dunin, Oct 2002; extra L added Oct 2003",
+  "retrieved": "2026-12-30",
+  "note": "Line breaks as on the sculpture; character spacing within a line is not represented."
+ },
+ "cipher_side": {
+  "lines": [
+   {
+    "line": 1,
+    "text": "EMUFPHZLRFAXYUSDJKZLDKRNSHGNFIVJ",
+    "provenance": "transcript"
+   },
+   {
+    "line": 2,
+    "text": "YQTQUXQBQVYUVLLTREVJYQTMKYRDMFD",
+    "provenance": "transcript"
+   },
+   {
+    "line": 3,
+    "text": "VFPJUDEEHZWETZYVGWHKKQETGFQJNCE",
+    "provenance": "transcript"
+   },
+   {
+    "line": 4,
+    "text": "GGWHKK?DQMCPFQZDQMMIAGPFXHQRLG",
+    "provenance": "transcript"
+   },
+   {
+    "line": 5,
+    "text": "TIMVMZJANQLVKQEDAGDVFRPJUNGEUNA",
+    "provenance": "transcript"
+   },
+   {
+    "line": 6,
+    "text": "QZGZLECGYUXUEENJTBJLBQCRTBJDFHRR",
+    "provenance": "transcript"
+   },
+   {
+    "line": 7,
+    "text": "YIZETKZEMVDUFKSJHKFWHKUWQLSZFTI",
+    "provenance": "transcript"
+   },
+   {
+    "line": 8,
+    "text": "HHDDDUVH?DWKBFUFPWNTDFIYCUQZERE",
+    "provenance": "transcript"
+   },
+   {
+    "line": 9,
+    "text": "EVLDKFEZMOQQJLTTUGSYQPFEUNLAVIDX",
+    "provenance": "transcript"
+   },
+   {
+    "line": 10,
+    "text": "FLGGTEZ?FKZBSFDQVGOGIPUFXHHDRKF",
+    "provenance": "transcript"
+   },
+   {
+    "line": 11,
+    "text": "FHQNTGPUAECNUVPDJMQCLQUMUNEDFQ",
+    "provenance": "transcript"
+   },
+   {
+    "line": 12,
+    "text": "ELZZVRRGKFFVOEEXBDMVPNFQXEZLGRE",
+    "provenance": "transcript"
+   },
+   {
+    "line": 13,
+    "text": "DNQFMPNZGLFLPMRJQYALMGNUVPDXVKP",
+    "provenance": "transcript"
+   },
+   {
+    "line": 14,
+    "text": "DQUMEBEDMHDAFMJGZNUPLGEWJLLAETG",
+    "provenance": "transcript"
+   },
+   {
+    "line": 15,
+    "text": "ENDYAHROHNLSRHEOCPTEOIBIDYSHNAIA",
+    "provenance": "transcript"
+   },
+   {
+    "line": 16,
+    "text": "CHTNREYULDSLLSLLNOHSNOSMRWXMNE",
+    "provenance": "transcript"
+   },
+   {
+    "line": 17,
+    "text": "TPRNGATIHNRARPESLNNELEBLPIIACAE",
+    "provenance": "transcript"
+   },
+   {
+    "line": 18,
+    "text": "WMTWNDITEENRAHCTENEUDRETNHAEOE",
+    "provenance": "transcript"
+   },
+   {
+    "line": 19,
+    "text": "TFOLSEDTIWENHAEIOYTEYQHEENCTAYCR",
+    "provenance": "transcript"
+   },
+   {
+    "line": 20,
+    "text": "EIFTBRSPAMHHEWENATAMATEGYEERLB",
+    "provenance": "transcript"
+   },
+   {
+    "line": 21,
+    "text": "TEEFOASFIOTUETUAEOTOARMAEERTNRTI",
+    "provenance": "transcript"
+   },
+   {
+    "line": 22,
+    "text": "BSEDDNIAAHTTMSTEWPIEROAGRIEWFEB",
+    "provenance": "transcript"
+   },
+   {
+    "line": 23,
+    "text": "AECTDDHILCEIHSITEGOEAOSDDRYDLORIT",
+    "provenance": "transcript"
+   },
+   {
+    "line": 24,
+    "text": "RKLMLEHAGTDHARDPNEOHMGFMFEUHE",
+    "provenance": "transcript"
+   },
+   {
+    "line": 25,
+    "text": "ECDMRIPFEIMEHNLSSTTRTVDOHW?OBKR",
+    "provenance": "transcript"
+   },
+   {
+    "line": 26,
+    "text": "UOXOGHULBSOLIFBBWFLRVQQPRNGKSSO",
+    "provenance": "transcript"
+   },
+   {
+    "line": 27,
+    "text": "TWTQSJQSSEKZZWATJKLUDIAWINFBNYP",
+    "provenance": "transcript"
+   },
+   {
+    "line": 28,
+    "text": "VTTMZFPKWGDKZXTJCDIGKUHUAUEKCAR",
+    "provenance": "transcript"
+   }
+  ],
+  "seen_from_courtyard": "left half"
+ },
+ "tableau_side": {
+  "lines": [
+   {
+    "line": 1,
+    "text": " ABCDEFGHIJKLMNOPQRSTUVWXYZABCD",
+    "provenance": "transcript"
+   },
+   {
+    "line": 2,
+    "text": "AKRYPTOSABCDEFGHIJLMNQUVWXZKRYP",
+    "provenance": "transcript"
+   },
+   {
+    "line": 3,
+    "text": "BRYPTOSABCDEFGHIJLMNQUVWXZKRYPT",
+    "provenance": "transcript"
+   },
+   {
+    "line": 4,
+    "text": "CYPTOSABCDEFGHIJLMNQUVWXZKRYPTO",
+    "provenance": "transcript"
+   },
+   {
+    "line": 5,
+    "text": "DPTOSABCDEFGHIJLMNQUVWXZKRYPTOS",
+    "provenance": "transcript"
+   },
+   {
+    "line": 6,
+    "text": "ETOSABCDEFGHIJLMNQUVWXZKRYPTOSA",
+    "provenance": "transcript"
+   },
+   {
+    "line": 7,
+    "text": "FOSABCDEFGHIJLMNQUVWXZKRYPTOSAB",
+    "provenance": "transcript"
+   },
+   {
+    "line": 8,
+    "text": "GSABCDEFGHIJLMNQUVWXZKRYPTOSABC",
+    "provenance": "transcript"
+   },
+   {
+    "line": 9,
+    "text": "HABCDEFGHIJLMNQUVWXZKRYPTOSABCD",
+    "provenance": "transcript"
+   },
+   {
+    "line": 10,
+    "text": "IBCDEFGHIJLMNQUVWXZKRYPTOSABCDE",
+    "provenance": "transcript"
+   },
+   {
+    "line": 11,
+    "text": "JCDEFGHIJLMNQUVWXZKRYPTOSABCDEF",
+    "provenance": "transcript"
+   },
+   {
+    "line": 12,
+    "text": "KDEFGHIJLMNQUVWXZKRYPTOSABCDEFG",
+    "provenance": "transcript"
+   },
+   {
+    "line": 13,
+    "text": "LEFGHIJLMNQUVWXZKRYPTOSABCDEFGH",
+    "provenance": "transcript"
+   },
+   {
+    "line": 14,
+    "text": "MFGHIJLMNQUVWXZKRYPTOSABCDEFGHI",
+    "provenance": "transcript"
+   },
+   {
+    "line": 15,
+    "text": "NGHIJLMNQUVWXZKRYPTOSABCDEFGHIJL",
+    "provenance": "transcript"
+   },
+   {
+    "line": 16,
+    "text": "OHIJLMNQUVWXZKRYPTOSABCDEFGHIJL",
+    "provenance": "transcript"
+   },
+   {
+    "line": 17,
+    "text": "PIJLMNQUVWXZKRYPTOSABCDEFGHIJLM",
+    "provenance": "transcript"
+   },
+   {
+    "line": 18,
+    "text": "QJLMNQUVWXZKRYPTOSABCDEFGHIJLMN",
+    "provenance": "transcript"
+   },
+   {
+    "line": 19,
+    "text": "RLMNQUVWXZKRYPTOSABCDEFGHIJLMNQ",
+    "provenance": "transcript"
+   },
+   {
+    "line": 20,
+    "text": "SMNQUVWXZKRYPTOSABCDEFGHIJLMNQU",
+    "provenance": "transcript"
+   },
+   {
+    "line": 21,
+    "text": "TNQUVWXZKRYPTOSABCDEFGHIJLMNQUV",
+    "provenance": "transcript"
+   },
+   {
+    "line": 22,
+    "text": "UQUVWXZKRYPTOSABCDEFGHIJLMNQUVW",
+    "provenance": "transcript"
+   },
+   {
+    "line": 23,
+    "text": "VUVWXZKRYPTOSABCDEFGHIJLMNQUVWX",
+    "provenance": "transcript"
+   },
+   {
+    "line": 24,
+    "text": "WVWXZKRYPTOSABCDEFGHIJLMNQUVWXZ",
+    "provenance": "transcript"
+   },
+   {
+    "line": 25,
+    "text": "XWXZKRYPTOSABCDEFGHIJLMNQUVWXZK",
+    "provenance": "transcript"
+   },
+   {
+    "line": 26,
+    "text": "YXZKRYPTOSABCDEFGHIJLMNQUVWXZKR",
+    "provenance": "transcript"
+   },
+   {
+    "line": 27,
+    "text": "ZZKRYPTOSABCDEFGHIJLMNQUVWXZKRY",
+    "provenance": "transcript"
+   },
+   {
+    "line": 28,
+    "text": " ABCDEFGHIJKLMNOPQRSTUVWXYZABCD",
+    "provenance": "transcript"
+   }
+  ],
+  "seen_from_courtyard": "right half",
+  "mirrored": "cut to read correctly from the back (CIA)"
+ },
+ "counts": {
+  "cipher_characters": 869,
+  "cipher_letters": 865,
+  "tableau_letters": 867,
+  "cia_stated_letters": 1735
+ },
+ "reconstruction_matches_transcript": true,
+ "checks": {
+  "last_letters_lines_13_16": "HILL",
+  "hill_check": true,
+  "line15_tableau_length": 32
+ },
+ "anomalies": [
+  {
+   "side": "cipher",
+   "line": 15,
+   "note": "Y, A, R of ENDYAHR raised (NSA, 1992)"
+  },
+  {
+   "side": "tableau",
+   "line": 15,
+   "note": "extra L at line end (NSA, 1992)"
+  },
+  {
+   "side": "cipher",
+   "note": "K2 missing S (Sanborn, 2006), restored in corrected K2"
+  }
+ ],
+ "k4_cells": {
+  "0": [
+   25,
+   27
+  ],
+  "1": [
+   25,
+   28
+  ],
+  "2": [
+   25,
+   29
+  ],
+  "3": [
+   25,
+   30
+  ],
+  "4": [
+   26,
+   0
+  ],
+  "5": [
+   26,
+   1
+  ],
+  "6": [
+   26,
+   2
+  ],
+  "7": [
+   26,
+   3
+  ],
+  "8": [
+   26,
+   4
+  ],
+  "9": [
+   26,
+   5
+  ],
+  "10": [
+   26,
+   6
+  ],
+  "11": [
+   26,
+   7
+  ],
+  "12": [
+   26,
+   8
+  ],
+  "13": [
+   26,
+   9
+  ],
+  "14": [
+   26,
+   10
+  ],
+  "15": [
+   26,
+   11
+  ],
+  "16": [
+   26,
+   12
+  ],
+  "17": [
+   26,
+   13
+  ],
+  "18": [
+   26,
+   14
+  ],
+  "19": [
+   26,
+   15
+  ],
+  "20": [
+   26,
+   16
+  ],
+  "21": [
+   26,
+   17
+  ],
+  "22": [
+   26,
+   18
+  ],
+  "23": [
+   26,
+   19
+  ],
+  "24": [
+   26,
+   20
+  ],
+  "25": [
+   26,
+   21
+  ],
+  "26": [
+   26,
+   22
+  ],
+  "27": [
+   26,
+   23
+  ],
+  "28": [
+   26,
+   24
+  ],
+  "29": [
+   26,
+   25
+  ],
+  "30": [
+   26,
+   26
+  ],
+  "31": [
+   26,
+   27
+  ],
+  "32": [
+   26,
+   28
+  ],
+  "33": [
+   26,
+   29
+  ],
+  "34": [
+   26,
+   30
+  ],
+  "35": [
+   27,
+   0
+  ],
+  "36": [
+   27,
+   1
+  ],
+  "37": [
+   27,
+   2
+  ],
+  "38": [
+   27,
+   3
+  ],
+  "39": [
+   27,
+   4
+  ],
+  "40": [
+   27,
+   5
+  ],
+  "41": [
+   27,
+   6
+  ],
+  "42": [
+   27,
+   7
+  ],
+  "43": [
+   27,
+   8
+  ],
+  "44": [
+   27,
+   9
+  ],
+  "45": [
+   27,
+   10
+  ],
+  "46": [
+   27,
+   11
+  ],
+  "47": [
+   27,
+   12
+  ],
+  "48": [
+   27,
+   13
+  ],
+  "49": [
+   27,
+   14
+  ],
+  "50": [
+   27,
+   15
+  ],
+  "51": [
+   27,
+   16
+  ],
+  "52": [
+   27,
+   17
+  ],
+  "53": [
+   27,
+   18
+  ],
+  "54": [
+   27,
+   19
+  ],
+  "55": [
+   27,
+   20
+  ],
+  "56": [
+   27,
+   21
+  ],
+  "57": [
+   27,
+   22
+  ],
+  "58": [
+   27,
+   23
+  ],
+  "59": [
+   27,
+   24
+  ],
+  "60": [
+   27,
+   25
+  ],
+  "61": [
+   27,
+   26
+  ],
+  "62": [
+   27,
+   27
+  ],
+  "63": [
+   27,
+   28
+  ],
+  "64": [
+   27,
+   29
+  ],
+  "65": [
+   27,
+   30
+  ],
+  "66": [
+   28,
+   0
+  ],
+  "67": [
+   28,
+   1
+  ],
+  "68": [
+   28,
+   2
+  ],
+  "69": [
+   28,
+   3
+  ],
+  "70": [
+   28,
+   4
+  ],
+  "71": [
+   28,
+   5
+  ],
+  "72": [
+   28,
+   6
+  ],
+  "73": [
+   28,
+   7
+  ],
+  "74": [
+   28,
+   8
+  ],
+  "75": [
+   28,
+   9
+  ],
+  "76": [
+   28,
+   10
+  ],
+  "77": [
+   28,
+   11
+  ],
+  "78": [
+   28,
+   12
+  ],
+  "79": [
+   28,
+   13
+  ],
+  "80": [
+   28,
+   14
+  ],
+  "81": [
+   28,
+   15
+  ],
+  "82": [
+   28,
+   16
+  ],
+  "83": [
+   28,
+   17
+  ],
+  "84": [
+   28,
+   18
+  ],
+  "85": [
+   28,
+   19
+  ],
+  "86": [
+   28,
+   20
+  ],
+  "87": [
+   28,
+   21
+  ],
+  "88": [
+   28,
+   22
+  ],
+  "89": [
+   28,
+   23
+  ],
+  "90": [
+   28,
+   24
+  ],
+  "91": [
+   28,
+   25
+  ],
+  "92": [
+   28,
+   26
+  ],
+  "93": [
+   28,
+   27
+  ],
+  "94": [
+   28,
+   28
+  ],
+  "95": [
+   28,
+   29
+  ],
+  "96": [
+   28,
+   30
+  ]
+ }
+}
